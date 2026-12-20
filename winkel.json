@@ -57,6 +57,29 @@
    ]
   },
   {
+   "id": "bouwblok",
+   "naam": "BOUWBLOK 3D",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Bouw je eigen wereld in 3D, blok voor blok: bergen, zee, bomen en 9 soorten blokken. Speciaal gemaakt voor de Pi in je case. X = weghalen, B = neerzetten, Y + pijltjes = rondkijken.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bouwblok/bouwblok",
+     "naam": "bouwblok",
+     "sha256": "f053a6e660a6bb28bc535fb35fda29be7940592452a1f7a77a551364b36aae23",
+     "maat": 68424
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bouwblok/main.py",
+     "naam": "main.py",
+     "sha256": "3ad7f8d4e0e783817c4cc8ce2a50733246b3b2cf480395bb17739ea8b8ebf732",
+     "maat": 627
+    }
+   ]
+  },
+  {
    "id": "happie",
    "naam": "HAPPIE",
    "soort": "python",
