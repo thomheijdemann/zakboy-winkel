@@ -1,0 +1,220 @@
+{
+ "winkel": 1,
+ "apps": [
+  {
+   "id": "mijn-pc",
+   "naam": "Mijn pc (Roblox)",
+   "soort": "python",
+   "versie": 1,
+   "proef": true,
+   "licentie": "GPL-3.0",
+   "maker": "ZAKBOY + Moonlight",
+   "bron": "https://github.com/moonlight-stream/moonlight-embedded",
+   "uitleg": "PROEF: speel Roblox en andere spellen van je pc op je case, via wifi. Op je pc moet het gratis programma Sunshine draaien (sunshine.lizardbyte.dev). Je pc doet het zware werk.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/main.py",
+     "naam": "main.py",
+     "sha256": "1b1656e1f830a9464cd876a95f641da4d4af225ccaadc90d60f6e2f902ffd8d3",
+     "maat": 11667
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/moonlight.tgz",
+     "naam": "moonlight.tgz",
+     "sha256": "e8df0234ed66b2bf1aeb2b38d3571d7bf215f552690041a8125633d10e8551a9",
+     "maat": 251002
+    }
+   ]
+  },
+  {
+   "id": "weer",
+   "naam": "Weer",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Het weer van nu en de komende vijf dagen, voor de plaats die jij kiest. Gegevens van open-meteo.com.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/weer/main.py",
+     "naam": "main.py",
+     "sha256": "4d364dcc1c752af0468b5952a8754ba12b1a47e4b41f333564260422c658ac86",
+     "maat": 5730
+    }
+   ]
+  },
+  {
+   "id": "tekenen",
+   "naam": "Tekenen",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Maak pixelplaatjes met twaalf kleuren. Start bewaart je tekening als plaatje op de kaart, in de map tekeningen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tekenen/main.py",
+     "naam": "main.py",
+     "sha256": "84bae02a144114a7fa0fc502c86abd9a394dc0c8467c2f96fc677e0995133a9b",
+     "maat": 4396
+    }
+   ]
+  },
+  {
+   "id": "whatsapp",
+   "naam": "WhatsApp Web",
+   "soort": "site",
+   "versie": 1,
+   "proef": true,
+   "url": "https://web.whatsapp.com/",
+   "pc": true,
+   "zoom": 1.0,
+   "licentie": "website",
+   "maker": "WhatsApp",
+   "uitleg": "PROEF: de website van WhatsApp. Koppel hem met je telefoon, net als op een computer. Wacht 1 tot 2 minuten op de code. Select + X, Letters kleiner = meer in beeld. Zwaar voor de Pi: hij kan stoppen."
+  },
+  {
+   "id": "wikipedia",
+   "naam": "Wikipedia",
+   "soort": "site",
+   "versie": 1,
+   "url": "https://nl.m.wikipedia.org/",
+   "licentie": "CC BY-SA",
+   "maker": "Wikipedia",
+   "uitleg": "Zoek alles op in de grootste encyclopedie. X + pijltjes = scrollen."
+  },
+  {
+   "id": "adjustris",
+   "naam": "Adjustris",
+   "soort": "spel",
+   "systeem": "gb",
+   "versie": 1,
+   "licentie": "CC0-1.0",
+   "maker": "tbsp",
+   "uitleg": "Een blokkenspel waarbij je de vorm van je blok zelf verandert terwijl het valt.",
+   "bron": "https://github.com/tbsp/Adjustris",
+   "bestanden": [
+    {
+     "url": "https://github.com/tbsp/Adjustris/releases/download/v1.1/adjustris.gb",
+     "naam": "Adjustris.gb",
+     "sha256": "b6c8affe6d906419cfc99ff459718f33a1868af03254a2f65cea2a9430394712",
+     "maat": 32768
+    }
+   ]
+  },
+  {
+   "id": "big2small",
+   "naam": "Big2Small",
+   "soort": "spel",
+   "systeem": "gb",
+   "versie": 1,
+   "licentie": "GPL-3.0",
+   "maker": "mdsteele",
+   "uitleg": "Een puzzelspel: help een olifant, een geit en een muis samen naar hun eten.",
+   "bron": "https://github.com/mdsteele/big2small",
+   "bestanden": [
+    {
+     "url": "https://github.com/mdsteele/big2small/releases/download/v1.0.0/big2small.gb",
+     "naam": "Big2Small.gb",
+     "sha256": "59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2",
+     "maat": 65536
+    }
+   ]
+  },
+  {
+   "id": "libbet",
+   "naam": "Libbet",
+   "soort": "spel",
+   "systeem": "gb",
+   "versie": 1,
+   "licentie": "Zlib",
+   "maker": "Damian Yerrick",
+   "uitleg": "Rol over de magische vloer en raak zoveel mogelijk tegels.",
+   "bron": "https://github.com/pinobatch/libbet",
+   "bestanden": [
+    {
+     "url": "https://github.com/pinobatch/libbet/releases/download/v0.08/libbet.gb",
+     "naam": "Libbet.gb",
+     "sha256": "3607412031c8287cf878299ce96e581e85b852dde703806343b95576fa3ff1a9",
+     "maat": 32768
+    }
+   ]
+  },
+  {
+   "id": "ucity",
+   "naam": "uCity",
+   "soort": "spel",
+   "systeem": "gbc",
+   "versie": 1,
+   "licentie": "GPL-3.0",
+   "maker": "AntonioND",
+   "uitleg": "Bouw je eigen stad: wegen, stroom, huizen en fabrieken.",
+   "bron": "https://github.com/AntonioND/ucity",
+   "bestanden": [
+    {
+     "url": "https://github.com/AntonioND/ucity/releases/download/v1.3/ucity.gbc",
+     "naam": "uCity.gbc",
+     "sha256": "9422ee2ca7b7ea1d46b58b2a429fff3f354dfd3e732dee1e7ae6220f148ce6e0",
+     "maat": 131072
+    }
+   ]
+  },
+  {
+   "id": "nova",
+   "naam": "Nova the Squirrel",
+   "soort": "spel",
+   "systeem": "nes",
+   "versie": 1,
+   "licentie": "GPL-3.0",
+   "maker": "NovaSquirrel",
+   "uitleg": "Een platformspel met een eekhoorn die krachten van vijanden overneemt.",
+   "bron": "https://github.com/NovaSquirrel/NovaTheSquirrel",
+   "bestanden": [
+    {
+     "url": "https://github.com/NovaSquirrel/NovaTheSquirrel/releases/download/v1.0.6a/nova.nes",
+     "naam": "Nova the Squirrel.nes",
+     "sha256": "e4780e90b9d1587489bfb797d2ca395be21371ea9262fa9f87f99324ec6960ab",
+     "maat": 262160
+    }
+   ]
+  },
+  {
+   "id": "thwaite",
+   "naam": "Thwaite",
+   "soort": "spel",
+   "systeem": "nes",
+   "versie": 1,
+   "licentie": "GPL-3.0",
+   "maker": "Damian Yerrick",
+   "uitleg": "Bescherm je dorp tegen raketten met vuurwerk.",
+   "bron": "https://github.com/pinobatch/thwaite-nes",
+   "bestanden": [
+    {
+     "url": "https://github.com/pinobatch/thwaite-nes/releases/download/v0.04/thwaite.nes",
+     "naam": "Thwaite.nes",
+     "sha256": "a2df24d9c9f72e56c2fdc4c703becc47a5700ad0158da8208247635ebeb3779c",
+     "maat": 24592
+    }
+   ]
+  },
+  {
+   "id": "croom",
+   "naam": "Concentration Room",
+   "soort": "spel",
+   "systeem": "nes",
+   "versie": 1,
+   "licentie": "GPL-3.0",
+   "maker": "Damian Yerrick",
+   "uitleg": "Memory: zoek twee dezelfde kaarten, ook met z'n tweeen.",
+   "bron": "https://github.com/pinobatch/croom-nes",
+   "bestanden": [
+    {
+     "url": "https://github.com/pinobatch/croom-nes/releases/download/v0.02a/croom.nes",
+     "naam": "Concentration Room.nes",
+     "sha256": "2ce17df1ad66a8a0533c0a8739f5b5ebe275c264924bbe350c42c5ac0394f20e",
+     "maat": 24592
+    }
+   ]
+  }
+ ]
+}
