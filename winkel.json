@@ -27,6 +27,53 @@
    ]
   },
   {
+   "id": "doom",
+   "naam": "Doom",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "GPL-2.0 + BSD",
+   "maker": "PrBoom (libretro) + Freedoom",
+   "bron": "https://github.com/libretro/libretro-prboom",
+   "uitleg": "De Doom-motor met Freedoom: twee hele vrije Doom-spellen vol levels, monsters en wapens. Heb je zelf DOOM.WAD gekocht? Zet hem in ZAKBOY > doom. X = schieten, A = deur open.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/doom/main.py",
+     "naam": "main.py",
+     "sha256": "aba62540c411cb584b8f87aa2b8609dd7bfd30246ca1dc9a6944ab07dec5878d",
+     "maat": 4724
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/doom/prboom.tgz",
+     "naam": "prboom.tgz",
+     "sha256": "212a65a781e739c37d23441a9adc9d1c029ebe3e4a30b059f59173e4b79e6a63",
+     "maat": 1295628
+    },
+    {
+     "url": "https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedoom-0.13.0.zip",
+     "naam": "freedoom-0.13.0.zip",
+     "sha256": "3f9b264f3e3ce503b4fb7f6bdcb1f419d93c7b546f4df3e874dd878db9688f59",
+     "maat": 24143781
+    }
+   ]
+  },
+  {
+   "id": "happie",
+   "naam": "HAPPIE",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Eet alle stippen in het doolhof en ontwijk de spookjes Brom, Pien, Kwak en Snor. Pak een grote stip en jij jaagt op hen! Een eigen spel in de stijl van de oude doolhof-hap-spellen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/happie/main.py",
+     "naam": "main.py",
+     "sha256": "ea0bad970ac1340f9481a37c0e7d84f53f6f22d155fac747221f9a4460c2b7e5",
+     "maat": 18904
+    }
+   ]
+  },
+  {
    "id": "muziek-sturen",
    "naam": "Muziek sturen",
    "soort": "python",
