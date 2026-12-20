@@ -71,7 +71,7 @@
    "zoom": 1.0,
    "licentie": "website",
    "maker": "WhatsApp",
-   "uitleg": "PROEF: de website van WhatsApp. Koppel hem met je telefoon, net als op een computer. Wacht 1 tot 2 minuten op de code. Select + X, Letters kleiner = meer in beeld. Zwaar voor de Pi: hij kan stoppen."
+   "uitleg": "PROEF: de website van WhatsApp. Wacht 1 tot 2 minuten, scrol omlaag (X + pijltje) en kies Log in with phone number. De code die je krijgt typ je in op je telefoon. Zwaar voor de Pi: hij kan stoppen."
   },
   {
    "id": "wikipedia",
