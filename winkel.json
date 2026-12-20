@@ -27,6 +27,23 @@
    ]
   },
   {
+   "id": "muziek-sturen",
+   "naam": "Muziek sturen",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Zet mp3's op je case via wifi, zonder de kaart eruit te halen. Open de app, typ het adres op je pc of telefoon en sleep je nummers erin. Ze staan daarna in de tegel Muziek.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/muziek-sturen/main.py",
+     "naam": "main.py",
+     "sha256": "92db308c94ad3a0a1e63984cb8ab28ad675aa12da6dab99228b00e86709172b3",
+     "maat": 8329
+    }
+   ]
+  },
+  {
    "id": "weer",
    "naam": "Weer",
    "soort": "python",
