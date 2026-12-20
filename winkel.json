@@ -114,6 +114,23 @@
    ]
   },
   {
+   "id": "fotos",
+   "naam": "Foto's",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Bekijk je foto's en tekeningen op de case: inzoomen, diavoorstelling en weggooien. Met Start zet je foto's van je telefoon of pc erop via wifi.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/fotos/main.py",
+     "naam": "main.py",
+     "sha256": "b5e12870c9a7bc8fd020851f9e4a8339753738682b2f839acf191aed111b2ad6",
+     "maat": 17184
+    }
+   ]
+  },
+  {
    "id": "weer",
    "naam": "Weer",
    "soort": "python",

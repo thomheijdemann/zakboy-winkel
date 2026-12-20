@@ -1,0 +1,127 @@
+{
+ "versie": "1.4",
+ "nodig": "1.4",
+ "uitleg": "Bijwerken via internet, kleuren en patronen kiezen in Instellingen, en de klok aan of uit.",
+ "bestanden": [
+  {
+   "pad": "Silkscreen-Bold.ttf",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/Silkscreen-Bold.ttf",
+   "sha256": "768476aa712d4f5c3e18d3bce80f980a8bd3f72b7094d22ec5e768df3acfed61",
+   "maat": 30632
+  },
+  {
+   "pad": "Silkscreen-OFL.txt",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/Silkscreen-OFL.txt",
+   "sha256": "86c5e9c9382cdcc5948704fdfe60f2aa164a719746931219a42736ecd9cefbd3",
+   "maat": 4394
+  },
+  {
+   "pad": "app.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/app.py",
+   "sha256": "551a79d33dcee3b2d3c1c6b5791215a2286c1bd98111ff0e8fe542936de3b642",
+   "maat": 2455
+  },
+  {
+   "pad": "begin.html",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/begin.html",
+   "sha256": "766f4d2c4de7255f90f57fd428afe38ac0ab6ff3b5a3ed10126dae44dbf564d8",
+   "maat": 1474
+  },
+  {
+   "pad": "browser.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/browser.py",
+   "sha256": "3f6922842e4e76766a6968a43d394c26389e3bbcbd09c682ed8fc151feb1d702",
+   "maat": 22908
+  },
+  {
+   "pad": "groei.sh",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/groei.sh",
+   "sha256": "6a4a2b7a2a299fed9ded7a93d055d36701ffe12bdbf6bafdb4e2c2262ad01ef9",
+   "maat": 1403
+  },
+  {
+   "pad": "kern-opties.cfg",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/kern-opties.cfg",
+   "sha256": "09c2236e34209b093608917bae0fda8d0d61c8c02c50636a64b822b41e52578d",
+   "maat": 78
+  },
+  {
+   "pad": "knoppen.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/knoppen.py",
+   "sha256": "33b4d5952ca67e8ffdf6d045e7e10cb7985a6ac926f9bb0e4bf22579dfdf26c7",
+   "maat": 4657
+  },
+  {
+   "pad": "logboek.sh",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/logboek.sh",
+   "sha256": "e4cacdc731326bc19423af02775b82a53176b58301c01766199c05e3733fb827",
+   "maat": 1625
+  },
+  {
+   "pad": "reclame.json",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/reclame.json",
+   "sha256": "03f72976fa18f354792c2b6541bc195e24063d5255434e8c5576f3016eafba10",
+   "maat": 991
+  },
+  {
+   "pad": "retroarch.cfg",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/retroarch.cfg",
+   "sha256": "7583399cc751098ede09c70063bae1d52ce89200a1e4942cf0f00e41e48c90db",
+   "maat": 1841
+  },
+  {
+   "pad": "speler.html",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/speler.html",
+   "sha256": "258c0a48390b2e6f5975b48e7c5a4f032e30bd0aa50b4383e38b7690b22d8acb",
+   "maat": 1616
+  },
+  {
+   "pad": "spelletjes.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/spelletjes.py",
+   "sha256": "ab9462d2b392ddbde0b1b3e93759b66665e8c1d1310c27771e39a65957551e32",
+   "maat": 8449
+  },
+  {
+   "pad": "start.sh",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/start.sh",
+   "sha256": "0d74fa62435b81e92e16bfea7c040186592ebfaee5713a9a17f9ffa5905dfbef",
+   "maat": 686
+  },
+  {
+   "pad": "teken.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/teken.py",
+   "sha256": "44115b0cdc6c4e03630758b2bf1020428814f44763884362c6aee29efcb30a9d",
+   "maat": 4416
+  },
+  {
+   "pad": "thema.ogg",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/thema.ogg",
+   "sha256": "d864265ad174d63462f50c50deed62a4b414a0fc2597599f403116e48a27b4e6",
+   "maat": 517537
+  },
+  {
+   "pad": "toetsen.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/toetsen.py",
+   "sha256": "87f52b36c4aa8fb394703315b563e5d217f25c95925bf0c8dec0a2380967b396",
+   "maat": 1062
+  },
+  {
+   "pad": "winkel.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/winkel.py",
+   "sha256": "4a02ab04758305772d25720a2f48347be50fac076df20c2610aa4bbb20785dab",
+   "maat": 6569
+  },
+  {
+   "pad": "youtube.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/youtube.py",
+   "sha256": "5188e3741944454caff6e6ffb76b5914638b8f7f333035ae7e81febba874bd44",
+   "maat": 3189
+  },
+  {
+   "pad": "zakboy.py",
+   "url": "https://thomheijdemann.github.io/zakboy-winkel/systeem/1.4/zakboy.py",
+   "sha256": "06df5429d9d418a870a1b8a78589ade34abd417b34e16d4a312a8751d9772ce0",
+   "maat": 43870
+  }
+ ]
+}

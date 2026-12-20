@@ -1,0 +1,25 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin">
+<style>html,body,#s{margin:0;width:100%;height:100%;background:#000;overflow:hidden;border:0}</style>
+<div id="s"></div>
+<script>
+const zeg = t => webkit.messageHandlers.speler.postMessage(String(t));
+let p, lijst = @LIJST@, nr = 0, mis = 0;
+const scrol = @SCROL@;
+function onYouTubeIframeAPIReady() {
+  p = new YT.Player('s', {width: '100%', height: '100%', videoId: lijst[0],
+    playerVars: {autoplay: 1, playsinline: 1, rel: 0, hl: 'nl', iv_load_policy: 3},
+    events: {onReady: () => { zeg('klaar'); p.playVideo(); }, onStateChange: stand, onError: fout}});
+}
+// korte filmpjes: een lijst onder elkaar. Afgelopen = nog een keer, niet toegestaan buiten YouTube = de volgende.
+function toon(stap) { nr = (nr + stap + lijst.length) % lijst.length; zeg('op ' + nr); p.loadVideoById(lijst[nr]); }
+function stand(e) { if (e.data === 1) mis = 0; if (scrol && e.data === 0) { p.seekTo(0, true); p.playVideo(); } zeg('stand ' + e.data); }
+function fout(e) { if (scrol && mis++ < 12) { lijst.splice(nr, 1); if (lijst.length) return toon(0); } zeg('fout ' + e.data); }
+function doe(k) {
+  if (k === 'op' || k === 'neer') { if (scrol && p && p.loadVideoById) toon(k === 'neer' ? 1 : -1); return; }
+  if (!p || !p.getPlayerState) return;
+  if (k === 'a') p.getPlayerState() === 1 ? p.pauseVideo() : p.playVideo();
+  else p.seekTo(Math.max(0, p.getCurrentTime() + (k === 'rechts' ? 10 : -10)), true);
+}
+</script>
+<script src="https://www.youtube.com/iframe_api" onerror="zeg('fout net')"></script>
+</html>
