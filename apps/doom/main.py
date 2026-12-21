@@ -5,6 +5,7 @@ import os
 import signal
 import subprocess
 import sys
+import time
 import zipfile
 
 from app import App, WIT, GRIJS
@@ -67,8 +68,28 @@ def speel(wad):
     opdracht = ["retroarch", "--config", os.path.join(THUIS, "retroarch.cfg"), "--appendconfig", extra,
                 "-L", os.path.join(MOTOR, "prboom_libretro.so"), wad]
     print("doom:", " ".join(opdracht), flush=True)
-    kind = subprocess.Popen(opdracht)
-    return kind.wait()
+    log = os.path.join(EIGEN, "log.txt")             # op ZAKBOY: ook op de pc te lezen
+    begin = time.monotonic()
+    with open(log, "w", encoding="utf-8", errors="replace") as f:
+        f.write("doom: " + " ".join(opdracht) + "\n")
+        f.flush()
+        kind = subprocess.Popen(opdracht + ["--verbose"], stdout=f, stderr=subprocess.STDOUT)
+        code = kind.wait()
+    if code == 0 and time.monotonic() - begin > 6:
+        return ""
+    return waarom(log, code)
+
+
+def waarom(log, code):
+    """De echte reden uit het logje halen, kort genoeg voor het scherm."""
+    try:
+        regels = open(log, encoding="utf-8", errors="replace").read().splitlines()
+    except OSError:
+        regels = []
+    fout = [r for r in regels if ("ERROR" in r or "rror" in r or "failed" in r.lower()) and "FindFileInDir" not in r]
+    tekst = (fout[-1] if fout else regels[-1] if regels else "").replace("[ERROR]", "").replace("[libretro ERROR]", "").strip()
+    print("doom stopte:", code, tekst, flush=True)
+    return f"Doom stopte (code {code}). {tekst}"[:150]
 
 
 def main():
@@ -84,6 +105,8 @@ def main():
     except (OSError, zipfile.BadZipFile) as fout:
         melding = f"Uitpakken lukt niet: {fout}"
     rijen = lijst()
+    if not os.path.exists(os.path.join(MOTOR, "prboom_libretro.so")):
+        melding = "De Doom-motor ontbreekt. Gooi Doom weg en haal hem opnieuw."
     while a.open:
         for k in a.knoppen():
             if k == "b":
@@ -93,14 +116,17 @@ def main():
             elif k in ("a", "start") and rijen:
                 import pygame
                 pygame.display.quit()           # scherm vrijgeven voor RetroArch
-                code = speel(rijen[kies][1])
-                melding = "" if code == 0 else f"Doom stopte (code {code})."
+                try:
+                    melding = speel(rijen[kies][1])
+                except OSError as fout:
+                    melding = f"RetroArch start niet: {fout}"
                 a = App(15)
                 rijen = lijst()
         d = a.doek
         a.balk("Doom", ROOD, "A = spelen   B = terug")
         if not rijen:
-            d.tekst(melding or "Geen levels gevonden.", 10, 40, 11, WIT)
+            for i, r in enumerate(d.regels(melding or "Geen levels gevonden.", 11, 300)[:6] if hasattr(d, "regels") else [melding]):
+                d.tekst(r, 10, 40 + i * 16, 11, WIT)
         for i, (t, _) in enumerate(rijen[:5]):
             y = 32 + i * 22
             if i == kies:
@@ -108,8 +134,10 @@ def main():
             d.tekst(t[:36], 12, y, 12, WIT, i == kies)
         y = 32 + min(len(rijen), 5) * 22 + 6
         if melding and rijen:
-            d.tekst(melding, 10, y, 10, ROOD)
-            y += 14
+            for r in d.regels(melding, 10, 300)[:4] if hasattr(d, "regels") else [melding]:
+                d.tekst(r, 10, y, 10, (255, 120, 110))
+                y += 13
+            y += 2
         for r in KNOPPEN:
             if y > 210:
                 break

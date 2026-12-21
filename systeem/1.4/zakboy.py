@@ -423,7 +423,7 @@ class Apps(Lijst):
     def toets(self, k):
         rij = self.rijen[min(self.n, len(self.rijen) - 1)]
         if k == "x" and rij[1]:
-            self.os.duw(AppScherm(self.os, rij[1]))
+            self.os.duw(AppScherm(self.os, rij[1], weg=True))       # meteen de vraag: weggooien?
         else:
             super().toets(k)
 
@@ -483,9 +483,10 @@ class AppScherm(Scherm):
     """Een app uit de winkel: uitleg, halen, bijwerken, openen, weggooien."""
     kleur = KLEUR["apps"]
 
-    def __init__(self, os_, a):
+    def __init__(self, os_, a, weg=False):
         super().__init__(os_)
-        self.a, self.titel, self.deel, self.melding, self.zeker = a, a["naam"][:20], None, "", False
+        self.a, self.titel, self.deel, self.melding, self.zeker = a, a["naam"][:20], None, "", weg
+        self.uit_lijst = weg
 
     @property
     def hulp(self):
@@ -505,6 +506,8 @@ class AppScherm(Scherm):
                 self.melding = "Weggegooid."
             if k in "xb":
                 self.zeker = False
+                if self.uit_lijst:          # vanuit Apps: na ja of nee meteen terug naar de lijst
+                    self.os.terug()
         elif k == "x" and stand != "nieuw":
             self.zeker = True
         elif k == "a" and stand == "heb":

@@ -30,7 +30,7 @@
    "id": "doom",
    "naam": "Doom",
    "soort": "python",
-   "versie": 1,
+   "versie": 2,
    "licentie": "GPL-2.0 + BSD",
    "maker": "PrBoom (libretro) + Freedoom",
    "bron": "https://github.com/libretro/libretro-prboom",
@@ -39,8 +39,8 @@
     {
      "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/doom/main.py",
      "naam": "main.py",
-     "sha256": "aba62540c411cb584b8f87aa2b8609dd7bfd30246ca1dc9a6944ab07dec5878d",
-     "maat": 4724
+     "sha256": "e06cff885851de2e85097e158db9a544e6988d25e00d364f3f1973ce7e8d8ec8",
+     "maat": 6173
     },
     {
      "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/doom/prboom.tgz",
