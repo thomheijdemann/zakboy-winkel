@@ -1,4 +1,5 @@
 """Tekenen op 320x240, netjes vergroot (2x) op een scherm van 640x480. Plat en vierkant."""
+import math
 import os
 import pygame
 
@@ -6,6 +7,32 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 ZWART, WIT, GRIJS = (16, 16, 18), (244, 244, 240), (120, 120, 126)
 
 ICONEN = {
+    "verder": """
+............
+..##........
+..####......
+..######....
+..########..
+..##########
+..##########
+..########..
+..######....
+..####......
+..##........
+............""",
+    "zoeken": """
+............
+...#####....
+..##...##...
+.##.....##..
+.#.......#..
+.#.......#..
+.##.....##..
+..##...###..
+...########.
+.........###
+..........##
+............""",
     "spellen": """
 ............
 ............
@@ -161,6 +188,11 @@ class Doek:
         x = self.ox + x * self.f
         x -= {"links": 0, "midden": p.get_width() // 2, "rechts": p.get_width()}[lijn]
         self.s.blit(p, (round(x), round(self.oy + y * self.f)))
+
+    def ster(self, x, y, r, kleur):
+        f = self.f
+        pygame.draw.polygon(self.s, kleur, [(self.ox + (x + math.sin(i * math.pi / 5) * r * (0.42 if i % 2 else 1)) * f,
+                                            self.oy + (y - math.cos(i * math.pi / 5) * r * (0.42 if i % 2 else 1)) * f) for i in range(10)])
 
     def icoon(self, naam, x, y, cel, kleur):
         for r, rij in enumerate(ICONEN[naam].strip("\n").split("\n")):

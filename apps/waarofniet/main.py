@@ -1,0 +1,24 @@
+"""ECHT OF NEP: een eigen app van ZAKBOY OS."""
+from zak import *
+
+
+class App(Zak):
+    Q = [("Een octopus heeft drie harten.", 1, "Twee voor de kieuwen, een voor de rest."), ("Honing kan duizenden jaren goed blijven.", 1, "Er zit bijna geen water in, dus bacterien groeien niet."), ("De maan geeft zelf licht.", 0, "De maan kaatst zonlicht terug."), ("Bananen groeien aan een boom.", 0, "Het is een reuzenplant zonder houten stam."), ("Een dag op Venus duurt langer dan een jaar op Venus.", 1, "Venus draait heel langzaam om zijn as."), ("Goudvissen onthouden maar drie seconden iets.", 0, "Ze kunnen dingen maandenlang onthouden."), ("Haaien bestaan al langer dan bomen.", 1, "Haaien zijn ruim 400 miljoen jaar oud."), ("De bliksem slaat nooit twee keer op dezelfde plek in.", 0, "Hoge torens worden heel vaak geraakt."), ("Een struisvogelei is een van de grootste cellen.", 1, "De dooier is in het begin een enkele cel."), ("Vleermuizen zijn blind.", 0, "Ze kunnen zien, en ze horen ook nog heel goed."), ("In de ruimte kan niemand je horen.", 1, "Geluid heeft lucht nodig, en die is er niet."), ("Kamelen bewaren water in hun bult.", 0, "Er zit vet in de bult."), ("Je botten zijn sterker dan beton van hetzelfde gewicht.", 1, "Bot is licht en heel sterk."), ("De Chinese Muur zie je makkelijk vanaf de maan.", 0, "Hij is veel te smal."), ("Wombats poepen blokjes.", 1, "Zo rolt het niet weg."), ("Een duizendpoot heeft precies duizend poten.", 0, "Meestal veel minder, en altijd paren."), ("Zeeotters houden elkaars poot vast als ze slapen.", 1, "Zo drijven ze niet uit elkaar."), ("De zon is een planeet.", 0, "De zon is een ster."), ("Een flamingo wordt roze van zijn eten.", 1, "Dat komt door kleurstof in garnaaltjes en algen."), ("Spinnen zijn insecten.", 0, "Insecten hebben zes poten, spinnen acht."), ("Nederland heeft meer fietsen dan mensen.", 1, "Er zijn ongeveer 23 miljoen fietsen."), ("Glas is gemaakt van zand.", 1, "Zand wordt gesmolten bij grote hitte."), ("Een slak kan niet zonder zijn huisje geboren worden.", 0, "Naaktslakken hebben helemaal geen huisje."), ("Koud water bevriest bij 0 graden.", 1, "Zoet water wel, zout water pas later."), ("De walvis is een vis.", 0, "Het is een zoogdier en ademt lucht."), ("Een koe heeft vier magen.", 0, "Het is een maag met vier delen."), ("Het hart van een blauwe vinvis is zo groot als een kleine golfkar.", 1, "Het weegt bijna 200 kilo."), ("Je kan niezen met je ogen open.", 1, "Moeilijk, maar het kan. Je ogen vallen er niet uit."), ("Mars is de grootste planeet.", 0, "Dat is Jupiter."), ("Licht gaat sneller dan geluid.", 1, "Daarom zie je bliksem eerst en hoor je later de donder."), ("Pinguins wonen op de Noordpool.", 0, "Ze wonen op het zuidelijk halfrond."), ("Een kolibrie kan achteruit vliegen.", 1, "Als enige vogel die dat echt goed kan."), ("Diamant is gemaakt van hetzelfde als potlood.", 1, "Allebei zijn het koolstof."), ("Mensen gebruiken maar 10 procent van hun hersenen.", 0, "Je gebruikt ze helemaal, alleen niet alles tegelijk."), ("Een nijlpaard kan sneller rennen dan jij.", 1, "Tot ongeveer 30 kilometer per uur."), ("De eerste computermuis was van hout.", 1, "Gemaakt in 1964.")]
+    def begin(self): self.r = random.sample(self.Q, 15); self.i, self.uit, self.reeks, self.t = 0, None, 0, 0
+    def stap(self, dt, nieuw):
+        self.t += dt
+        for k in nieuw:
+            if self.uit is None and k in ("links", "rechts"):
+                g = (k == "rechts") == bool(self.r[self.i][1]); self.uit = g; self.reeks = self.reeks + 1 if g else 0; self.score += 10 + self.reeks * 2 if g else 0; self.t = 0; self.piep(600 if g else 180, .25, "sinus", 1000 if g else 90); return
+            if self.uit is not None and k == "a" and self.t > .3:
+                self.i += 1; self.uit = None
+                if self.i == 15: self.i = 14; return self.af("WEETJES OP", self.score > 100)
+                return
+    def teken(self, d):
+        q, e, u = self.r[self.i]; d.vul((56, 34, 66)); d.blok(16, 30, 288, 100, WIT); r = d.regels(q, 15, 270); [d.mid(t, 76 - len(r) * 10 + j * 21, 15, ZWART) for j, t in enumerate(r)]
+        if self.uit is None: d.blok(16, 146, 136, 56, ROOD); d.blok(168, 146, 136, 56, GROEN); d.mid("< NEP", 160, 22, WIT, True, 84); d.mid("ECHT >", 160, 22, WIT, True, 236)
+        else: d.blok(16, 146, 288, 62, GROEN if self.uit else ROOD); d.mid(("Goed! " if self.uit else "Mis! ") + ("Het is echt." if e else "Het is nep."), 151, 13); d.lap(u, 160, 170, 11, 276, WIT, 15, "midden")
+        self.kop(d, self.score, f"{self.i + 1}/15", f"{self.reeks} op rij" if self.reeks > 1 else ""); d.mid("A = volgende" if self.uit is not None else "", 218, 11, GEEL)
+
+
+start(App, id='waarofniet', naam='ECHT OF NEP', kleur=(150, 60, 150), uitleg='Rare weetjes: zijn ze echt, of heb ik ze verzonnen? Na elk antwoord hoor je hoe het zit.', knop='Links = nep, rechts = echt')

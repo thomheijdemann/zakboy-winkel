@@ -3,9 +3,11 @@
 
 Op de pc:  python zakboy.py --proef   (pijltjes, Z=A, X=B, A=X, S=Y, Enter=Start, Shift=Select, H=home)
 """
+import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import threading
@@ -17,6 +19,7 @@ from knoppen import Knoppen
 from spelletjes import ALLE
 from teken import Doek, ZWART, WIT, GRIJS
 from toetsen import Bord
+import reserve
 import winkel
 import youtube
 
@@ -25,7 +28,7 @@ PROEF = "--proef" in sys.argv
 DATA = os.environ.get("ZAKBOY_DATA", "/zakboy")
 THUIS = os.path.expanduser("~/.config/zakboy")
 BEWAAR = os.path.join(THUIS, "instellingen.json")
-VERSIE = "1.4"
+VERSIE = "1.5"
 
 CORES = "/usr/lib/aarch64-linux-gnu/libretro"
 SYSTEMEN = {
@@ -41,11 +44,13 @@ APPS = [
     ("youtube", "YouTube", (112, 62, 178)),
     ("apps", "Apps", (18, 128, 138)),
     ("muziek", "Muziek", (226, 138, 24)),
+    ("zoeken", "Zoeken", (196, 66, 120)),
     ("instellingen", "Instellingen", (40, 136, 84)),
     ("uit", "Uitzetten", (66, 66, 74)),
 ]
 
 
+VERDER_KLEUR = (24, 150, 120)          # het scherm "Verder spelen", helemaal vooraan
 KLEUR = {a[0]: a[2] for a in APPS}
 UIT_KLEUR = (66, 66, 74)
 
@@ -71,6 +76,7 @@ def zet_thema(naam):
     kaart = {}
     for i, (_, _, k) in enumerate(APPS):
         kaart[k] = tuple(f(i, k))
+    kaart[VERDER_KLEUR] = tuple(f(3, VERDER_KLEUR))
     Doek.kleurmap = {} if naam == "Origineel" else kaart
 
 
@@ -124,7 +130,7 @@ def schrijf_veilig(pad, tekst):
 
 class Instellingen(dict):
     def __init__(self):
-        super().__init__(volume=70, draai=None, scores={}, menumuziek=True, gezocht=[], thema="Origineel", patroon="effen", klok=True)
+        super().__init__(volume=70, draai=None, scores={}, menumuziek=True, gezocht=[], thema="Origineel", patroon="effen", klok=True, laatst=None, fav=[])
         try:
             with open(BEWAAR, encoding="utf-8") as f:
                 self.update(json.load(f))
@@ -189,25 +195,43 @@ class Scherm:
 
 
 class Start(Scherm):
-    """Elke app is een heel scherm in zijn eigen kleur; links en rechts schuift ze voorbij."""
+    """Elke app is een heel scherm in zijn eigen kleur; links en rechts schuift ze voorbij. Helemaal vooraan: verder spelen."""
 
     def __init__(self, os_):
         super().__init__(os_)
         self.n, self.plek = 0, 0.0
+        self.had = os_.verder
+
+    @property
+    def tegels(self):
+        v = self.os.verder
+        return ([("verder", "Verder spelen", VERDER_KLEUR)] if v else []) + APPS
+
+    def bij(self):
+        """Komt "Verder" erbij of gaat hij weg, dan blijf je op dezelfde tegel staan."""
+        v = self.os.verder
+        if bool(v) != bool(self.had):
+            self.n = max(0, self.n + (1 if v else -1))
+            self.plek = self.n
+        self.had = v
 
     def toets(self, k):
+        t = self.tegels
         if k in ("links", "l"):
             self.n = max(0, self.n - 1)
         elif k in ("rechts", "r"):
-            self.n = min(len(APPS) - 1, self.n + 1)
+            self.n = min(len(t) - 1, self.n + 1)
         elif k in ("a", "start"):
-            naam = APPS[self.n][0]
-            if naam == "browser":
+            naam = t[self.n][0]
+            if naam == "verder":
+                self.os.speel_verder()
+            elif naam == "browser":
                 self.os.open_app(["/usr/bin/python3", os.path.join(HIER, "browser.py")], "Browser")
             else:
-                self.os.duw({"spellen": Spellen, "youtube": YouTube, "apps": Apps, "muziek": Muziek, "instellingen": Instel, "uit": Uit}[naam](self.os))
+                self.os.duw({"spellen": Spellen, "youtube": YouTube, "apps": Apps, "muziek": Muziek, "zoeken": Zoek, "instellingen": Instel, "uit": Uit}[naam](self.os))
 
     def tik(self, dt, knoppen):
+        self.bij()
         super().tik(dt, knoppen)
         weg = self.n - self.plek
         self.plek = self.n if abs(weg) < 0.003 else self.plek + weg * min(1, dt * 24)
@@ -217,7 +241,8 @@ class Start(Scherm):
         return self.plek != self.n
 
     def teken(self, d):
-        for i, (icoon, naam, kleur) in enumerate(APPS):
+        t = self.tegels
+        for i, (icoon, naam, kleur) in enumerate(t):
             x = (i - self.plek) * 320
             if abs(x) >= 320:
                 continue
@@ -225,8 +250,10 @@ class Start(Scherm):
             patroon(d, x, kleur, self.os.inst.get("patroon", "effen"))
             d.icoon(icoon, x + 100, 38, 10, WIT)
             d.tekst(naam, x + 160, 168, 24, WIT, True, "midden")
-        for i in range(len(APPS)):
-            d.blok(160 - len(APPS) * 7 + i * 14, 216, 8, 8, WIT if i == self.n else ZWART)
+            if icoon == "verder":
+                d.tekst(d.knip(self.os.verder["naam"], 13, 290), x + 160, 198, 12, WIT, lijn="midden")
+        for i in range(len(t)):
+            d.blok(160 - len(t) * 7 + i * 14, 219, 8, 8, WIT if i == self.n else ZWART)
         if self.os.toon_klok:
             d.tekst(time.strftime("%H:%M"), 312, 6, 12, WIT, lijn="rechts")
 
@@ -258,6 +285,23 @@ class Lijst(Scherm):
     def rechts_van(self, rij):
         return "", None
 
+    def sleutel(self, rij):
+        """Waaraan een favoriet te herkennen is; None = kan geen favoriet zijn."""
+
+    def ster(self):
+        """Y: ster erop of eraf. Favorieten staan bovenaan."""
+        wie = self.sleutel(self.rijen[self.n]) if self.rijen else None
+        if not wie:
+            return
+        fav = self.os.inst["fav"]
+        fav.remove(wie) if wie in fav else fav.append(wie)
+        self.os.inst.bewaar()
+        self.rijen = self.maak()
+        self.n = next((i for i, r in enumerate(self.rijen) if self.sleutel(r) == wie), 0)
+
+    def fav_eerst(self, rijen):
+        return sorted(rijen, key=lambda r: self.sleutel(r) not in self.os.inst["fav"])
+
     def teken(self, d):
         self.balk(d)
         if not self.rijen:
@@ -276,26 +320,88 @@ class Lijst(Scherm):
                 if kleur:
                     d.blok(312 - b, y + 5, b, 16, kleur)
                 d.tekst(label, 306, y + 7, 10, WIT if kleur or not op else ZWART, lijn="rechts")
-            d.tekst(d.knip(rij[0], 13, 290 - b), 10, y + 5, 13, ZWART if op else WIT)
+            x = 10
+            if self.os.inst["fav"] and self.sleutel(rij) in self.os.inst["fav"]:
+                d.ster(17, y + 13, 7, (230, 150, 20) if op else (250, 205, 60))
+                x = 28
+            d.tekst(d.knip(rij[0], 13, 300 - x - b), x, y + 5, 13, ZWART if op else WIT)
         if len(self.rijen) > 7:
             d.blok(317, 31 + 189 * self.van / len(self.rijen), 3, 189 * 7 / len(self.rijen), self.kleur)
 
 
 class Spellen(Lijst):
     titel, kleur = "Spellen", APPS[0][2]
+    hulp = "A speel   Y ster (staat dan vooraan)   B terug"
 
     def maak(self):
-        return [(s.naam, "eigen", s) for s in ALLE] + zoek_spellen()
+        return self.fav_eerst([(s.naam, "eigen", s) for s in ALLE] + zoek_spellen())
+
+    def sleutel(self, rij):
+        return "eigen:" + rij[0] if rij[1] == "eigen" else "spel:" + os.path.relpath(rij[2], DATA).replace(os.sep, "/")
 
     def rechts_van(self, rij):
         return ("ZAKBOY", self.kleur) if rij[1] == "eigen" else (SYSTEMEN[rij[1]][0], SYSTEMEN[rij[1]][3])
 
+    def toets(self, k):
+        if k == "y":
+            self.ster()
+        else:
+            super().toets(k)
+
     def kies(self, rij):
         naam, s, wat = rij
         if s == "eigen":
+            self.os.zet_laatst({"soort": "eigen", "naam": naam})
             return self.os.duw(SpelScherm(self.os, wat))
-        self.os.open_app(["retroarch", "--config", os.path.join(THUIS, "retroarch.cfg"),
-                          "--appendconfig", os.path.join(THUIS, s + ".cfg"), "-L", f"{CORES}/{SYSTEMEN[s][1]}_libretro.so", wat], naam)
+        spel = {"soort": "spel", "naam": naam, "systeem": s, "pad": os.path.relpath(wat, DATA).replace(os.sep, "/")}
+        if self.os.stand_van(spel, "auto") or self.os.stand_van(spel):
+            self.os.duw(SnelMenu(self.os, spel, bezig=False))      # je was al bezig: verder of opnieuw?
+        else:
+            self.os.start_spel(spel)
+
+
+class SnelMenu(Lijst):
+    """Home tijdens een spel. RetroArch bewaart bij het stoppen precies waar je was (.state.auto); opslaan is daar een kopie van
+    maken op de plek van Select + X (.state). Zo hoeft er niets over het spel heen getekend te worden."""
+    kleur, hulp = APPS[0][2], "A kies   links/rechts geluid   B naar het menu"
+
+    def __init__(self, os_, spel, bezig=True):
+        self.spel, self.bezig = spel, bezig
+        self.titel = spel["naam"][:22]
+        super().__init__(os_)
+
+    def maak(self):
+        r = []
+        if self.os.stand_van(self.spel, "auto"):
+            r.append(("Verder spelen", "verder"))
+            if self.bezig:
+                r.append(("Opslaan", "op"))
+        if self.os.stand_van(self.spel):
+            r.append(("Laden wat je opsloeg", "laad"))
+        return r + [("Geluid", "volume"), ("Opnieuw beginnen", "nieuw"), ("Stoppen" if self.bezig else "Terug", "stop")]
+
+    def rechts_van(self, rij):
+        return {"volume": f"{self.os.inst['volume']}%", "op": getattr(self, "melding", "")}.get(rij[1], ""), None
+
+    def toets(self, k):
+        if k in ("links", "rechts"):
+            self.os.volume(self.os.inst["volume"] + (10 if k == "rechts" else -10))
+        else:
+            super().toets(k)
+
+    def kies(self, rij):
+        wat = rij[1]
+        if wat == "volume":
+            return
+        if wat == "op":
+            self.melding = "bewaard!" if self.os.kopieer_stand(self.spel, "auto", "") else "lukt niet"
+            self.rijen = self.maak()
+            return
+        if wat == "laad" and not self.os.kopieer_stand(self.spel, "", "auto"):
+            return self.os.duw(Bericht(self.os, "Laden", "Dat lukte niet.\nIs de kaart vol?"))
+        self.os.terug()
+        if wat != "stop":
+            self.os.start_spel(self.spel, verder=wat != "nieuw")
 
 
 class SpelScherm(Scherm):
@@ -404,26 +510,51 @@ class Korte(Lijst):
         self.os.open_app(["/usr/bin/python3", os.path.join(HIER, "browser.py"), "--scrol", t], t)
 
 
+def groep_van(a):
+    """De soort van een app in de winkel: Puzzel, Actie, Handig..."""
+    g = a.get("groep")
+    return g[:16] if isinstance(g, str) and g else "Retro" if a["soort"] == "spel" else "Online" if a["soort"] == "site" else "Overig"
+
+
+def blader(lijst, k):
+    """Links en rechts: de volgende soort."""
+    s = lijst.soorten
+    lijst.soort = s[(s.index(lijst.soort) + (1 if k == "rechts" else -1)) % len(s)]
+    lijst.n, lijst.van, lijst.rijen = 0, 0, lijst.maak()
+
+
 class Apps(Lijst):
     """Wat je uit de winkel hebt, met de winkel zelf bovenaan."""
-    titel, kleur = "Apps", KLEUR["apps"]
-    hulp = "A open   X weggooien   B terug"
+    titel, kleur, aantal = "Apps", KLEUR["apps"], -1
+    hulp = "A open   Y ster   X weg   < > soort   B terug"
 
     def maak(self):
-        return [("App store", None)] + [(a["naam"], a) for a in self.os.winkel.apps()]
+        a = self.os.winkel.apps()
+        self.soorten = ["Alles"] + sorted({groep_van(q) for q in a})
+        self.soort = getattr(self, "soort", "Alles") if getattr(self, "soort", "Alles") in self.soorten else "Alles"
+        self.titel = "Apps" if self.soort == "Alles" else "Apps: " + self.soort
+        return [("App store", None)] + self.fav_eerst([(q["naam"], q) for q in a if self.soort in ("Alles", groep_van(q))])
+
+    def sleutel(self, rij):
+        return "app:" + rij[1]["id"] if rij[1] else None
 
     def rechts_van(self, rij):
         return ("ONLINE", self.kleur) if not rij[1] else ("PROEF", (190, 110, 20)) if rij[1].get("proef") else ("", None)
 
     def tik(self, dt, knoppen):
-        if len(self.rijen) != 1 + len(self.os.winkel.apps()):      # iets gehaald of weggegooid in de winkel
+        if self.aantal != len(self.os.winkel.apps()):      # iets gehaald of weggegooid in de winkel
             self.rijen = self.maak()
+            self.aantal = len(self.os.winkel.apps())
         super().tik(dt, knoppen)
 
     def toets(self, k):
         rij = self.rijen[min(self.n, len(self.rijen) - 1)]
         if k == "x" and rij[1]:
             self.os.duw(AppScherm(self.os, rij[1], weg=True))       # meteen de vraag: weggooien?
+        elif k == "y":
+            self.ster()
+        elif k in ("links", "rechts"):
+            blader(self, k)
         else:
             super().toets(k)
 
@@ -436,7 +567,7 @@ class Apps(Lijst):
 
 class Store(Lijst):
     titel, kleur = "App store", KLEUR["apps"]
-    hulp = "A bekijk   X opnieuw laden   B terug"
+    hulp = "A bekijk   < > soort   Y alles van deze soort   X opnieuw"
     SOORT = {"python": ("APP", (18, 128, 138)), "site": ("SITE", (32, 104, 196))}
 
     def __init__(self, os_):
@@ -445,7 +576,11 @@ class Store(Lijst):
 
     def maak(self):
         w = self.os.winkel
-        return sorted(((a["naam"], a) for a in w.lijst), key=lambda r: (w.stand(r[1]) != "update", r[1]["soort"] == "spel", r[0].lower()))
+        self.soorten = ["Alles"] + sorted({groep_van(a) for a in w.lijst})
+        self.soort = getattr(self, "soort", "Alles") if getattr(self, "soort", "Alles") in self.soorten else "Alles"
+        self.titel = f"< {'Store' if self.soort == 'Alles' else self.soort} >"
+        return sorted(((a["naam"], a) for a in w.lijst if self.soort in ("Alles", groep_van(a))),
+                      key=lambda r: (w.stand(r[1]) != "update", r[1]["soort"] == "spel", r[0].lower()))
 
     def laad(self):
         self.leeg, self.hulp = "Winkel openen...", Store.hulp
@@ -472,11 +607,171 @@ class Store(Lijst):
     def toets(self, k):
         if k == "x":
             self.laad()
+        elif k in ("links", "rechts"):
+            blader(self, k)
+        elif k == "y" and self.rijen:
+            nodig = [r[1] for r in self.rijen if self.os.winkel.stand(r[1]) != "heb" and not r[1].get("proef")]
+            self.os.duw(HaalAlles(self.os, self.soort, nodig) if nodig else Bericht(self.os, self.soort, "Je hebt ze allemaal al!"))
         else:
             super().toets(k)
 
     def kies(self, rij):
         self.os.duw(AppScherm(self.os, rij[1]))
+
+
+class HaalAlles(Scherm):
+    """Een hele soort in een keer halen, een voor een. Stoppen kan altijd: wat er al is blijft."""
+    kleur, beweegt = KLEUR["apps"], True
+
+    def __init__(self, os_, soort, apps):
+        super().__init__(os_)
+        self.titel, self.apps, self.i, self.deel, self.stand, self.fouten = soort[:20], apps, 0, 0.0, "vraag", 0
+
+    @property
+    def hulp(self):
+        return {"vraag": "A alles halen   B terug", "bezig": "B stoppen", "klaar": "A goed"}[self.stand]
+
+    def toets(self, k):
+        if k == "a" and self.stand == "vraag":
+            self.stand = "bezig"
+            threading.Thread(target=self.werk, daemon=True).start()
+        elif k == "b" and self.stand == "bezig":
+            self.stand = "klaar"
+        elif k in "ab" and self.stand != "bezig":
+            self.os.terug()
+
+    def werk(self):
+        for i, a in enumerate(self.apps):
+            if self.stand != "bezig":
+                return
+            self.i, self.deel = i, 0.0
+            try:
+                self.os.winkel.haal(a, lambda d: setattr(self, "deel", d))
+            except Exception as fout:
+                print("winkel:", a["id"], fout, flush=True)
+                self.fouten += 1
+                if self.fouten >= 3:
+                    break
+        else:
+            self.i = len(self.apps)
+        self.stand = "klaar"
+
+    def teken(self, d):
+        self.balk(d)
+        n, w = len(self.apps), self.os.winkel
+        if self.stand == "vraag":
+            mb = sum(w.maat(a) for a in self.apps) / 1e6
+            r = [f"{n} apps in een keer halen?", f"Samen {mb:.1f} MB.".replace(".", ",", 1), "Je kan ze los weer weggooien."]
+        elif self.stand == "bezig":
+            r = [f"{self.i + 1} van {n}", self.apps[self.i]["naam"], "Niet uitzetten!"]
+            d.blok(10, 150, 300, 14, (44, 44, 50))
+            d.blok(10, 150, 300 * min(1, (self.i + self.deel) / n), 14, WIT)
+        else:
+            r = [f"Klaar: {sum(w.stand(a) == 'heb' for a in self.apps)} van {n} apps staan erop.", "Niet alles lukte. Heb je wifi?" if self.fouten else "Je vindt ze bij Apps en Spellen."]
+        for i, t in enumerate(r):
+            d.tekst(d.knip(t, 13, 300), 10, 50 + i * 26, 13)
+
+
+class Zoek(Lijst):
+    """Een woord typen: spellen, apps, muziek en de winkel in een lijst."""
+    titel, kleur = "Zoeken", KLEUR["zoeken"]
+    hulp, leeg = "A open   X ander woord   B terug", "Druk op X en typ een paar letters"
+
+    def __init__(self, os_):
+        self.woord = ""
+        super().__init__(os_)
+
+    def tik(self, dt, knoppen):
+        if not self.woord and not getattr(self, "gevraagd", False):
+            self.gevraagd = True
+            return self.os.duw(Typ(self.os, "Wat zoek je?", self.vind))
+        super().tik(dt, knoppen)
+
+    def vind(self, t):
+        self.woord, self.n, self.van = t.strip().lower(), 0, 0
+        self.rijen, self.leeg = self.maak(), f"Niets gevonden met\n{t[:28]}"
+        self.titel = "Zoek: " + t[:14]
+
+    def maak(self):
+        if not self.woord:
+            return []
+        w, s = self.os.winkel, Spellen(self.os)
+        r = [(q[0], "spel", q) for q in s.rijen] + [(a["naam"], "app", a) for a in w.apps()]
+        r += [(os.path.splitext(os.path.basename(p))[0], "muziek", p) for p in zoek_muziek()]
+        r += [(a["naam"], "store", a) for a in w.lijst if w.stand(a) == "nieuw"]
+        r = [q for q in r if self.woord in q[0].lower() or q[1] in ("app", "store") and self.woord in (groep_van(q[2]) + " " + q[2].get("uitleg", "")).lower()]
+        return sorted(r, key=lambda q: (not q[0].lower().startswith(self.woord), self.woord not in q[0].lower()))
+
+    def rechts_van(self, rij):
+        if rij[1] == "spel":
+            return Spellen.rechts_van(self, rij[2])
+        return {"app": ("APP", KLEUR["apps"]), "muziek": ("MUZIEK", KLEUR["muziek"]), "store": ("HALEN", (190, 110, 20))}[rij[1]]
+
+    def toets(self, k):
+        if k == "x":
+            self.os.duw(Typ(self.os, "Wat zoek je?", self.vind))
+        else:
+            super().toets(k)
+
+    def kies(self, rij):
+        wat, q = rij[1:]
+        if wat == "spel":
+            Spellen(self.os).kies(q)
+        elif wat == "app":
+            self.os.start_winkel_app(q)
+        elif wat == "muziek":
+            self.os.speel(None if self.os.nummer == q else q, [q])
+        else:
+            self.os.duw(AppScherm(self.os, q))
+
+
+class Reserve(Lijst):
+    """Een reservekopie van scores, opgeslagen spellen en instellingen in ZAKBOY > reservekopie (een gewone zip)."""
+    titel, kleur = "Reservekopie", KLEUR["instellingen"]
+    hulp, zeker, melding = "A kies   B terug", None, ""
+
+    def maak(self):
+        return [("Nu een kopie maken", None)] + [(f"Terugzetten: {t}", p) for t, p in reserve.lijst(DATA)]
+
+    def toets(self, k):
+        if self.zeker:
+            if k == "a":
+                try:
+                    n = reserve.zet_terug(DATA, THUIS, self.zeker)
+                    self.os.inst.update(Instellingen())
+                    zet_thema(self.os.inst["thema"])
+                    self.melding = f"{n} bestanden teruggezet."
+                except Exception as fout:
+                    print("reserve:", fout, flush=True)
+                    self.melding = "Deze kopie is stuk. Niets veranderd."
+            if k in "ab":
+                self.zeker, self.rijen = None, self.maak()
+            return
+        self.melding = "" if k in ("op", "neer") else self.melding
+        super().toets(k)
+
+    def kies(self, rij):
+        if rij[1]:
+            self.zeker = rij[1]
+            return
+        self.os.inst.bewaar()
+        try:
+            n, naam = reserve.maak(DATA, THUIS)
+            self.melding = f"Bewaard: {n} bestanden in {naam}"
+        except Exception as fout:
+            print("reserve:", fout, flush=True)
+            self.melding = "Dat lukte niet. Is de kaart vol?"
+        self.rijen = self.maak()
+
+    def teken(self, d):
+        super().teken(d)
+        if self.zeker:
+            d.blok(20, 80, 280, 84, self.kleur)
+            for i, t in enumerate(("Deze kopie terugzetten?", "Nieuwere scores worden dan oud.", "Eerst maak ik een kopie van nu.", "A = ja    B = nee")):
+                d.tekst(t, 160, 86 + i * 18, 11, lijn="midden")
+        elif self.melding:
+            d.blok(0, 198, 320, 22, self.kleur)
+            d.tekst(d.knip(self.melding, 11, 304), 8, 202, 11)
 
 
 class AppScherm(Scherm):
@@ -555,7 +850,7 @@ class Instel(Lijst):
 
     def maak(self):
         return [("Geluid", "volume"), ("Menumuziek", "menumuziek"), ("Wifi", "wifi"), ("Kleuren", "thema"), ("Patroon", "patroon"), ("Klok", "klok"),
-                ("Scherm draaien", "draai"), ("Bijwerken", "bijwerk"), ("Over ZAKBOY OS", "over")]
+                ("Scherm draaien", "draai"), ("Reservekopie", "reserve"), ("Bijwerken", "bijwerk"), ("Over ZAKBOY OS", "over")]
 
     def rechts_van(self, rij):
         i = self.os.inst
@@ -592,6 +887,8 @@ class Instel(Lijst):
             return self.os.inst.bewaar()
         if rij[1] == "bijwerk":
             return self.os.duw(Bijwerk(self.os))
+        if rij[1] == "reserve":
+            return self.os.duw(Reserve(self.os))
         if rij[1] == "wifi":
             self.os.duw(Wifi(self.os))
         elif rij[1] == "over":
@@ -864,6 +1161,8 @@ class Zakboy:
         self.meet_op, self.meet_cpu, self.traagst = 0, None, 0.0
         self.meting("start", nieuw=True)
         self.winkel = winkel.Winkel(DATA, THUIS)
+        self.spel, self.verder = None, None
+        self.kijk_verder()
         self.stapel = [Start(self)]
         self.maak_retroarch()
         if not PROEF:
@@ -950,6 +1249,71 @@ class Zakboy:
     def terug(self):
         if len(self.stapel) > 1:
             self.stapel.pop()
+            if len(self.stapel) == 1:
+                self.kijk_verder()
+
+    # --- verder spelen en het snelmenu
+    def zet_laatst(self, wat):
+        if self.inst["laatst"] != wat:
+            self.inst["laatst"] = wat
+            self.inst.bewaar()
+        self.kijk_verder()
+
+    def kijk_verder(self):
+        """Wat er op de tegel Verder spelen staat; None als het spel weg is."""
+        v = self.inst["laatst"]
+        try:
+            if v["soort"] == "spel":
+                goed = v["systeem"] in SYSTEMEN and ".." not in v["pad"] and os.path.isfile(os.path.join(DATA, v["pad"]))
+            elif v["soort"] == "app":
+                goed = v["id"] in self.winkel.heb
+            else:
+                goed = any(s.naam == v["naam"] for s in ALLE)
+            self.verder = v if goed and isinstance(v["naam"], str) else None
+        except (KeyError, TypeError):
+            self.verder = None
+
+    def speel_verder(self):
+        v = self.verder
+        if v["soort"] == "spel":
+            self.start_spel(v, verder=True)
+        elif v["soort"] == "app":
+            self.start_winkel_app(self.winkel.heb[v["id"]])
+        else:
+            self.duw(SpelScherm(self, next(s for s in ALLE if s.naam == v["naam"])))
+
+    def stand_van(self, spel, soort=""):
+        """Het bestand van een opgeslagen stand: "" = Select + X, "auto" = waar je was toen je stopte. None als het er niet is."""
+        stam = os.path.splitext(os.path.basename(spel["pad"]))[0]
+        r = glob.glob(os.path.join(DATA, "opgeslagen", "**", glob.escape(stam) + ".state" + ("." + soort if soort else "")), recursive=True)
+        return r[0] if r else None
+
+    def kopieer_stand(self, spel, van, naar):
+        bron = self.stand_van(spel, van)
+        if not bron:
+            return False
+        doel = bron[:bron.rindex(".state")] + ".state" + ("." + naar if naar else "")
+        try:
+            shutil.copyfile(bron, doel + ".nieuw")
+            os.replace(doel + ".nieuw", doel)
+            return True
+        except OSError as fout:
+            print("stand:", fout, flush=True)
+            return False
+
+    def start_spel(self, spel, verder=False):
+        s = spel["systeem"]
+        self.zet_laatst(spel)
+        eigen = os.path.join(THUIS, "spel.cfg")
+        try:
+            with open(os.path.join(THUIS, s + ".cfg"), encoding="utf-8") as f:
+                basis = f.read()
+            schrijf_veilig(eigen, basis + f'savestate_auto_save = "true"\nsavestate_auto_load = "{"true" if verder else "false"}"\n')
+        except OSError as fout:
+            print("spel.cfg:", fout, flush=True)
+            eigen = os.path.join(THUIS, s + ".cfg")
+        self.open_app(["retroarch", "--config", os.path.join(THUIS, "retroarch.cfg"), "--appendconfig", eigen,
+                       "-L", f"{CORES}/{SYSTEMEN[s][1]}_libretro.so", os.path.join(DATA, spel["pad"])], spel["naam"], spel)
 
     def speel(self, pad, lijst=()):
         self.rij_muziek = list(lijst)
@@ -1005,8 +1369,8 @@ class Zakboy:
             print("meting:", fout, flush=True)
 
     # --- andere programma's ------------------------------------------------
-    def open_app(self, opdracht, naam):
-        self.nummer = None
+    def open_app(self, opdracht, naam, spel=None):
+        self.nummer, self.spel = None, spel
         if pygame.mixer.get_init():
             pygame.mixer.quit()          # geluid vrijgeven voor de emulator
         # meteen laten zien dat hij bezig is: starten duurt op een Zero 2 W een paar tellen
@@ -1024,6 +1388,8 @@ class Zakboy:
             self.thema()
 
     def start_winkel_app(self, a):
+        if a["soort"] != "spel":
+            self.zet_laatst({"soort": "app", "naam": a["naam"], "id": a["id"]})
         if a["soort"] == "site":
             self.open_app(["/usr/bin/python3", os.path.join(HIER, "browser.py"), "--app",
                            json.dumps({k: a[k] for k in ("naam", "url", "pc", "zoom") if k in a})], a["naam"])
@@ -1043,7 +1409,11 @@ class Zakboy:
             if code not in (0, -15) and not self.app_stop:
                 with open(os.path.join(THUIS, "app.log"), errors="replace") as f:
                     laatste = [r[-44:] for r in f.read().strip().splitlines()[-6:]]
+                self.spel = None
                 self.duw(Bericht(self, "Oeps", f"{self.app_naam[:30]} stopte (code {code}).\n" + "\n".join(laatste)))
+            elif self.spel and self.app_stop:        # home: het snelmenu van dit spel
+                self.duw(SnelMenu(self, self.spel))
+            self.spel = None
             return
         if "home" in knoppen and not self.app_stop:
             self.app.terminate()         # netjes: RetroArch bewaart dan eerst je spel

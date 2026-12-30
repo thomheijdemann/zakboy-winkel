@@ -3,6 +3,7 @@
  "apps": [
   {
    "id": "mijn-pc",
+   "groep": "Online",
    "naam": "Mijn pc (Roblox)",
    "soort": "python",
    "versie": 1,
@@ -28,6 +29,7 @@
   },
   {
    "id": "doom",
+   "groep": "Actie",
    "naam": "Doom",
    "soort": "python",
    "versie": 2,
@@ -58,6 +60,7 @@
   },
   {
    "id": "bouwblok",
+   "groep": "Maken",
    "naam": "BOUWBLOK 3D",
    "soort": "python",
    "versie": 1,
@@ -81,6 +84,7 @@
   },
   {
    "id": "happie",
+   "groep": "Actie",
    "naam": "HAPPIE",
    "soort": "python",
    "versie": 1,
@@ -98,6 +102,7 @@
   },
   {
    "id": "muziek-sturen",
+   "groep": "Online",
    "naam": "Muziek sturen",
    "soort": "python",
    "versie": 1,
@@ -115,6 +120,7 @@
   },
   {
    "id": "fotos",
+   "groep": "Maken",
    "naam": "Foto's",
    "soort": "python",
    "versie": 1,
@@ -132,6 +138,7 @@
   },
   {
    "id": "weer",
+   "groep": "Online",
    "naam": "Weer",
    "soort": "python",
    "versie": 1,
@@ -149,6 +156,7 @@
   },
   {
    "id": "tekenen",
+   "groep": "Maken",
    "naam": "Tekenen",
    "soort": "python",
    "versie": 1,
@@ -317,6 +325,2406 @@
      "naam": "Concentration Room.nes",
      "sha256": "2ce17df1ad66a8a0533c0a8739f5b5ebe275c264924bbe350c42c5ac0394f20e",
      "maat": 24592
+    }
+   ]
+  },
+  {
+   "id": "sterrenstorm",
+   "naam": "STERRENSTORM",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Golf na golf komen de vreemde schepen eraan. Elke vijfde golf een groot moederschip! A = schieten, B = bom.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/sterrenstorm/main.py",
+     "naam": "main.py",
+     "sha256": "709a07766b9b48167d6657445f1af357aebc25e2cfdb8a22cafc3e94037d7a2d",
+     "maat": 5625
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/sterrenstorm/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "rotsjager",
+   "naam": "ROTSJAGER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Draai je schip en schiet de rotsen in stukken. Pas op: kleine stukken zijn sneller! Links/rechts = draaien, op = gas, A = schieten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/rotsjager/main.py",
+     "naam": "main.py",
+     "sha256": "8d726ea91832920fc97771b62f69902ecb1121b395e87e725d771c355149b9c2",
+     "maat": 3302
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/rotsjager/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "vleermuis",
+   "naam": "VLEERMUISGROT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vlieg met de vleermuis door de grot. Hij wordt steeds smaller. Pak de vliegjes voor extra punten! A vasthouden = omhoog, loslaten = omlaag.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vleermuis/main.py",
+     "naam": "main.py",
+     "sha256": "df9251108edd367a66f438a8a8ce1ec7200d2ed14e89edca1da9abaae612ff2f",
+     "maat": 2811
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vleermuis/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "dakloper",
+   "naam": "DAKLOPER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Ren over de daken van de stad. Spring over gaten en antennes, en pak de munten. A = springen (twee keer = dubbele sprong).",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dakloper/main.py",
+     "naam": "main.py",
+     "sha256": "cab6c82b96fe1d056a589989cb67d0c740c6dda4b9f0b748a92c924374077617",
+     "maat": 3522
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dakloper/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "wolkenklim",
+   "naam": "WOLKENKLIM",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Spring van wolk naar wolk, zo hoog als je kan. Donkere wolken breken en veren geven een superspring! Links/rechts = sturen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wolkenklim/main.py",
+     "naam": "main.py",
+     "sha256": "7c63f3f7063bf6eeb0f2369d460c0bb17bb1d4e9f4eead5cd95d6641cd5c498a",
+     "maat": 2631
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wolkenklim/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "flipperkast",
+   "naam": "FLIPPERKAST",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Echt flipperen: bumpers, doelwitten en drie ballen. Raak alle vijf de lampjes voor een extra bal! Links of L = linker flipper, A of R = rechter flipper, neer = lanceren.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/flipperkast/main.py",
+     "naam": "main.py",
+     "sha256": "88d6432ca95745e0985ae6fcc3fc7c552433934f1daa7139885b6976f8d892c1",
+     "maat": 4714
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/flipperkast/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "duikboot",
+   "naam": "DUIKBOOT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Duik naar de schatten op de zeebodem en breng ze boven. Pas op voor haaien, en kijk naar je lucht! Pijltjes = varen, A = torpedo.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/duikboot/main.py",
+     "naam": "main.py",
+     "sha256": "bd38066425c838e839e56509138c704763b39e832969ab3c33068f64a716c407",
+     "maat": 4156
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/duikboot/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "fruitvangen",
+   "naam": "FRUITVANGER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vang al het fruit in je mand, maar laat de bommen vallen! Een ster maakt je mand even groter. Links/rechts = lopen, A = rennen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/fruitvangen/main.py",
+     "naam": "main.py",
+     "sha256": "41c37f63fc7bdb7b0acd1a03d2e18d24362faae90d66cf242a570584ccd0309f",
+     "maat": 2770
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/fruitvangen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "mollenmep",
+   "naam": "MOLLENMEP",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Mollen in de tuin! Loop naar het goede gat en mep. De mol met de helm heeft twee meppen nodig, en de tuinkabouter mag je niet raken. Pijltjes = kiezen, A = meppen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mollenmep/main.py",
+     "naam": "main.py",
+     "sha256": "c39a9444fc9addd1afdce12c3f127f574f73c50a274335764bf372f99eb21fd3",
+     "maat": 2704
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mollenmep/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "tankveld",
+   "naam": "TANKVELD",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Versla alle vijandelijke tanks op het veld. Muren kun je kapotschieten, staal niet. Elk veld is anders. Pijltjes = rijden, A = schieten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tankveld/main.py",
+     "naam": "main.py",
+     "sha256": "e3b0303b3f4b412d92e6c1d883fff078364dc780276926a88aa9b2bec2af96ae",
+     "maat": 4723
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tankveld/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "bergrace",
+   "naam": "BERGRACE",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Scheur over de bergweg en haal iedereen in. Haal de volgende boog voordat je tijd op is! Links/rechts = sturen, A = gas, B = remmen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bergrace/main.py",
+     "naam": "main.py",
+     "sha256": "d8e1e7152af4709203b8b34da5769a9baa50204306054c94e00feff295c2d16e",
+     "maat": 4247
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bergrace/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "egelpad",
+   "naam": "EGELPAD",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Help de egel veilig naar de overkant: drukke wegen, rivieren met boomstammen en treinen. Hoe ver kom jij? Pijltjes = stap.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/egelpad/main.py",
+     "naam": "main.py",
+     "sha256": "d98b2c7c1c4266b46fa1650519b0230760489c2e20cc8c501d8f24ba96ec5b8b",
+     "maat": 4388
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/egelpad/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "bever",
+   "naam": "BEVER KNAAGT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Knaag de boom om! Stap op tijd naar de andere kant, want er komen takken omlaag. Hoe sneller je knaagt, hoe meer tijd. Links en rechts (of B en A) = knagen aan die kant.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bever/main.py",
+     "naam": "main.py",
+     "sha256": "1ffcd8c681ac5f06458be5122e2a76f304c8818a42b42ecb093bd35a0baabe5a",
+     "maat": 2703
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bever/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "maanlander",
+   "naam": "MAANLANDER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Land zacht en recht op het groene platform. Hoe minder brandstof je gebruikt, hoe meer punten. Op of A = motor, links/rechts = draaien.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/maanlander/main.py",
+     "naam": "main.py",
+     "sha256": "2961c24a810fb77d091b85ab91bcf5776c14f8e0bc65f5d15ddf2e60b6cf9d2e",
+     "maat": 3314
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/maanlander/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "omkeerder",
+   "naam": "OMKEERDER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Je robot rent vanzelf. Draai de zwaartekracht om en loop over het plafond, langs alle pinnen. A = zwaartekracht omdraaien.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/omkeerder/main.py",
+     "naam": "main.py",
+     "sha256": "6635162a53cdc40529db5e91e5979292847eb7da3518b957bcf4ab44674378aa",
+     "maat": 2647
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/omkeerder/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "torenstapel",
+   "naam": "TORENSTAPEL",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Laat elke verdieping precies op de vorige vallen. Wat uitsteekt valt eraf. Precies goed? Dan groeit je toren weer. A = laten vallen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/torenstapel/main.py",
+     "naam": "main.py",
+     "sha256": "587b5c113b3ca822f6d1980d919bb47e1df624f0153b03e0c9b0e6cc51a75517",
+     "maat": 2432
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/torenstapel/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "schildwacht",
+   "naam": "SCHILDWACHT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Bescherm de planeet! Draai het schild voor de meteoren. Vang harten op voor extra leven. Links/rechts of B/A = schild draaien.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schildwacht/main.py",
+     "naam": "main.py",
+     "sha256": "7bb9802a0631f01187f9bab6b682c0b738d7919e75a526808fef093671c852be",
+     "maat": 2290
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schildwacht/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "vissen",
+   "naam": "STIL WATER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Een rustig meer vol vissen. Gooi je lijn uit, wacht op de hap en haal hem binnen zonder dat je lijn breekt. Vang alle tien soorten! A = gooien, slaan en draaien. X = visboek.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vissen/main.py",
+     "naam": "main.py",
+     "sha256": "bd21852fc7b0d29d5e7eac2c4446769f148d86e11cb1389b67765ef45cb1eafa",
+     "maat": 5941
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vissen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "boogschieten",
+   "naam": "BOOGSCHUTTER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Tien pijlen. Let op de wind en op je trillende hand. Raak de roos! Pijltjes = mikken, A = schieten, B = adem inhouden.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/boogschieten/main.py",
+     "naam": "main.py",
+     "sha256": "86d3b76e629b1c9878204493bd8f32629d9da503b375736b254386973bd21aab",
+     "maat": 2789
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/boogschieten/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "minigolf",
+   "naam": "MINIGOLF",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Negen eigen banen met muren, zand en water. Zo min mogelijk slagen! Links/rechts = richten, A vasthouden = kracht.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/minigolf/main.py",
+     "naam": "main.py",
+     "sha256": "a50f9f9394adb177c4296af309b22f2149934ed00f564882dc98561e828e0e1c",
+     "maat": 4442
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/minigolf/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "penalty",
+   "naam": "PENALTYKONING",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Schiet penalty's en houd ze daarna zelf tegen. Vijf om vijf, gelijk is doorgaan! Richten met de pijltjes, A = schieten of duiken.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/penalty/main.py",
+     "naam": "main.py",
+     "sha256": "76690cf8b848f53008a58894657112172dd1a7ee09353bf03213c0601e7ee46e",
+     "maat": 4166
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/penalty/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "basketbal",
+   "naam": "KORFREGEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Een minuut om zoveel mogelijk ballen te gooien. De korf gaat bewegen, en drie op rij zet de bal in vuur! Op/neer = hoek, A vasthouden = kracht.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/basketbal/main.py",
+     "naam": "main.py",
+     "sha256": "e293df3a437b3853436ed0eb960e35c05e494704a5100e7626e371f8218eff96",
+     "maat": 3471
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/basketbal/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "bowlen",
+   "naam": "KEGELBAAN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Tien beurten bowlen met echte botsende kegels en de echte puntentelling. Links/rechts = plek, A = richting vast, A = gooien.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bowlen/main.py",
+     "naam": "main.py",
+     "sha256": "8c0d5e5c8bb4f49fd820d2d3da9c6acfa503816becf6092aa4b9ded37754e8f5",
+     "maat": 5157
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bowlen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "tennis",
+   "naam": "PIXELTENNIS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Sla de bal langs de ander. Raak hem met de rand voor een scherpe hoek. Wie het eerst 7 heeft wint. Op/neer = lopen, A = harde klap.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tennis/main.py",
+     "naam": "main.py",
+     "sha256": "fd2515c274cab0ad6b68a91f95cc591a40a6b8991d8ef08dcd5b1929f3f5f780",
+     "maat": 2441
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tennis/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "skiberg",
+   "naam": "SKIBERG",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Ski de berg af, tussen de poortjes door. Mis er geen, ontwijk de bomen en vlucht voor de lawine! Links/rechts = sturen, neer = sneller.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/skiberg/main.py",
+     "naam": "main.py",
+     "sha256": "66bbf3ce4437e69c7ce0147f81827405f22668f087b673acd29cba03ae78c121",
+     "maat": 3859
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/skiberg/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "monsternacht",
+   "naam": "MONSTERNACHT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Overleef de nacht. Je schiet vanzelf op het dichtste monster. Pak lichtjes, kies krachten, en houd vijf minuten vol! Pijltjes = lopen, A = kracht kiezen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/monsternacht/main.py",
+     "naam": "main.py",
+     "sha256": "acb8ea4afb0d116d07e11f3218aa4a81c106c69a09b61d692cb7af2dae916e7b",
+     "maat": 6269
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/monsternacht/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "torenwacht",
+   "naam": "TORENWACHT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Zet torens langs het pad en houd de slijmpjes tegen. Vier soorten torens en twintig golven. Pijltjes = plek, A = bouwen of beter maken, X = soort, Y = verkopen, B = golf starten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/torenwacht/main.py",
+     "naam": "main.py",
+     "sha256": "b1ed93e9f070bd3664117f24fce6d1f6bd2cfd92ba8998f9a99c87bd3aaf2a35",
+     "maat": 5679
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/torenwacht/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "kerker",
+   "naam": "KERKER VAN KROM",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Daal af in een kerker die elke keer anders is. Jij doet een stap, dan de monsters. Zoek de trap, word sterker, versla Krom op diepte 8! Pijltjes = lopen en slaan, A = drankje, B = wachten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kerker/main.py",
+     "naam": "main.py",
+     "sha256": "cb42765827d7d1f6432b70c717c11a31af9e4ebe7723fef828e4658505e08c45",
+     "maat": 6981
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kerker/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "lantaarn",
+   "naam": "LANTAARN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Een donker doolhof en een lamp die langzaam uitgaat. Pak olie, vind de deur. Elk doolhof wordt groter. Pijltjes = lopen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/lantaarn/main.py",
+     "naam": "main.py",
+     "sha256": "fa090fc782fa3b4de4b1147241f2b0ff1b60915a948155b6fcb847e17df71027",
+     "maat": 3077
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/lantaarn/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "gangen",
+   "naam": "GANGEN 3D",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Loop in echt 3D door een doolhof. Zoek de drie sleutels en daarna de uitgang, zo snel als je kan. Op/neer = lopen, links/rechts = draaien, A = kaart.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/gangen/main.py",
+     "naam": "main.py",
+     "sha256": "e0ce106da5a579f2d8ef85dc3a276b5f9ba8b17193746be7ce9feb681bf37466",
+     "maat": 4767
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/gangen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "jetpak",
+   "naam": "JETPAK JOOP",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Joop heeft een zelfgebouwde jetpak. Verzamel munten in de fabriek en ontwijk stroomhekken en raketten. A vasthouden = vliegen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/jetpak/main.py",
+     "naam": "main.py",
+     "sha256": "2b983d9fbc57c11e668712725c6a6f20a581126cb3735ce95e4b7cb005a9275e",
+     "maat": 4142
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/jetpak/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "laserdans",
+   "naam": "LASERDANS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Dans tussen de lasers. Eerst zie je een dunne lijn, dan komt de straal. Hoe lang houd jij het vol? Pijltjes = bewegen, A = schuiven (even onraakbaar).",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/laserdans/main.py",
+     "naam": "main.py",
+     "sha256": "47335c90cf6cad994db054b04f196df527675940b19d46842de82bbb50946349",
+     "maat": 3373
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/laserdans/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "graver",
+   "naam": "GRAAFMACHIEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Graaf steeds dieper naar edelstenen. Rij op tijd terug omhoog, verkoop alles en koop een betere machine. Hij onthoudt je mijn! Pijltjes = graven en rijden, A = winkel (boven).",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/graver/main.py",
+     "naam": "main.py",
+     "sha256": "30b3015029b299944bdcb614232dfbd07565b0bc084908218bfbdc80fbf03947",
+     "maat": 6369
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/graver/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "kanonduel",
+   "naam": "KANONDUEL",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Twee kanonnen op heuvels en veel wind. Raak de ander voordat hij jou raakt. Ook leuk met z'n tweeen op een case! Op/neer = hoek, links/rechts = kracht, A = vuur.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kanonduel/main.py",
+     "naam": "main.py",
+     "sha256": "6f65155e273fd32bb1d529d542beb6960a79c5c5d5654f00e747dac8e1b9a7ba",
+     "maat": 4503
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kanonduel/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "bijenveld",
+   "naam": "BIJENVELD",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Onder sommige tegels slaapt een bij. De cijfers vertellen hoeveel bijen ernaast zitten. Maak alles open, maar wek geen bij! A = openen, X = bloem neerzetten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bijenveld/main.py",
+     "naam": "main.py",
+     "sha256": "74a9689028dbef353c45dbf3e22bf6837c979ff8dd76addb7a97e7ac32ab6a95",
+     "maat": 3130
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bijenveld/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "pakhuis",
+   "naam": "PAKHUIS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Duw alle kisten op de gele plekken. Trekken kan niet, dus denk vooruit! Dertig eigen puzzels, en ze zijn allemaal op te lossen. Pijltjes = lopen, B = stap terug, X = opnieuw, L/R = puzzel.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/pakhuis/main.py",
+     "naam": "main.py",
+     "sha256": "341290e3dcd24963c6ebe7da0488c2179a626f4945ad5d5bfe1f0289b6502157",
+     "maat": 4192
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/pakhuis/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "lampenplein",
+   "naam": "LAMPENPLEIN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Druk op een lamp en ook de lampen ernaast klappen om. Krijg jij het hele plein donker? Pijltjes = kiezen, A = schakelen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/lampenplein/main.py",
+     "naam": "main.py",
+     "sha256": "5a3c07266e3872190b9f3630d2812cbba67d0b3754924c53674da2044c2bfaff",
+     "maat": 2102
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/lampenplein/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "schuifbeeld",
+   "naam": "SCHUIFBEELD",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Schuif de stukken tot het plaatje weer klopt. Vier eigen plaatjes, in 3x3 of 4x4. Pijltjes = schuiven, A vasthouden = voorbeeld, X = ander plaatje.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schuifbeeld/main.py",
+     "naam": "main.py",
+     "sha256": "dd76779a27602c1d3e9a8555b41cae5279ae0111995eff6c0f44cade9265315e",
+     "maat": 3957
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schuifbeeld/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "sudoku",
+   "naam": "SUDOKU",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Elke keer een nieuwe sudoku, altijd met maar een oplossing. Hij bewaart waar je was. A = volgend cijfer, B = vorig, X = leeg, Y = hint.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/sudoku/main.py",
+     "naam": "main.py",
+     "sha256": "ea2d27c976293eee4b64540161dc9315843a164994077e917512cb03f0e22592",
+     "maat": 3603
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/sudoku/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "tweelingen",
+   "naam": "TWEELINGEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Draai twee kaarten om en zoek dezelfde diertjes. Alleen op snelheid, of met z'n tweeen om de beurt. Pijltjes = kiezen, A = omdraaien.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tweelingen/main.py",
+     "naam": "main.py",
+     "sha256": "da5067cda22fbc6e47750dadf319df874f07222877e08ea0e3b1a66a046903d7",
+     "maat": 3427
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tweelingen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "verfvlek",
+   "naam": "VERFVLEK",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Je verf begint linksboven. Kies steeds een kleur, dan groeit je vlek. Verf het hele doek voor je beurten op zijn! Links/rechts = kleur, A = verven.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/verfvlek/main.py",
+     "naam": "main.py",
+     "sha256": "5568b9a706c2a791347acc75f2feaf2ebbdb9999d6b8097e52df083885f62213",
+     "maat": 2270
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/verfvlek/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "steengoed",
+   "naam": "STEENGOED",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Wissel twee stenen en maak rijen van drie of meer. Lange rijen geven meer tijd, en een vallende reeks geeft bonus! Pijltjes = kiezen, A vasthouden + pijltje = wisselen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/steengoed/main.py",
+     "naam": "main.py",
+     "sha256": "7548ef9195d6fd92a88b10dae2fc7da3394383b661b28c39f0751e1fab8d9141",
+     "maat": 4459
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/steengoed/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "waterleiding",
+   "naam": "WATERLEIDING",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Draai de buizen zodat het water uit de kraan bij alle kranen komt. Alles moet vast zitten! Pijltjes = kiezen, A = rechtsom, B = linksom.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/waterleiding/main.py",
+     "naam": "main.py",
+     "sha256": "55662e463459de6a8f7f98293150f03c31d0cc24c7c9f96a305ff3048c44f548",
+     "maat": 3183
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/waterleiding/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "lettersmid",
+   "naam": "LETTERSMID",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "De letters liggen op het aambeeld. Smeed er zoveel mogelijk woorden van voordat de tijd om is! Links/rechts = letter, A = kiezen, B = wis, Y = woord klaar.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/lettersmid/main.py",
+     "naam": "main.py",
+     "sha256": "e9e388e2eefb4e70fb1e3ac71401ef64ce963ed20e892a20d4d6b114277cf1e4",
+     "maat": 7731
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/lettersmid/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "robotraad",
+   "naam": "RAAD EN RED",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Raad het woord, letter voor letter. Bij elke fout verliest robot Bliek een stuk batterij. Houd hem aan! Pijltjes = letter, A = raden.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/robotraad/main.py",
+     "naam": "main.py",
+     "sha256": "751fdd5ef4bca91763aa1e4b6a13750fa4d10e638fb19b672c478a6a2af25f1b",
+     "maat": 3528
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/robotraad/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "woordenbos",
+   "naam": "WOORDENBOS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Zeven woorden zitten verstopt tussen de letters: recht, schuin en soms achterstevoren. Vind ze allemaal! Pijltjes = lopen, A = begin, A = eind.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/woordenbos/main.py",
+     "naam": "main.py",
+     "sha256": "c4f1899d4412086b8d9f1e2b853669144a729a6b6ae359049fc34b53a1bd13c7",
+     "maat": 3111
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/woordenbos/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "kluiskraker",
+   "naam": "KLUISKRAKER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Kraak de kluis! Na elke poging zie je hoeveel cijfers goed staan (groen) en hoeveel wel meedoen maar verkeerd staan (geel). Pijltjes = cijfers, A = proberen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kluiskraker/main.py",
+     "naam": "main.py",
+     "sha256": "d5b0fd3a51c92b95146d91160f29b12b09217ad159c4f5d98bed797c7541aeff",
+     "maat": 2586
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kluiskraker/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "schijventoren",
+   "naam": "SCHIJVENTOREN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Verplaats de hele toren naar rechts. Een voor een, en nooit een grote schijf op een kleine! Links/rechts = paal, A = pakken en neerzetten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schijventoren/main.py",
+     "naam": "main.py",
+     "sha256": "b0272ac9290fbf7262dfacfeb4f3a5748e7e4e73e59cdd6a5cc89bf599971673",
+     "maat": 2117
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schijventoren/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "paardentocht",
+   "naam": "PAARDENTOCHT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Spring als het schaakpaard over het bord. Elk vakje maar een keer. Hoeveel haal jij er? Pijltjes = kiezen, A = springen, B = terug.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/paardentocht/main.py",
+     "naam": "main.py",
+     "sha256": "2b09df73083573fbdfc0fcc7402e93ba4cbeed47c5b6b90919bc53181269665f",
+     "maat": 2445
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/paardentocht/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "hokjesplaat",
+   "naam": "HOKJESPLAAT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "De cijfers vertellen hoeveel hokjes op rij gekleurd zijn. Kleur ze goed en er komt een plaatje uit. Twaalf eigen plaatjes. A = kleuren, B = kruisje, L/R = plaatje.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/hokjesplaat/main.py",
+     "naam": "main.py",
+     "sha256": "0f0011951ce17c8848090d71a0242e0dcf5747be14aba6fbc76aa0f5684c8c0b",
+     "maat": 3833
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/hokjesplaat/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "ploppers",
+   "naam": "PLOPPERS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Plop groepen van dezelfde kleur. Hoe groter de groep, hoe meer punten. Krijg je het hele veld leeg? Pijltjes = kiezen, A = plop.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ploppers/main.py",
+     "naam": "main.py",
+     "sha256": "6929b140015502f8ea4346ed0b56cf923d5652853f40a0f923ed27fa0fd5b4cd",
+     "maat": 2362
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ploppers/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "reageerbuis",
+   "naam": "REAGEERBUIS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Giet de drankjes over tot elke buis maar een kleur heeft. Je kan alleen op dezelfde kleur gieten, of in een lege buis. Links/rechts = buis, A = kiezen en gieten, B = terug, X = opnieuw.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/reageerbuis/main.py",
+     "naam": "main.py",
+     "sha256": "8ad46a86499e33d5b90b0f7d9d24b8658bae46dad76fe02963856112da176354",
+     "maat": 3680
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/reageerbuis/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "spiegelpaleis",
+   "naam": "SPIEGELPALEIS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Draai de spiegels en stuur de lichtstraal naar alle kristallen. Pijltjes = kiezen, A = spiegel draaien.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spiegelpaleis/main.py",
+     "naam": "main.py",
+     "sha256": "407039b106de8390131af725e4b78abe19a85a498d0d855ae11e0d50b0f09f1e",
+     "maat": 3464
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spiegelpaleis/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "echo",
+   "naam": "ECHOKAMER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vier trommels spelen een ritme voor. Speel het precies na. Elke ronde komt er een klank bij, en soms moet het achterstevoren! Pijltjes = trommels.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/echo/main.py",
+     "naam": "main.py",
+     "sha256": "a5f185ae24d4a6d1378a1f0cc3790662c8a4c985d2feee543e92c36fadd787a4",
+     "maat": 2391
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/echo/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "vieropeenrij",
+   "naam": "VIER OP EEN RIJ",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Laat je schijf vallen en maak er vier op een rij: recht of schuin. Tegen de case, of met z'n tweeen. Links/rechts = kolom, A = laten vallen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vieropeenrij/main.py",
+     "naam": "main.py",
+     "sha256": "2adb6946fd9dca7bb9dac2cc209ed6f213620406482c764443b1b0b38ec376db",
+     "maat": 4092
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vieropeenrij/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "boterkaas",
+   "naam": "BOTER KAAS X",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Boter, kaas en eieren met een draai: je hebt er maar drie. Zet je een vierde, dan verdwijnt je oudste! Gelijkspel bestaat niet. Pijltjes = kiezen, A = zetten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/boterkaas/main.py",
+     "naam": "main.py",
+     "sha256": "d5d5d7bcf96987a31191c1f0b20215e6507cd0ad549cc56c2c6cc74c2ef92d82",
+     "maat": 3029
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/boterkaas/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "dammen",
+   "naam": "DAMMEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Dammen op een klein bord. Slaan moet! Met een dam mag je ook achteruit. Tegen de case of samen. Pijltjes = kiezen, A = pakken en zetten, B = terugzetten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dammen/main.py",
+     "naam": "main.py",
+     "sha256": "0cd5698c78c82cc8bce65afb69c9cdeeb67431d86ad2167343e60a159d3bc1f0",
+     "maat": 4691
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dammen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "schaken",
+   "naam": "SCHAKEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Echt schaken, met rokeren, en passant en promoveren. Drie niveaus, of samen op een case. Pijltjes = kiezen, A = pakken en zetten, B = terug, X = zet terugnemen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schaken/main.py",
+     "naam": "main.py",
+     "sha256": "278921ad0bc6b4c95d4a91134ae43ed34957a6f8e265b663139f420bdd647964",
+     "maat": 9451
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schaken/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "omkeerstenen",
+   "naam": "DAG EN NACHT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Sluit de stenen van de ander in en ze worden van jou: zon tegen maan. Wie heeft aan het eind de meeste? Pijltjes = kiezen, A = zetten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/omkeerstenen/main.py",
+     "naam": "main.py",
+     "sha256": "b17ff9ccf5caa1e9ea6424b809322914212936589be2295d35863c8880198f1b",
+     "maat": 3585
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/omkeerstenen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "naam": "PATIENCE",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Het kaartspel voor in je eentje. Leg alles op volgorde van aas tot heer, om en om rood en zwart. Pijltjes = kiezen, A = pakken en leggen, X = kaart omdraaien, Y = snel wegleggen, B = terug.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/patience/main.py",
+     "naam": "main.py",
+     "sha256": "073ea03297573e2686390f8dc0d03386e8fc92cf3432372bc67e274d1abc09bf",
+     "maat": 6126
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/patience/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "hogerlager",
+   "naam": "HOGER OF LAGER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Is de volgende kaart hoger of lager? Haal een lange reeks. Drie keer mag je een kaart overslaan. Op = hoger, neer = lager, X = overslaan.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/hogerlager/main.py",
+     "naam": "main.py",
+     "sha256": "65962f30a0865c6fe4fb6684fb5189f3e9b181d0025726e29e7569e075b0b409",
+     "maat": 2747
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/hogerlager/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "dobbelvijf",
+   "naam": "DOBBELVIJF",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vijf dobbelstenen, drie worpen per beurt en tien vakjes. Slim kiezen geeft de meeste punten. Links/rechts = steen, A = vasthouden, X = gooien, op/neer = vakje, Y = opschrijven.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dobbelvijf/main.py",
+     "naam": "main.py",
+     "sha256": "3dafef9aa9576767fefd8fd320ee669d16805c3b29d92ef8f183c10921c5a08d",
+     "maat": 3562
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dobbelvijf/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "zeeslag",
+   "naam": "ZEESLAG",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Bord en kaart",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Zoek de verstopte vloot van de case, voordat hij die van jou vindt. Raak? Dan mag je nog een keer! Pijltjes = richten, A = vuur.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/zeeslag/main.py",
+     "naam": "main.py",
+     "sha256": "8e78a3846d58b1807b86998a64195db878dc7a5843e9784c5a75f0aaaf5445bc",
+     "maat": 3878
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/zeeslag/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "rekenrace",
+   "naam": "REKENRACE",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Race tegen de blauwe auto door sommen goed te maken. Hoe sneller je antwoordt, hoe meer turbo! Pijltje = antwoord kiezen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/rekenrace/main.py",
+     "naam": "main.py",
+     "sha256": "088d0bb88cc1a502be76fcd10ffae4db3d007bbf76219574900fd417a364a837",
+     "maat": 3063
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/rekenrace/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "tafeltjes",
+   "naam": "TAFELTIJGER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Leer de tafels van 1 tot 12. De tijger onthoudt welke jij lastig vindt en vraagt die vaker. Links/rechts = getal, op/neer = 10 erbij of eraf, A = klaar.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tafeltjes/main.py",
+     "naam": "main.py",
+     "sha256": "c828f6889c321c1319d790724a1f87af2fc0988edad274d51c83a460a2a0eecf",
+     "maat": 3144
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/tafeltjes/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "hoofdsteden",
+   "naam": "WERELDREIS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vlieg de wereld rond! Weet jij de hoofdstad, dan vliegt je vliegtuig door naar het volgende land. Op/neer = kiezen, A = vliegen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/hoofdsteden/main.py",
+     "naam": "main.py",
+     "sha256": "1495b7a214e28c6820793f76c47a589d38926d25ac25a13e54fae437b263cfb3",
+     "maat": 3196
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/hoofdsteden/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "vlaggen",
+   "naam": "VLAGGENJAGER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Van welk land is deze vlag? Vijftig seconden, en elk goed antwoord geeft er tijd bij. Pijltje = antwoord kiezen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vlaggen/main.py",
+     "naam": "main.py",
+     "sha256": "7dd96ee9a114752fd9198c9582e00b7cd591c79fece0740a663397315bd43a37",
+     "maat": 3690
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vlaggen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "waarofniet",
+   "naam": "ECHT OF NEP",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Rare weetjes: zijn ze echt, of heb ik ze verzonnen? Na elk antwoord hoor je hoe het zit. Links = nep, rechts = echt.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/waarofniet/main.py",
+     "naam": "main.py",
+     "sha256": "57f66cd34ade030ef51fc99b599d773140e67dde61775fa2bd750851a5d0fe2b",
+     "maat": 4874
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/waarofniet/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "engels",
+   "naam": "ENGELS KAARTJES",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Leer Engelse woorden met kaartjes. Wat je fout hebt komt vanzelf vaker terug, en je kaartjes klimmen in vijf bakjes. Pijltje = antwoord kiezen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/engels/main.py",
+     "naam": "main.py",
+     "sha256": "d0af2720ef7a9297f45e52e32742cbc5146f59feb8b536a4410c3eb260a64e45",
+     "maat": 3722
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/engels/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "klokkijken",
+   "naam": "KLOKTOREN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Zet de wijzers van de toren goed. Leer kwart voor, tien over half en ook digitale tijd. Links/rechts = 5 minuten, op/neer = uur, A = klaar.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/klokkijken/main.py",
+     "naam": "main.py",
+     "sha256": "9a80985ea9c0ffd557edf777aed4c26b233fe81a35232186494ab5dfc6734666",
+     "maat": 3215
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/klokkijken/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "morse",
+   "naam": "MORSEPOST",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Leren",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Leer morse en stuur echte berichten. Kort drukken is een punt, lang drukken is een streep. A = seinen, B = laatste wissen, X = spiekbrief.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/morse/main.py",
+     "naam": "main.py",
+     "sha256": "bb92d24e758717a262f8170e8d61e589e98bded03ce54c78101460f7d4cafc93",
+     "maat": 3294
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/morse/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "rekenmachine",
+   "naam": "REKENMACHINE",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Gewoon goed rekenen, met haakjes, procenten en wortels. A = toets, X = wissen, Y = uitrekenen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/rekenmachine/main.py",
+     "naam": "main.py",
+     "sha256": "a64810a8eae8f8ad2ffa504dbb6ef2cc13daa390dc3bc057e28d80aa476d2bac",
+     "maat": 3377
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/rekenmachine/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "kookwekker",
+   "naam": "KOOKWEKKER",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Drie wekkers tegelijk, voor pizza, thee en eitjes. Laat de app open staan, dan hoor je het belletje. Op/neer = wekker, links/rechts = minuten, A = start.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kookwekker/main.py",
+     "naam": "main.py",
+     "sha256": "fc3d009e938fc98b4c20b617dc9562f9341dcc7bf5a37f30269ad494e8c4c044",
+     "maat": 2362
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kookwekker/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "stopwatch",
+   "naam": "STOPWATCH",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Een nauwkeurige stopwatch met rondetijden. De snelste ronde wordt groen. A = start en stop, X = ronde, Y = op nul.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/stopwatch/main.py",
+     "naam": "main.py",
+     "sha256": "be3413b3af8a97eacf48edc621b7b90655114f33da390ab13811bcb077b748ef",
+     "maat": 1755
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/stopwatch/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "notities",
+   "naam": "NOTITIES",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Schrijf iets op voor later. Je notities blijven bewaard op de case. A = lezen, X = nieuw, Y = weggooien.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/notities/main.py",
+     "naam": "main.py",
+     "sha256": "b0ed21e81c0f8f47af5d580abad64af6a8f9143fdbf0e671b851b214a468bdb9",
+     "maat": 1932
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/notities/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "takenlijst",
+   "naam": "TE DOEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Zet op een rij wat je moet doen en vink het af. Elke klus die klaar is geeft een ster. A = afvinken, X = nieuw, Y = klaar opruimen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/takenlijst/main.py",
+     "naam": "main.py",
+     "sha256": "12fc10e5c30988bfe25f6a827e4b14179b0542a7414f0e9c5badf401db4dc585",
+     "maat": 2054
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/takenlijst/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "aftellen",
+   "naam": "NOG EVEN!",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Hoeveel nachtjes nog? Tel af naar verjaardagen, vakantie en andere leuke dagen. A of X = nieuw, pijltjes = datum, Y = weg.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/aftellen/main.py",
+     "naam": "main.py",
+     "sha256": "bd750b6f4e8f8056f0987ff196879a3515ef2f806047560fbc42eddbee84c6fd",
+     "maat": 3053
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/aftellen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "dobbelsteen",
+   "naam": "DOBBELSTENEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Dobbelstenen kwijt? Gooi er een tot zes, met 4 tot 20 kanten. Of gooi een munt op. A = gooien, links/rechts = aantal, op/neer = soort.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dobbelsteen/main.py",
+     "naam": "main.py",
+     "sha256": "0ab281b8f8b5d6894a537d76ded198a056dd393631b04640aca51600cdf067de",
+     "maat": 2576
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/dobbelsteen/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "kiesrad",
+   "naam": "KIESRAD",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Kun je niet kiezen? Zet namen of dingen op het rad en geef er een zwieper aan. A = draaien, X = erbij, Y = laatste weg.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kiesrad/main.py",
+     "naam": "main.py",
+     "sha256": "8a72b4411259d66944077f65549b3fc4728ab52239a661299121ded7cf2eca32",
+     "maat": 2264
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/kiesrad/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "eenheden",
+   "naam": "OMREKENEN",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Reken maten om: lengte, gewicht, inhoud, warmte, snelheid, tijd en opslag. Op/neer = soort, L/R = eenheid, pijltjes = getal.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/eenheden/main.py",
+     "naam": "main.py",
+     "sha256": "272756f0c9d92eb6ef08532d0bab95f7c05ce5c1fd32f9c73ca97854b9bd486b",
+     "maat": 2823
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/eenheden/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "wereldklok",
+   "naam": "WERELDKLOK",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Hoe laat is het in Tokio of New York? Zie meteen waar het dag of nacht is. Op/neer = kijken.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wereldklok/main.py",
+     "naam": "main.py",
+     "sha256": "32052a573a642e16bc6e53d180ae9506813bad2c1e858865005f56c34b03471a",
+     "maat": 2295
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wereldklok/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "zaklamp",
+   "naam": "LAMPJE",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Je scherm als lampje: fel wit, warm leeslicht of een rustig nachtlampje dat vanzelf uitgaat. A = kleur, op/neer = helder, X = slaaptimer.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/zaklamp/main.py",
+     "naam": "main.py",
+     "sha256": "f8dbf8a40c175722adc06821c31baef88d696038ee8d5bade6933348c5ac8627",
+     "maat": 1795
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/zaklamp/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "scorebord",
+   "naam": "SCOREBORD",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Hou de stand bij van voetbal, een bordspel of een wedstrijdje. Tot zes spelers. Pijltjes = speler en punten, L/R = aantal spelers, X = naam.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/scorebord/main.py",
+     "naam": "main.py",
+     "sha256": "105c3a01441b30aa80d4c5b86357c193f12e53d5363bf12c05e8f58d75851e9a",
+     "maat": 2331
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/scorebord/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "gewoontes",
+   "naam": "ELKE DAG",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Wil je iets elke dag doen, zoals lezen of oefenen? Zet elke dag een kruisje en bouw een lange reeks. A = vandaag gedaan, X = nieuw, Y = weg.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/gewoontes/main.py",
+     "naam": "main.py",
+     "sha256": "cd69316c8157d36702567e54692befd883176306426d51d49dca6e185ed5d414",
+     "maat": 2585
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/gewoontes/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "systeemmeter",
+   "naam": "METERKAST",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Hoe gaat het met je case? Zie de warmte, drukte, geheugen, opslag en wifi, live in een grafiek. Kijken maar.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/systeemmeter/main.py",
+     "naam": "main.py",
+     "sha256": "10183fd84c1bbb569602f7097c11e164559e338ad6e98068ea56cac4da63a8ff",
+     "maat": 3068
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/systeemmeter/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "ademrust",
+   "naam": "ADEMRUST",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Even rustig worden. Adem mee met de bloem. Drie ritmes: rust, slapen en scherp. Links/rechts = ritme, A = opnieuw.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ademrust/main.py",
+     "naam": "main.py",
+     "sha256": "dc5a2ff5825fb453860868c853b75ba7d7f6c31c6f5d1b822e28cb2517b97e66",
+     "maat": 1746
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ademrust/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "spaarpot",
+   "naam": "SPAARPOT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Waar spaar je voor? Zet je doel erin en zie je varken voller worden. Het zijn alleen getallen, er zit geen echt geld in. Pijltjes = bedrag, A = erbij, Y = eraf.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spaarpot/main.py",
+     "naam": "main.py",
+     "sha256": "af8fd4dd7f0ccb5d29b419dd79e8f0777d8f7a3dc4800fa8adb6a995f1afad79",
+     "maat": 3110
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spaarpot/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "geheimschrift",
+   "naam": "GEHEIMSCHRIFT",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Handig",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Maak een geheim bericht met een draaischijf. Alleen wie de sleutel weet kan het lezen. Leuk voor vrienden, niet voor wachtwoorden. A = typen, links/rechts = sleutel, X = maken of kraken.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/geheimschrift/main.py",
+     "naam": "main.py",
+     "sha256": "baa39896da04cb8a18f9ad434d330aa70df66efa4c45709e2ecc009e7d6b1736",
+     "maat": 2040
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/geheimschrift/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "beatmaker",
+   "naam": "BEATBOX",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Maak je eigen beat met acht klanken en zestien stappen. Je beats blijven bewaard. A = klank aan of uit, X = spelen, L/R = tempo, Y = ander patroon.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/beatmaker/main.py",
+     "naam": "main.py",
+     "sha256": "aa13fd81c719dad76433e7fe82ac037e794ea3dd3a3762f4cd5926158812b957",
+     "maat": 2933
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/beatmaker/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "piano",
+   "naam": "PIANOOTJE",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Speel echte liedjes na met lichtjes, of verzin zelf iets en neem het op. Pijltjes + ABXY = tonen, L = hoger, R = opnemen, Select = liedje.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/piano/main.py",
+     "naam": "main.py",
+     "sha256": "ef8547a7e33fb81413fd5ce7cf1228aa4ce1125908ba2c61e447168da848ae74",
+     "maat": 3634
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/piano/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "flipboek",
+   "naam": "FLIPBOEK",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Maak je eigen tekenfilm: teken plaatje voor plaatje in 32 bij 24 blokjes en speel hem af. A = tekenen, B = gummen, X = kleur, L/R = plaatje, Y = afspelen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/flipboek/main.py",
+     "naam": "main.py",
+     "sha256": "5a469a3a98bb311ccdb7c2f6d6f46c80250fb4c460700eae3aed4ab092f996e3",
+     "maat": 2924
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/flipboek/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "vuurwerk",
+   "naam": "VUURWERK",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Je eigen vuurwerkshow. Kies de soort, richt en steek aan. Of laat de case een show geven. A = pijl, links/rechts = richten, X = soort, Y = show.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vuurwerk/main.py",
+     "naam": "main.py",
+     "sha256": "d64536bb6a4df78bc446ea1db3546694ac809ba312b786b6866d950e74d1f255",
+     "maat": 2899
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vuurwerk/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "leven",
+   "naam": "SCHIMMELS",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Kleine schimmels leven volgens drie simpele regels. Zet er een paar neer en kijk wat er groeit. A = schimmel, X = starten, Y = strooien, L/R = snelheid.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/leven/main.py",
+     "naam": "main.py",
+     "sha256": "82e076ceb544bb065c753c15ba11001e9e57389ae1f1ef2efb265cc0c929ac8a",
+     "maat": 2279
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/leven/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "zandbak",
+   "naam": "ZANDBAK",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Laat zand, water, vuur en zaadjes vallen. Alles reageert op elkaar: water laat planten groeien, vuur brandt ze weg. A = strooien, B = gum, X = soort, Y = leeg.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/zandbak/main.py",
+     "naam": "main.py",
+     "sha256": "2cf3c29528b85c25e3137dbc95515e7a08fbed86c9e0ecc21dc2050e789763bf",
+     "maat": 4503
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/zandbak/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "spiraal",
+   "naam": "SPIRAALTEKENAAR",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Laat een pen in tandwielen ronddraaien en maak prachtige figuren. Elke instelling geeft iets anders. Pijltjes = tandwielen, A = tekenen, X = verrassing, L/R = kleur.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spiraal/main.py",
+     "naam": "main.py",
+     "sha256": "0b5e185242d3cd09386d2a3e61e0636892a080a68823a8810c31d156750d6abc",
+     "maat": 2053
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spiraal/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "fractal",
+   "naam": "ONEINDIG",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Duik in een figuur die nooit ophoudt. Hoe dieper je zoomt, hoe meer er tevoorschijn komt. Pijltjes = schuiven, A = inzoomen, X = uitzoomen, Y = kleuren, L/R = mooie plek.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/fractal/main.py",
+     "naam": "main.py",
+     "sha256": "e317b44e21ce0e552052d82cbd55a58e60e9bad1d93f5a208ffb45d42e0b0be8",
+     "maat": 2707
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/fractal/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "huisdier",
+   "naam": "MOPPIE",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Moppie woont in je case. Geef eten, speel, was en laat slapen. Moppie groeit terwijl jij weg bent, en gaat nooit dood. Links/rechts = kiezen, A = doen, X = naam.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/huisdier/main.py",
+     "naam": "main.py",
+     "sha256": "04d6b4c089eb79a26c5a447fd9e9f2e002a2b98257a652f8776f1534752c80ca",
+     "maat": 5625
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/huisdier/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "reactie",
+   "naam": "BLIKSEMSNEL",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Hoe snel ben jij? Druk zodra het scherm groen wordt. Vijf keer, en je gemiddelde telt. A = drukken, maar niet te vroeg!.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/reactie/main.py",
+     "naam": "main.py",
+     "sha256": "020a9f03ada008af27c9b0fc08926b2993f3a8bc05b4faec2fe0848d79ae8b44",
+     "maat": 1791
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/reactie/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "aquarium",
+   "naam": "AQUARIUM",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Een rustig aquarium vol vissen die je zelf uitkiest. Voer ze en ze groeien. A = voeren, X = vis erbij, Y = vis weg, L/R = dag of nacht.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/aquarium/main.py",
+     "naam": "main.py",
+     "sha256": "195c949e304ccb73c987ea84b2459d245e0c11be9ac7d8e28260529560ccc947",
+     "maat": 4023
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/aquarium/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    }
+   ]
+  },
+  {
+   "id": "caleidoscoop",
+   "naam": "CALEIDOSCOOP",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Maken",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Een veeg wordt een ster. Beweeg en teken in spiegelbeeld, of laat hem vanzelf dromen. Pijltjes = tekenen, A = kleur, X = spiegels, Y = dromen aan of uit.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/caleidoscoop/main.py",
+     "naam": "main.py",
+     "sha256": "e309a86dea80be311709122214144a3d0a9a85dd06c28d445290832cd1e8e506",
+     "maat": 2397
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/caleidoscoop/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
     }
    ]
   }
