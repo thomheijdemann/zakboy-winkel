@@ -1,0 +1,18 @@
+#!/bin/bash
+# Bouwt ioquake3 (GPL-2.0) + de spelregels van OpenArena 0.8.8 (GPL-2.0, als gewone arm64-bibliotheek: dat is sneller dan .qvm) voor de kaart.
+# maak-openarena.sh <bron ioq3> <bron gamecode> <uit-map> <ioq3-zakboy.py>       Levels en plaatjes: bouw/zwaar_data.py
+set -eu; Q=$1; G=$2; U=$3; CPU="-O2 -mcpu=cortex-a53"
+git -C "$Q" checkout -q -- .; python3 "$4" "$Q"
+cmake -S "$Q" -B /tmp/ioq3b -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS="$CPU" -DBUILD_SERVER=OFF -DBUILD_RENDERER_GL2=OFF -DBUILD_GAME_LIBRARIES=OFF -DBUILD_GAME_QVMS=OFF \
+  -DBUILD_STANDALONE=ON -DUSE_RENDERER_DLOPEN=OFF -DUSE_OPENAL=OFF -DUSE_HTTP=OFF -DUSE_VOIP=OFF -DUSE_MUMBLE=OFF -DUSE_CODEC_OPUS=OFF -DUSE_INTERNAL_LIBS=OFF >/tmp/oa1.log 2>&1 || { tail -20 /tmp/oa1.log; exit 1; }
+cmake --build /tmp/ioq3b -j8 >/tmp/oa2.log 2>&1 || { grep -iE "error" /tmp/oa2.log | head; exit 1; }
+git -C "$G" checkout -q -- .
+grep -q aarch64 "$G/code/qcommon/q_platform.h" || sed -i '0,/^#elif defined __x86_64__/s//#elif defined __aarch64__\n#define ARCH_STRING "aarch64"\n#elif defined __x86_64__/' "$G/code/qcommon/q_platform.h"
+make -C "$G" -j8 BUILD_GAME_QVM=0 BUILD_GAME_SO=1 BUILD_MISSIONPACK=0 COMPILE_ARCH=aarch64 ARCH=aarch64 release CFLAGS="$CPU -fPIC -fsigned-char -std=gnu89 -w -DC_ONLY -fno-strict-aliasing -DNDEBUG -DPRODUCT_VERSION=\\\"0.8.8\\\"" >/tmp/oa3.log 2>&1 || { grep -iE "error" /tmp/oa3.log | head -20; exit 1; }
+find /tmp/ioq3b -type f -perm -u+x -name "ioq*"; find "$G/build" -name "*.so"
+rm -rf /tmp/k/oa; mkdir -p /tmp/k/oa/motor/baseoa
+cp "$(find /tmp/ioq3b -type f -perm -u+x -name 'ioquake3*' | head -1)" /tmp/k/oa/motor/openarena
+for m in cgame qagame ui; do cp "$G/build/release-linux-aarch64/baseq3/${m}aarch64.so" /tmp/k/oa/motor/baseoa/$m.so; done
+strip /tmp/k/oa/motor/openarena; strip --strip-unneeded /tmp/k/oa/motor/baseoa/*.so; cp "$Q/COPYING.txt" /tmp/k/oa/motor/COPYING.txt
+printf 'openarena (ioquake3): github.com/ioquake/ioq3, commit %s, GPL-2.0, met bouw/zwaar/ioq3-zakboy.py eroverheen.\nbaseoa/*.so: github.com/OpenArena/gamecode, tak oa-0.8.8, commit %s, GPL-2.0.\nZelf bouwen: bouw/maak-openarena.sh.\n' "$(git -C "$Q" rev-parse HEAD)" "$(git -C "$G" rev-parse HEAD)" > /tmp/k/oa/motor/BRON.txt
+objdump -p /tmp/k/oa/motor/openarena | grep NEEDED; tar -C /tmp/k/oa -czf "$U/motor.tgz" motor; ls -lR /tmp/k/oa "$U"

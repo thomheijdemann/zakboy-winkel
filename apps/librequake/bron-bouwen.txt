@@ -1,0 +1,11 @@
+#!/bin/bash
+# Bouwt de motor QuakeSpasm (GPL-2.0) voor de kaart, in een arm64-container met trixie.   maak-librequake.sh <bron> <uit-map> <qs-zakboy.py>
+# De levels, geluiden en plaatjes zijn van LibreQuake (BSD-3, spelregels GPL-2.0): zie bouw/zwaar_data.py
+set -eu; S=$1; U=$2; cd "$S/Quake"; C=$(git rev-parse HEAD)
+git -C "$S" checkout -q -- .; python3 "$3" "$S"
+make clean >/dev/null 2>&1 || true
+CPU="-O2 -mcpu=cortex-a53"
+make -j8 USE_SDL2=1 USE_CODEC_MP3=0 USE_CODEC_VORBIS=1 USE_CODEC_WAVE=1 DO_USERDIRS=1 CPUFLAGS="$CPU" >/tmp/lq.log 2>&1 || { grep -iE "error" /tmp/lq.log | head; exit 1; }
+rm -rf /tmp/k/lq; mkdir -p /tmp/k/lq/motor; cp quakespasm /tmp/k/lq/motor/; strip /tmp/k/lq/motor/quakespasm; cp ../LICENSE.txt /tmp/k/lq/motor/COPYING-quakespasm.txt
+printf 'quakespasm: github.com/sezero/quakespasm, commit %s, GPL-2.0, met bouw/zwaar/qs-zakboy.py eroverheen. Zelf bouwen: bouw/maak-librequake.sh.\n' "$C" > /tmp/k/lq/motor/BRON.txt
+objdump -p quakespasm | grep NEEDED; tar -C /tmp/k/lq -czf "$U/motor.tgz" motor; ls -l "$U/motor.tgz"

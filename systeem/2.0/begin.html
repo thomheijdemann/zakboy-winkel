@@ -1,0 +1,31 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Browser</title>
+<style>
+/* --menu, --donker en --fel komen van browser.py: dezelfde kleuren als het menu */
+body{margin:0;background:var(--menu,#16181f);color:#fafafa;font:20px Lexend,"DejaVu Sans",sans-serif}
+form{display:flex;padding:18px 24px 10px}
+input{flex:1;min-width:0;border:0;border-radius:0;padding:12px 14px;font:inherit;background:#fafafa;color:var(--menu,#16181f);outline:0}
+input::placeholder{color:#66666c}
+button{border:0;border-radius:0;padding:0 24px;font:inherit;font-weight:bold;background:var(--fel,#ff802c);color:#0e0e10}
+h1{margin:10px 24px 8px;font-size:20px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0 24px 18px}
+a{display:block;padding:12px 14px;text-decoration:none;color:#fafafa;background:var(--donker,#0f1014)}
+b{display:block;font-size:22px}
+p{margin:0 24px 14px;font-size:18px}
+i{font-style:normal;font-weight:bold;background:#fafafa;color:var(--menu,#16181f);padding:1px 7px;margin:0 8px 0 0}
+i:not(:first-child){margin-left:14px}
+a:hover,a:focus{background:var(--fel,#ff802c);color:#0e0e10;outline:0}
+@media (max-width:400px){body{font-size:15px}form{padding:8px 12px}input{padding:8px}h1{margin:4px 12px;font-size:16px}nav{padding:0 12px 8px;gap:4px}a{padding:6px 8px}p{margin:0 12px 6px;font-size:13px}b{font-size:17px}}
+</style>
+<form action="https://lite.duckduckgo.com/lite/"><input name="q" placeholder="Zoek op internet" autocomplete="off"><button>Zoek</button></form>
+<h1>Hier kun je heen</h1>
+<nav>
+<a href="https://nl.m.wikipedia.org/"><b>Wikipedia</b>Alles opzoeken</a>
+<a href="https://minecraft.wiki/"><b>Minecraft Wiki</b>In het Engels</a>
+<a href="https://scratch.mit.edu/"><b>Scratch</b>Zelf spellen maken</a>
+<a href="https://wttr.in/?0&amp;lang=nl"><b>Weer</b>Hoe warm wordt het?</a>
+<a href="https://teletekst-data.nos.nl/webtekst?p=101"><b>Teletekst</b>Het nieuws</a>
+<a href="https://text.npr.org/"><b>Nieuws</b>In het Engels</a>
+</nav>
+<p><i>A</i>Klik <i>B</i>Terug <i>Start</i>Adres <i>Select</i>Menu</p>
+</html>

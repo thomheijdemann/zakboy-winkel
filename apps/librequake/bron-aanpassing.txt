@@ -1,0 +1,84 @@
+"""Zet de ZAKBOY-aanpassing in de bron van QuakeSpasm (GPL-2.0): stop je met de home-knop, dan bewaart hij eerst waar je was (verder.sav).
+Eerst onder een andere naam, dan omwisselen: valt de stroom weg, dan is de vorige er nog."""
+import sys
+p = sys.argv[1] + "/Quake/in_sdl.c"
+s = open(p, encoding="latin-1", newline="").read()
+OUD = "\t\tcase SDL_QUIT:\n\t\t\tCL_Disconnect ();\n"
+NIEUW = r'''		case SDL_QUIT:
+			if (sv.active && svs.maxclients == 1 && !cl.intermission && cls.signon == SIGNONS && cl.stats[STAT_HEALTH] > 0)
+			{
+				char	van[MAX_OSPATH], naar[MAX_OSPATH];
+				q_snprintf (van, sizeof(van), "%s/verder-nieuw.sav", com_gamedir);
+				q_snprintf (naar, sizeof(naar), "%s/verder.sav", com_gamedir);
+				Cmd_ExecuteString ("save verder-nieuw", src_command);
+				rename (van, naar);
+			}
+			CL_Disconnect ();
+'''
+if "verder-nieuw" not in s:
+    assert s.count(OUD) == 1
+    open(p, "w", encoding="latin-1", newline="").write(s.replace(OUD, NIEUW))
+# tijdens het laden een rustig vlak in de kleur van het startscherm, in plaats van de console met regels tekst
+p = sys.argv[1] + "/Quake/console.c"
+s = open(p, encoding="latin-1", newline="").read()
+OUD = "\tcon_vislines = lines * vid.conheight / glheight;\n"
+NIEUW = r'''	if (con_forcedup && !developer.value)
+	{
+		int	b;
+		glClearColor (138/255.0f, 62/255.0f, 24/255.0f, 1);
+		glClear (GL_COLOR_BUFFER_BIT);
+		glEnable (GL_SCISSOR_TEST);
+		glClearColor (1, 1, 1, 1);
+		for (b = 0; b < 3; b++)
+		{
+			glScissor (glx + glwidth/2 - 44 + b*32, gly + glheight/2 - 12, 24, 24);
+			glClear (GL_COLOR_BUFFER_BIT);
+		}
+		glDisable (GL_SCISSOR_TEST);
+		return;
+	}
+
+'''
+if "GL_SCISSOR_TEST" not in s:
+    assert s.count(OUD) == 1
+    open(p, "w", encoding="latin-1", newline="").write(s.replace(OUD, NIEUW + OUD))
+print("aangepast:", p)
+
+
+# LibreQuake is erg donker op een klein schermpje. zak_licht (0 = zoals gemaakt) haalt de donkere hoeken op in het licht zelf:
+# dat kost tijdens het spelen niets, anders dan gamma (die tekent elk beeld nog een keer over).
+def ruil(bestand, oud, nieuw):
+    p = sys.argv[1] + "/Quake/" + bestand
+    s = open(p, encoding="latin-1", newline="").read()
+    if nieuw in s:
+        return
+    assert s.count(oud) == 1, (bestand, oud)
+    open(p, "w", encoding="latin-1", newline="").write(s.replace(oud, nieuw))
+    print("aangepast:", p)
+
+
+ruil("gl_rlight.c", "int R_LightPoint (vec3_t p)\n{", r'''cvar_t	zak_licht = {"zak_licht", "0", CVAR_NONE};
+
+/* licht 0..510 (255 = gewoon vol licht) naar lichter, met een tabel */
+unsigned Zak_Licht (unsigned v)
+{
+	static unsigned	tabel[511];
+	static float	voor = -1;
+	if (voor != zak_licht.value)
+	{
+		int	i;
+		voor = zak_licht.value;
+		for (i = 0; i < 511; i++)
+			tabel[i] = (unsigned)(510.0 * pow (i / 510.0, 1.0 - CLAMP(0.0f, voor, 0.8f)) + 24.0 * voor * (1.0 - i / 510.0) + 0.5);
+	}
+	return tabel[v > 510 ? 510 : v];
+}
+
+int R_LightPoint (vec3_t p)
+{''')
+ruil("gl_rlight.c", "\treturn ((lightcolor[0] + lightcolor[1]", "\tif (zak_licht.value > 0)\n\t{\n\t\tint i;\n\t\tfor (i = 0; i < 3; i++)\n\t\t\tlightcolor[i] = Zak_Licht ((unsigned) lightcolor[i]);\n\t}\n\treturn ((lightcolor[0] + lightcolor[1]")
+ruil("r_brush.c", "void R_BuildLightMap (msurface_t *surf, byte *dest, int stride)\n{", "extern cvar_t zak_licht;\nunsigned Zak_Licht (unsigned v);\n\nvoid R_BuildLightMap (msurface_t *surf, byte *dest, int stride)\n{")
+ruil("r_brush.c", "\t\t\tR_AddDynamicLights (surf);\n\t}\n\telse", "\t\t\tR_AddDynamicLights (surf);\n\n\t\tif (zak_licht.value > 0)\n\t\t\tfor (i = 0; i < size * 3; i++)\n\t\t\t\tblocklights[i] = Zak_Licht (blocklights[i] >> 8) << 8;\n\t}\n\telse")
+ruil("gl_rmisc.c", "\tCvar_RegisterVariable (&gl_overbright);\n", "\tCvar_RegisterVariable (&gl_overbright);\n\t{ extern cvar_t zak_licht; Cvar_RegisterVariable (&zak_licht); }\n")
+# een knop vasthouden herhaalde na een halve tel: Start deed het menu dan open, dicht, open... Alleen de pijltjes mogen herhalen
+ruil("in_sdl.c", "\t\tjoy_buttonstate.buttondown[i] = newstate;\n", "\t\tjoy_buttonstate.buttondown[i] = newstate;\n\t\tif (oldstate && newstate && i < SDL_CONTROLLER_BUTTON_DPAD_UP)\n\t\t\tcontinue;\n")

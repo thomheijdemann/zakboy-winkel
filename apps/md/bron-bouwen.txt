@@ -1,0 +1,9 @@
+#!/bin/bash
+# Bouwt PicoDrive (Mega Drive, Master System, Game Gear) voor de kaart, in een arm64-container met trixie.
+# Licentie: vrij te gebruiken en door te geven, maar NIET verkopen (COPYING gaat mee).   maak-md.sh <bron> <uit-map>
+set -eu; S=$1; U=$2; cd "$S"; C=$(git rev-parse HEAD)
+make -f Makefile.libretro clean >/dev/null 2>&1 || true
+make -f Makefile.libretro -j8 platform=unix ARCH=aarch64 >/tmp/md.log 2>&1 || { grep -iE "error" /tmp/md.log | head; exit 1; }
+rm -rf /tmp/k/md; mkdir -p /tmp/k/md; cp picodrive_libretro.so COPYING /tmp/k/md/; strip --strip-unneeded /tmp/k/md/*.so
+printf 'picodrive_libretro.so: github.com/irixxxx/picodrive, commit %s, eigen licentie: niet verkopen (zie COPYING). Zelf bouwen: bouw/maak-md.sh, niets aan de bron veranderd.\n' "$C" > /tmp/k/md/BRON.txt
+objdump -p /tmp/k/md/*.so | grep NEEDED; tar -C /tmp/k -czf "$U/md.tgz" md; ls -l "$U/md.tgz" /tmp/k/md

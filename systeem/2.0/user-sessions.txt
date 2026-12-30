@@ -1,0 +1,10 @@
+# ZAKBOY OS: zelfde als van systemd, maar zonder te wachten op network.target (dat kostte ruim 5 seconden bij het opstarten).
+[Unit]
+Description=Permit User Sessions
+After=remote-fs.target nss-user-lookup.target home.mount
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/lib/systemd/systemd-user-sessions start
+ExecStop=/usr/lib/systemd/systemd-user-sessions stop

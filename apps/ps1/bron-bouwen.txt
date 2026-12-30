@@ -1,0 +1,9 @@
+#!/bin/bash
+# Bouwt de PlayStation-core pcsx_rearmed (GPL-2.0, met de arm64-dynarec van Ari64) voor de kaart, in een arm64-container met trixie.
+# Gebruik: maak-ps1.sh <map met de bron, met submodules> <uit-map>    Uitkomst: ps1.tgz. Er zit GEEN Sony-BIOS in: de core gebruikt zijn eigen (HLE).
+set -eu; S=$1; U=$2; cd "$S"; C=$(git rev-parse HEAD)
+make -f Makefile.libretro clean >/dev/null 2>&1 || true
+CFLAGS="-O2 -mcpu=cortex-a53 -DNDEBUG" make -f Makefile.libretro -j8 platform=unix ARCH=aarch64 DYNAREC=ari64 >/tmp/ps1.log 2>&1 || { grep -iE "error" /tmp/ps1.log | head; exit 1; }
+rm -rf /tmp/k/ps1; mkdir -p /tmp/k/ps1; cp pcsx_rearmed_libretro.so COPYING /tmp/k/ps1/; strip --strip-unneeded /tmp/k/ps1/*.so
+printf 'pcsx_rearmed_libretro.so: github.com/notaz/pcsx_rearmed, commit %s, GPL-2.0 (zie COPYING). Zelf bouwen: bouw/maak-ps1.sh. Zonder BIOS van Sony.\n' "$C" > /tmp/k/ps1/BRON.txt
+objdump -p /tmp/k/ps1/*.so | grep NEEDED; tar -C /tmp/k -czf "$U/ps1.tgz" ps1; ls -l "$U/ps1.tgz" /tmp/k/ps1

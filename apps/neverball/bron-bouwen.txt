@@ -1,0 +1,9 @@
+#!/bin/bash
+# Bouwt Neverball (GPL-2.0+) voor de kaart, in een arm64-container met trixie.   maak-neverball.sh <bron> <uit-map> <neverball-zakboy.py>
+# De levels (.sol) worden in dezelfde ronde gemaakt met mapc; bouw/zwaar_data.py kiest wat er meegaat.
+set -eu; S=$1; U=$2; cd "$S"; git checkout -q -- .; python3 "$3" "$S"
+CFLAGS="-O2 -mcpu=cortex-a53" make -j12 BUILD=release ENABLE_FETCH=0 DATADIR=./data USERDIR=.neverball LOCALEDIR=./locale neverball mapc >/tmp/nb.log 2>&1 || { grep -iE "error" /tmp/nb.log | head; exit 1; }
+make -j12 BUILD=release ENABLE_FETCH=0 sols locales >>/tmp/nb.log 2>&1 || { tail -20 /tmp/nb.log; exit 1; }
+rm -rf /tmp/k/nb; mkdir -p /tmp/k/nb/motor; cp neverball /tmp/k/nb/motor/; strip /tmp/k/nb/motor/neverball; cp LICENSE.md /tmp/k/nb/motor/; cp -r doc/legal /tmp/k/nb/motor/legal
+printf 'neverball: github.com/Neverball/neverball, commit %s, GPL-2.0 of nieuwer, met bouw/zwaar/neverball-zakboy.py eroverheen. Zelf bouwen: bouw/maak-neverball.sh.\n' "$(git rev-parse HEAD)" > /tmp/k/nb/motor/BRON.txt
+objdump -p neverball | grep NEEDED; tar -C /tmp/k/nb -czf "$U/motor.tgz" motor; ls -l "$U"; find data -name "*.sol" | wc -l; ls locale | tr '\n' ' '

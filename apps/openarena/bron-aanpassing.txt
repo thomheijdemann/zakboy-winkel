@@ -1,0 +1,111 @@
+"""Zet de ZAKBOY-aanpassingen in de bron van ioquake3 (GPL-2.0). De case heeft geen stickjes: omhoog en omlaag richten gaat vanzelf naar de vijand
+die je voor je hebt, zoals in de oude Doom. Alleen in een spel op de case zelf (com_sv_running): nooit tegen andere mensen op internet."""
+import sys
+p = sys.argv[1] + "/code/client/cl_input.c"
+s = open(p, encoding="utf-8").read()
+HULP = r'''
+/* ZAKBOY: omhoog en omlaag richten gaat vanzelf (er is geen tweede stick). Alleen in een spel op dit apparaat zelf. */
+static void CL_ZakRicht( void ) {
+	static cvar_t	*aan;
+	int		i, beste = -1;
+	float	besteHoek = 20.0f, doel = 0.0f, stap;
+	vec3_t	oog, wil;
+
+	if ( !aan ) {
+		aan = Cvar_Get( "cl_zakricht", "1", CVAR_ARCHIVE );
+	}
+	if ( !aan->integer || !com_sv_running->integer || clc.demoplaying || !cl.snap.valid ||
+	     clc.state != CA_ACTIVE || Key_GetCatcher( ) || cl.snap.ps.pm_type != PM_NORMAL ) {
+		return;
+	}
+	if ( in_lookup.active || in_lookdown.active ) {
+		return;
+	}
+	VectorCopy( cl.snap.ps.origin, oog );
+	oog[2] += cl.snap.ps.viewheight;
+	for ( i = 0; i < cl.snap.numEntities; i++ ) {
+		entityState_t *es = &cl.parseEntities[ ( cl.snap.parseEntitiesNum + i ) & ( MAX_PARSE_ENTITIES - 1 ) ];
+		vec3_t	naar, hoek;
+		trace_t	tr;
+		float	opzij;
+
+		if ( es->eType != 1 /* ET_PLAYER */ || es->number == cl.snap.ps.clientNum || ( es->eFlags & 1 /* EF_DEAD */ ) ) {
+			continue;
+		}
+		VectorSubtract( es->pos.trBase, oog, naar );
+		naar[2] += 8;
+		vectoangles( naar, hoek );
+		opzij = fabs( AngleSubtract( hoek[YAW], cl.viewangles[YAW] + SHORT2ANGLE( cl.snap.ps.delta_angles[YAW] ) ) );
+		if ( opzij > besteHoek ) {
+			continue;
+		}
+		CM_BoxTrace( &tr, oog, es->pos.trBase, vec3_origin, vec3_origin, 0, 1 /* CONTENTS_SOLID */, qfalse );
+		if ( tr.fraction < 0.98f ) {
+			continue;
+		}
+		besteHoek = opzij;
+		beste = i;
+		VectorCopy( hoek, wil );
+	}
+	if ( beste >= 0 ) {
+		doel = AngleNormalize180( wil[PITCH] );
+	}
+	/* niemand te zien: rustig terug naar recht vooruit */
+	doel = AngleSubtract( doel, cl.viewangles[PITCH] + SHORT2ANGLE( cl.snap.ps.delta_angles[PITCH] ) );
+	stap = ( beste >= 0 ? 160.0f : 50.0f ) * cls.frametime * 0.001f;
+	if ( doel > stap ) {
+		doel = stap;
+	} else if ( doel < -stap ) {
+		doel = -stap;
+	}
+	cl.viewangles[PITCH] += doel;
+}
+
+'''
+KOP = "/*\n=================\nCL_CreateCmd\n"
+REGEL = "\t// check to make sure the angles haven't wrapped\n"
+if "CL_ZakRicht" not in s:
+    assert s.count(KOP) == 1 and s.count(REGEL) == 1
+    s = s.replace(KOP, HULP + KOP).replace(REGEL, "\tCL_ZakRicht( );\n\n" + REGEL)
+    open(p, "w", encoding="utf-8", newline="\n").write(s)
+print("aangepast:", p)
+
+# de knoppen van de case in de menu's van het spel: pijltjes, A = kies, B = terug, Start = pauzemenu
+p = sys.argv[1] + "/code/sdl/sdl_input.c"
+s = open(p, encoding="utf-8").read()
+MENU = r"""
+/* ZAKBOY: in een menu doen de knoppen wat je verwacht. Loslaten geeft altijd dezelfde toets als indrukken. */
+static keyNum_t IN_ZakToets( SDL_GameControllerButton knop, qboolean omlaag )
+{
+	static keyNum_t gestuurd[SDL_CONTROLLER_BUTTON_MAX];
+	keyNum_t k = IN_KeyFor( knop );
+
+	if ( !omlaag )
+		return gestuurd[knop] ? gestuurd[knop] : k;
+	if ( knop == SDL_CONTROLLER_BUTTON_START )
+		k = K_ESCAPE;
+	else if ( Key_GetCatcher( ) & KEYCATCH_UI )
+	{
+		switch ( knop )
+		{
+			case SDL_CONTROLLER_BUTTON_A:          k = K_ENTER; break;
+			case SDL_CONTROLLER_BUTTON_B:          k = K_ESCAPE; break;
+			case SDL_CONTROLLER_BUTTON_DPAD_UP:    k = K_UPARROW; break;
+			case SDL_CONTROLLER_BUTTON_DPAD_DOWN:  k = K_DOWNARROW; break;
+			case SDL_CONTROLLER_BUTTON_DPAD_LEFT:  k = K_LEFTARROW; break;
+			case SDL_CONTROLLER_BUTTON_DPAD_RIGHT: k = K_RIGHTARROW; break;
+			default: break;
+		}
+	}
+	gestuurd[knop] = k;
+	return k;
+}
+
+"""
+KOP = "/*\n===============\nIN_GamepadMove\n===============\n*/\n"
+OUD = "SE_KEY, IN_KeyFor(sdlButton), pressed"
+if "IN_ZakToets" not in s:
+    assert s.count(KOP) == 1 and s.count(OUD) == 1
+    s = s.replace(KOP, MENU + KOP).replace(OUD, "SE_KEY, IN_ZakToets(sdlButton, pressed), pressed")
+    open(p, "w", encoding="utf-8", newline="\n").write(s)
+print("aangepast:", p)

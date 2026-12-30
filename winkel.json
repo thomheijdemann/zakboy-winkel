@@ -3,33 +3,69 @@
  "apps": [
   {
    "id": "mijn-pc",
-   "groep": "Online",
+   "groep": "3D-games",
    "naam": "Mijn pc (Roblox)",
    "soort": "python",
-   "versie": 1,
+   "versie": 2,
    "proef": true,
    "licentie": "GPL-3.0",
    "maker": "ZAKBOY + Moonlight",
    "bron": "https://github.com/moonlight-stream/moonlight-embedded",
-   "uitleg": "PROEF: speel Roblox en andere spellen van je pc op je case, via wifi. Op je pc moet het gratis programma Sunshine draaien (sunshine.lizardbyte.dev). Je pc doet het zware werk.",
+   "uitleg": "Speel Roblox en andere spellen van je pc op je case, via wifi. Je pc doet het zware werk. Op je pc moet het gratis programma Sunshine draaien (sunshine.lizardbyte.dev).",
    "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/Lexend-Bold.ttf",
+     "naam": "Lexend-Bold.ttf",
+     "sha256": "7770405802303463dba20d8163b9117ade2a1f960fd9ce7a7ec5b480a449d449",
+     "maat": 78628
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/Lexend-Regular.ttf",
+     "naam": "Lexend-Regular.ttf",
+     "sha256": "191122ccad2e252e17407d7ed5c19e0afd92bc47c7456a87730d904dff1bae25",
+     "maat": 78356
+    },
     {
      "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/main.py",
      "naam": "main.py",
-     "sha256": "1b1656e1f830a9464cd876a95f641da4d4af225ccaadc90d60f6e2f902ffd8d3",
-     "maat": 11667
+     "sha256": "3ef5dde545e0d670bafc0e3d7a124dca1c181e28eccf9be20e5f4fc1115ea2bb",
+     "maat": 22961
     },
     {
      "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/moonlight.tgz",
      "naam": "moonlight.tgz",
-     "sha256": "e8df0234ed66b2bf1aeb2b38d3571d7bf215f552690041a8125633d10e8551a9",
-     "maat": 251002
+     "sha256": "6fe5dc95143500d3102888a8920bf9fbbf5d31749c24747c604f60fd3ff76883",
+     "maat": 215057
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/stroom.py",
+     "naam": "stroom.py",
+     "sha256": "ce62ffbc30b94e48b704f2044aca73b9119be04001af84244d34e94c551cc419",
+     "maat": 39445
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/mijn-pc/stuur.py",
+     "naam": "stuur.py",
+     "sha256": "d1b9107f2450503745886043e5435339cc4a4eefdb6777417400d9a734d02166",
+     "maat": 8830
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/mijn-pc-19878d4f.png",
+    "sha256": "19878d4f3358313f678380f4490f2b04e7cec720a1265b59e8698a028cd19ab5",
+    "maat": 3076
+   },
+   "nieuw": true
   },
   {
    "id": "doom",
-   "groep": "Actie",
+   "groep": "3D-games",
    "naam": "Doom",
    "soort": "python",
    "versie": 2,
@@ -56,12 +92,17 @@
      "sha256": "3f9b264f3e3ce503b4fb7f6bdcb1f419d93c7b546f4df3e874dd878db9688f59",
      "maat": 24143781
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/doom-c04b25c2.png",
+    "sha256": "c04b25c23437f2e1961dfc5e171807dbf243eaf548c260b1288613a5dd69a483",
+    "maat": 77801
+   }
   },
   {
    "id": "bouwblok",
-   "groep": "Maken",
-   "naam": "BOUWBLOK 3D",
+   "groep": "3D-games",
+   "naam": "Bouwblok 3D",
    "soort": "python",
    "versie": 1,
    "licentie": "MIT",
@@ -80,12 +121,17 @@
      "sha256": "3ad7f8d4e0e783817c4cc8ce2a50733246b3b2cf480395bb17739ea8b8ebf732",
      "maat": 627
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/bouwblok-d7e298a7.png",
+    "sha256": "d7e298a780b758f6b57ed629dd943dd807ec113f64838e70215db726a4024a53",
+    "maat": 54710
+   }
   },
   {
    "id": "happie",
    "groep": "Actie",
-   "naam": "HAPPIE",
+   "naam": "Happie",
    "soort": "python",
    "versie": 1,
    "licentie": "MIT",
@@ -98,11 +144,16 @@
      "sha256": "ea0bad970ac1340f9481a37c0e7d84f53f6f22d155fac747221f9a4460c2b7e5",
      "maat": 18904
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/happie-6381680b.png",
+    "sha256": "6381680b89ac00faff1124adb3525161472578c8ecd6bdb19cc82550c7e197b3",
+    "maat": 6951
+   }
   },
   {
    "id": "muziek-sturen",
-   "groep": "Online",
+   "groep": "Handig",
    "naam": "Muziek sturen",
    "soort": "python",
    "versie": 1,
@@ -116,7 +167,12 @@
      "sha256": "92db308c94ad3a0a1e63984cb8ab28ad675aa12da6dab99228b00e86709172b3",
      "maat": 8329
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/muziek-sturen-0ae48125.png",
+    "sha256": "0ae48125c89585845884ff69833bfd2a2e567b4f8a51700e5b46c42316e6aae3",
+    "maat": 4159
+   }
   },
   {
    "id": "fotos",
@@ -134,11 +190,16 @@
      "sha256": "b5e12870c9a7bc8fd020851f9e4a8339753738682b2f839acf191aed111b2ad6",
      "maat": 17184
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/fotos-04f7dff1.png",
+    "sha256": "04f7dff161f65ea951b2a20f58288d445e3266f20f736e47c24fd90294c31a8d",
+    "maat": 4452
+   }
   },
   {
    "id": "weer",
-   "groep": "Online",
+   "groep": "Handig",
    "naam": "Weer",
    "soort": "python",
    "versie": 1,
@@ -152,7 +213,12 @@
      "sha256": "4d364dcc1c752af0468b5952a8754ba12b1a47e4b41f333564260422c658ac86",
      "maat": 5730
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/weer-da002528.png",
+    "sha256": "da002528ca689427dbff51030f9c2e05ffafccfa1b5e4b965ef3082e5c487038",
+    "maat": 6537
+   }
   },
   {
    "id": "tekenen",
@@ -170,10 +236,16 @@
      "sha256": "84bae02a144114a7fa0fc502c86abd9a394dc0c8467c2f96fc677e0995133a9b",
      "maat": 4396
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/tekenen-6a8ce324.png",
+    "sha256": "6a8ce32485bcadbebd685d88e0855c363d89781115da105d37a7857a0aa6cb55",
+    "maat": 4698
+   }
   },
   {
    "id": "whatsapp",
+   "groep": "Websites",
    "naam": "WhatsApp Web",
    "soort": "site",
    "versie": 1,
@@ -183,17 +255,28 @@
    "zoom": 1.0,
    "licentie": "website",
    "maker": "WhatsApp",
-   "uitleg": "PROEF: de website van WhatsApp. Wacht 1 tot 2 minuten, scrol omlaag (X + pijltje) en kies Log in with phone number. De code die je krijgt typ je in op je telefoon. Zwaar voor de Pi: hij kan stoppen."
+   "uitleg": "PROEF: de website van WhatsApp. Wacht 1 tot 2 minuten, scrol omlaag (X + pijltje) en kies Log in with phone number. De code die je krijgt typ je in op je telefoon. Zwaar voor de Pi: hij kan stoppen.",
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/whatsapp-98b8b85f.png",
+    "sha256": "98b8b85fe71670a346620860a47cbd4686b1de0f67cb6e2761e5cc0179e7f07e",
+    "maat": 2241
+   }
   },
   {
    "id": "wikipedia",
+   "groep": "Websites",
    "naam": "Wikipedia",
    "soort": "site",
    "versie": 1,
    "url": "https://nl.m.wikipedia.org/",
    "licentie": "CC BY-SA",
    "maker": "Wikipedia",
-   "uitleg": "Zoek alles op in de grootste encyclopedie. X + pijltjes = scrollen."
+   "uitleg": "Zoek alles op in de grootste encyclopedie. X + pijltjes = scrollen.",
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/wikipedia-0d983cdc.png",
+    "sha256": "0d983cdca41d164750d1ad6eb2f7a1fdc564f6cd72c745c8854d3e1bb44fc303",
+    "maat": 5583
+   }
   },
   {
    "id": "adjustris",
@@ -212,7 +295,12 @@
      "sha256": "b6c8affe6d906419cfc99ff459718f33a1868af03254a2f65cea2a9430394712",
      "maat": 32768
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/adjustris-d23a5d16.png",
+    "sha256": "d23a5d16249fdb4e497fe662a937b774c23e05fecd1a629ac9219718303033e5",
+    "maat": 7175
+   }
   },
   {
    "id": "big2small",
@@ -231,7 +319,12 @@
      "sha256": "59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2",
      "maat": 65536
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/big2small-7679bbed.png",
+    "sha256": "7679bbed636e849f6e52eab2eb0cc422d2ab9fb5d79f2e321df847c583240867",
+    "maat": 57776
+   }
   },
   {
    "id": "libbet",
@@ -250,7 +343,12 @@
      "sha256": "3607412031c8287cf878299ce96e581e85b852dde703806343b95576fa3ff1a9",
      "maat": 32768
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/libbet-60d524fe.png",
+    "sha256": "60d524fe2a5391a07c06b23a0d736aadf1c0b951b8188d36d00233b22f006498",
+    "maat": 37500
+   }
   },
   {
    "id": "ucity",
@@ -269,7 +367,12 @@
      "sha256": "9422ee2ca7b7ea1d46b58b2a429fff3f354dfd3e732dee1e7ae6220f148ce6e0",
      "maat": 131072
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/ucity-e999c679.png",
+    "sha256": "e999c6796a375c841f1b302dba3a45b39f7ea7a8459532ec6768f47474329931",
+    "maat": 56374
+   }
   },
   {
    "id": "nova",
@@ -288,7 +391,12 @@
      "sha256": "e4780e90b9d1587489bfb797d2ca395be21371ea9262fa9f87f99324ec6960ab",
      "maat": 262160
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/nova-e1492fab.png",
+    "sha256": "e1492fabafaa4e4a2b810f55bb76f0915e2af8810532a50b7181ba7ed6765129",
+    "maat": 18209
+   }
   },
   {
    "id": "thwaite",
@@ -307,7 +415,12 @@
      "sha256": "a2df24d9c9f72e56c2fdc4c703becc47a5700ad0158da8208247635ebeb3779c",
      "maat": 24592
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/thwaite-792fdf42.png",
+    "sha256": "792fdf428195b69b6ae2e3a6ec24edf840575061083a45deabf52352fbc07207",
+    "maat": 14512
+   }
   },
   {
    "id": "croom",
@@ -326,11 +439,474 @@
      "sha256": "2ce17df1ad66a8a0533c0a8739f5b5ebe275c264924bbe350c42c5ac0394f20e",
      "maat": 24592
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/croom-ccdadbb9.png",
+    "sha256": "ccdadbb95ec8b91ab16e3c834b4354e790b90aa5ec2791ffedf03e6bc5a8c687",
+    "maat": 14684
+   }
+  },
+  {
+   "id": "librequake",
+   "groep": "3D-games",
+   "naam": "LibreQuake",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "GPL-2.0 + BSD",
+   "maker": "QuakeSpasm + LibreQuake",
+   "bron": "https://github.com/lavenderdotpet/LibreQuake",
+   "uitleg": "Groot 3D-schietspel. Vecht je door 38 banen vol monsters. Draait op je case zelf, zonder pc. Hij onthoudt waar je was.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/Lexend-Bold.ttf",
+     "naam": "Lexend-Bold.ttf",
+     "sha256": "7770405802303463dba20d8163b9117ade2a1f960fd9ce7a7ec5b480a449d449",
+     "maat": 78628
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/Lexend-Regular.ttf",
+     "naam": "Lexend-Regular.ttf",
+     "sha256": "191122ccad2e252e17407d7ed5c19e0afd92bc47c7456a87730d904dff1bae25",
+     "maat": 78356
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/bron-aanpassing.txt",
+     "naam": "bron-aanpassing.txt",
+     "sha256": "430ea0f6c0e027b09e7df0c1057cd35b50324842e83cdd239dffb2aaca22f682",
+     "maat": 4122
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/bron-bouwen.txt",
+     "naam": "bron-bouwen.txt",
+     "sha256": "eef9f573d11352808f158b31dc8fd7e6a6440e9bc1a7f2b99fd662dde0708514",
+     "maat": 1053
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/deel1.tgz",
+     "naam": "deel1.tgz",
+     "sha256": "b5a5f1091657907dc3e548e1ca6b31c11ebb56730ff4c7b2f9962a0d00c87c34",
+     "maat": 16603753
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/deel2.tgz",
+     "naam": "deel2.tgz",
+     "sha256": "d37dc87bb95dc5ac2dee66884f3f5087527f173510609277e3e90f58191774ba",
+     "maat": 26762895
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/deel3.tgz",
+     "naam": "deel3.tgz",
+     "sha256": "c018feae1bc0b04f6efdf4ee24144501009421c087d46d08559c69d81efddb31",
+     "maat": 24497321
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/deel4.tgz",
+     "naam": "deel4.tgz",
+     "sha256": "dab84ea6ead3642dabb3b452c3b4c2d714396bcf03e147da2fce2fec530117f7",
+     "maat": 11246137
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/main.py",
+     "naam": "main.py",
+     "sha256": "71a77cf82275fad6a70a941c857ae85e6603496c0310ef3336a3e1bed04df2e0",
+     "maat": 4384
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/motor.tgz",
+     "naam": "motor.tgz",
+     "sha256": "7668900248fd49c6734625e20e5eb74f26b2555c1633a89d3c2ddfddb6af9d5c",
+     "maat": 388349
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/muziek.tgz",
+     "naam": "muziek.tgz",
+     "sha256": "2ac76e469b8e2d59fa37b74dbd5476dd23bbbaa23230f7322133695d3731d079",
+     "maat": 28631884
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/plaat.png",
+     "naam": "plaat.png",
+     "sha256": "c94e5af73eaf619eea2204fc431ce236322be3974f029a30437c08f424defecf",
+     "maat": 202635
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/vlak.py",
+     "naam": "vlak.py",
+     "sha256": "9a9c13d70a8d420acefeb762d83879394614f4e26d53f09b4808ec7c9d4f0378",
+     "maat": 13418
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/librequake/wacht.py",
+     "naam": "wacht.py",
+     "sha256": "184e32459f02f4a4ac50579aa525e3d90d18ce905fe8bf755620b8ae228b21b8",
+     "maat": 2012
+    }
+   ],
+   "zwaar": 223812223,
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/librequake-a36ae31a.png",
+    "sha256": "a36ae31a171c5f244380cd522e4b83770209d74a097dcd16e228b78a0bb76882",
+    "maat": 86153
+   },
+   "nieuw": true
+  },
+  {
+   "id": "openarena",
+   "groep": "3D-games",
+   "naam": "OpenArena",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "GPL-2.0",
+   "maker": "OpenArena + ioquake3",
+   "bron": "https://github.com/OpenArena/gamecode",
+   "uitleg": "Snelle 3D-gevechten in een arena, tegen spelers van de computer. 16 banen, ook met teams en vlaggen. Geen internet nodig.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/Lexend-Bold.ttf",
+     "naam": "Lexend-Bold.ttf",
+     "sha256": "7770405802303463dba20d8163b9117ade2a1f960fd9ce7a7ec5b480a449d449",
+     "maat": 78628
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/Lexend-Regular.ttf",
+     "naam": "Lexend-Regular.ttf",
+     "sha256": "191122ccad2e252e17407d7ed5c19e0afd92bc47c7456a87730d904dff1bae25",
+     "maat": 78356
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/banen.tgz",
+     "naam": "banen.tgz",
+     "sha256": "d1a381cb00b6fe05cba7ee7b292195dc98364235d5d6af0407d0cec83dd8c999",
+     "maat": 1349660
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/bron-aanpassing.txt",
+     "naam": "bron-aanpassing.txt",
+     "sha256": "2409fe3274f46c20287fd99d1d230edd6767c568fa463c047358c1c59f3bc94e",
+     "maat": 4105
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/bron-bouwen.txt",
+     "naam": "bron-bouwen.txt",
+     "sha256": "3361b3f1d96b584765795f71804b6dca08b23f1b6334b8457953f6d58b666012",
+     "maat": 2335
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/main.py",
+     "naam": "main.py",
+     "sha256": "72239188059a2bcf5e88637033ba82ebc0e8971d890d9deb0958cc59ceaf3192",
+     "maat": 7289
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/motor.tgz",
+     "naam": "motor.tgz",
+     "sha256": "60cffb99155a507ad097af1d56f0da3c13cae19f6cf7b21bd02290af82f27af9",
+     "maat": 1427837
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/pak0.tgz",
+     "naam": "pak0.tgz",
+     "sha256": "db72add4e085aed1206676c60c3ee1e412f270fce1206ab8a91af9de19228e8b",
+     "maat": 37160530
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/pak1.tgz",
+     "naam": "pak1.tgz",
+     "sha256": "02c0c26566fbe928ed4977da86e7ce045a918160231625a72c66d4a1f28321dc",
+     "maat": 22089939
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/pak2.tgz",
+     "naam": "pak2.tgz",
+     "sha256": "d302ca9b2d8df3b6a83218b185993920d33bc0bc64d887300ffec5914db9c4ad",
+     "maat": 13365191
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/pak3.tgz",
+     "naam": "pak3.tgz",
+     "sha256": "5545fe0d406cebe8f9b328d7f0165f6785c5be1bb0b47483d7119aea5276cc15",
+     "maat": 38539541
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/plaat.png",
+     "naam": "plaat.png",
+     "sha256": "c94be746d35db3f98a925a3706e13d7a778daaa50fb6e030394fc09b6b3a3de7",
+     "maat": 130982
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/vlak.py",
+     "naam": "vlak.py",
+     "sha256": "9a9c13d70a8d420acefeb762d83879394614f4e26d53f09b4808ec7c9d4f0378",
+     "maat": 13418
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/openarena/wacht.py",
+     "naam": "wacht.py",
+     "sha256": "184e32459f02f4a4ac50579aa525e3d90d18ce905fe8bf755620b8ae228b21b8",
+     "maat": 2012
+    }
+   ],
+   "zwaar": 112065831,
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/openarena-77524138.png",
+    "sha256": "77524138a3bf32cdc3a66aeb5b94e87890f7ca0b4253fea0c6c9c0dcc366f8ff",
+    "maat": 67463
+   },
+   "nieuw": true
+  },
+  {
+   "id": "neverball",
+   "groep": "3D-games",
+   "naam": "Neverball",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "GPL-2.0",
+   "maker": "Neverball",
+   "bron": "https://github.com/Neverball/neverball",
+   "uitleg": "Kantel de vloer en rol de bal naar het doel. Pak genoeg munten, dan gaat het doel open. 120 banen in 3D, van makkelijk tot gemeen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/Lexend-Bold.ttf",
+     "naam": "Lexend-Bold.ttf",
+     "sha256": "7770405802303463dba20d8163b9117ade2a1f960fd9ce7a7ec5b480a449d449",
+     "maat": 78628
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/Lexend-Regular.ttf",
+     "naam": "Lexend-Regular.ttf",
+     "sha256": "191122ccad2e252e17407d7ed5c19e0afd92bc47c7456a87730d904dff1bae25",
+     "maat": 78356
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/bron-aanpassing.txt",
+     "naam": "bron-aanpassing.txt",
+     "sha256": "c4a7eede68b9e01fa5c455453c07cf9681f3184d352c58000559fb9ef7381a98",
+     "maat": 2098
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/bron-bouwen.txt",
+     "naam": "bron-bouwen.txt",
+     "sha256": "65f97c5f168f9fff84597b29e63cc90f6364e25913856c1d3de7199a1ee9425c",
+     "maat": 1185
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/data1.tgz",
+     "naam": "data1.tgz",
+     "sha256": "7755a5b93583a5f443dfc46fc0f83b8a6f5e5eefe16cd95c04f731a32dbc8d62",
+     "maat": 24876560
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/data2.tgz",
+     "naam": "data2.tgz",
+     "sha256": "9bc6f1ba0322d9e6bb52b1996038388bed45e0a984d87b2210af2e0a6682edec",
+     "maat": 12916473
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/main.py",
+     "naam": "main.py",
+     "sha256": "6d0c91ef8c92ec3f0bde4eae7e94ae04572442994aca22bf122de2c98c58731e",
+     "maat": 3282
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/motor.tgz",
+     "naam": "motor.tgz",
+     "sha256": "50570ffe526b2609da58a15e6006c74f42ab02c1d7e97c455aef06e9898e05d6",
+     "maat": 297332
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/plaat.png",
+     "naam": "plaat.png",
+     "sha256": "c26106d0868cc7821355aadd62d2ecf50b5f2ad187046656f33db3ca25d1a4f9",
+     "maat": 134168
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/vlak.py",
+     "naam": "vlak.py",
+     "sha256": "9a9c13d70a8d420acefeb762d83879394614f4e26d53f09b4808ec7c9d4f0378",
+     "maat": 13418
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverball/wacht.py",
+     "naam": "wacht.py",
+     "sha256": "184e32459f02f4a4ac50579aa525e3d90d18ce905fe8bf755620b8ae228b21b8",
+     "maat": 2012
+    }
+   ],
+   "zwaar": 40810246,
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/neverball-be1151da.png",
+    "sha256": "be1151dada14242fcd6d0ec3693bb41f4cd866fcdaf971752d3a2134f3917dbd",
+    "maat": 67744
+   },
+   "nieuw": true
+  },
+  {
+   "id": "ps1",
+   "groep": "Consoles",
+   "naam": "PlayStation",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "GPL-2.0",
+   "maker": "PCSX-ReARMed",
+   "bron": "https://github.com/notaz/pcsx_rearmed",
+   "uitleg": "Speel je eigen PS1-spellen. Zet ze op de kaart in ZAKBOY > spellen > ps1 (.chd, .pbp of .cue met .bin). Er zitten geen spellen bij.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/Lexend-Bold.ttf",
+     "naam": "Lexend-Bold.ttf",
+     "sha256": "7770405802303463dba20d8163b9117ade2a1f960fd9ce7a7ec5b480a449d449",
+     "maat": 78628
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/Lexend-Regular.ttf",
+     "naam": "Lexend-Regular.ttf",
+     "sha256": "191122ccad2e252e17407d7ed5c19e0afd92bc47c7456a87730d904dff1bae25",
+     "maat": 78356
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/bron-bouwen.txt",
+     "naam": "bron-bouwen.txt",
+     "sha256": "7b15ce29a119bf6fe9fa0d56e7d3cc0b8341d0679f664859bc6a1ed449dbb054",
+     "maat": 1006
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/console.py",
+     "naam": "console.py",
+     "sha256": "c72d40717f9e5cd0f428bbd0704a2d865d2e7d29fe50b320039fb00e29e810d7",
+     "maat": 6723
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/main.py",
+     "naam": "main.py",
+     "sha256": "76be4e347f7ef1cfe70069f4df19b9cc4f0c7177036728c63cd129c0e26053bf",
+     "maat": 2091
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/ps1.tgz",
+     "naam": "ps1.tgz",
+     "sha256": "30d64be78c6473bcf2c712ee87c750e577940901c59ac3a39cdb2303406bdc17",
+     "maat": 618355
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/vlak.py",
+     "naam": "vlak.py",
+     "sha256": "9a9c13d70a8d420acefeb762d83879394614f4e26d53f09b4808ec7c9d4f0378",
+     "maat": 13418
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/ps1/wacht.py",
+     "naam": "wacht.py",
+     "sha256": "184e32459f02f4a4ac50579aa525e3d90d18ce905fe8bf755620b8ae228b21b8",
+     "maat": 2012
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/ps1-3337f31e.png",
+    "sha256": "3337f31e01f20dd5d227b455f9abfb46400f7520efcaa7d39bd267eec4b19520",
+    "maat": 5968
+   },
+   "nieuw": true
+  },
+  {
+   "id": "md",
+   "groep": "Consoles",
+   "naam": "Mega Drive",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "PicoDrive: niet verkopen",
+   "maker": "PicoDrive",
+   "bron": "https://github.com/irixxxx/picodrive",
+   "uitleg": "Speel je eigen spellen van de Mega Drive, Master System en Game Gear. Zet ze op de kaart in ZAKBOY > spellen > md. Er zitten geen spellen bij.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/Lexend-Bold.ttf",
+     "naam": "Lexend-Bold.ttf",
+     "sha256": "7770405802303463dba20d8163b9117ade2a1f960fd9ce7a7ec5b480a449d449",
+     "maat": 78628
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/Lexend-Regular.ttf",
+     "naam": "Lexend-Regular.ttf",
+     "sha256": "191122ccad2e252e17407d7ed5c19e0afd92bc47c7456a87730d904dff1bae25",
+     "maat": 78356
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/bron-bouwen.txt",
+     "naam": "bron-bouwen.txt",
+     "sha256": "7611f29bf9f31623b044f88a6889263e9627769d2319e18f219852070585ee29",
+     "maat": 903
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/console.py",
+     "naam": "console.py",
+     "sha256": "c72d40717f9e5cd0f428bbd0704a2d865d2e7d29fe50b320039fb00e29e810d7",
+     "maat": 6723
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/main.py",
+     "naam": "main.py",
+     "sha256": "639d6fbd2d6dd687e24c56b8278da8ee0709216ddcea9fd5627e1b31d7643071",
+     "maat": 1127
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/md.tgz",
+     "naam": "md.tgz",
+     "sha256": "690159c4219039335aa073c23ed3da41fe60233ea305108d52c9baf9e5e9bba8",
+     "maat": 826815
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/vlak.py",
+     "naam": "vlak.py",
+     "sha256": "9a9c13d70a8d420acefeb762d83879394614f4e26d53f09b4808ec7c9d4f0378",
+     "maat": 13418
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/md/wacht.py",
+     "naam": "wacht.py",
+     "sha256": "184e32459f02f4a4ac50579aa525e3d90d18ce905fe8bf755620b8ae228b21b8",
+     "maat": 2012
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/md-79551686.png",
+    "sha256": "7955168631f2ac3c61dddff6b5556a2a65491222e886b4b383250ec943c1c14f",
+    "maat": 3621
+   },
+   "nieuw": true
   },
   {
    "id": "sterrenstorm",
-   "naam": "STERRENSTORM",
+   "naam": "Sterrenstorm",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -350,11 +926,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/sterrenstorm-cc8f82a4.png",
+    "sha256": "cc8f82a44bcaa165d5a91c9afdfefef778f725a9cad9ec4b3c77a2edb9907b83",
+    "maat": 4983
+   }
   },
   {
    "id": "rotsjager",
-   "naam": "ROTSJAGER",
+   "naam": "Rotsjager",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -374,11 +955,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/rotsjager-1f4d4ce4.png",
+    "sha256": "1f4d4ce4d8221f1622d3594d2688aeab6d7e24e8db7c66d4db93f97527d7b02c",
+    "maat": 7713
+   }
   },
   {
    "id": "vleermuis",
-   "naam": "VLEERMUISGROT",
+   "naam": "Vleermuisgrot",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -398,11 +984,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vleermuis-a895e958.png",
+    "sha256": "a895e958a1d6ddf108dcb1b65551994dc0cc2e405d073e3b8bcde75ed61e9fb8",
+    "maat": 5073
+   }
   },
   {
    "id": "dakloper",
-   "naam": "DAKLOPER",
+   "naam": "Dakloper",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -422,11 +1013,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/dakloper-41fbf4b1.png",
+    "sha256": "41fbf4b10c6771a7ea55d6b0945a59b8117e4a09567c0a7b4bd261711a1c028e",
+    "maat": 4448
+   }
   },
   {
    "id": "wolkenklim",
-   "naam": "WOLKENKLIM",
+   "naam": "Wolkenklim",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -446,11 +1042,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/wolkenklim-9bf7424d.png",
+    "sha256": "9bf7424d5ec1ac6046025bbfd31d5c28758d78fe9e7b15fe64e1fba259e75f61",
+    "maat": 2778
+   }
   },
   {
    "id": "flipperkast",
-   "naam": "FLIPPERKAST",
+   "naam": "Flipperkast",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -470,11 +1071,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/flipperkast-33d3d907.png",
+    "sha256": "33d3d907f55d4b064e9104bcd4b1729bda42488220e3ad4f7ff0aaa0548d8536",
+    "maat": 6593
+   }
   },
   {
    "id": "duikboot",
-   "naam": "DUIKBOOT",
+   "naam": "Duikboot",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -494,11 +1100,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/duikboot-223b8a24.png",
+    "sha256": "223b8a24f455c57d605cf23057da8de843a0d406c42ad5ad9a26ce72af478376",
+    "maat": 4638
+   }
   },
   {
    "id": "fruitvangen",
-   "naam": "FRUITVANGER",
+   "naam": "Fruitvanger",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -518,11 +1129,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/fruitvangen-f91ded1d.png",
+    "sha256": "f91ded1db5e0149351c751981a45ecc3f0bd025cdb867fe7a9e9de1a9bc891fd",
+    "maat": 3832
+   }
   },
   {
    "id": "mollenmep",
-   "naam": "MOLLENMEP",
+   "naam": "Mollenmep",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -542,11 +1158,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/mollenmep-8ec213b6.png",
+    "sha256": "8ec213b6a4169db346f3a7f5d658030c384b9e5276614b29c154fe251c090311",
+    "maat": 3240
+   }
   },
   {
    "id": "tankveld",
-   "naam": "TANKVELD",
+   "naam": "Tankveld",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -566,11 +1187,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/tankveld-35a1754b.png",
+    "sha256": "35a1754b338c4e2fe4e8de94ab52f03ba669898297e1d30a2adc1ea806fe8894",
+    "maat": 7601
+   }
   },
   {
    "id": "bergrace",
-   "naam": "BERGRACE",
+   "naam": "Bergrace",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -590,11 +1216,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/bergrace-48749568.png",
+    "sha256": "4874956891ff0d441a317eb4a0baa3b2ba0118ab6b407d44b4920292172b0d58",
+    "maat": 7516
+   }
   },
   {
    "id": "egelpad",
-   "naam": "EGELPAD",
+   "naam": "Egelpad",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -614,11 +1245,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/egelpad-33eb5959.png",
+    "sha256": "33eb595918076ba9d1d9f33e076aa5da1cf478cddd3bbf57bb90923df19fae33",
+    "maat": 4534
+   }
   },
   {
    "id": "bever",
-   "naam": "BEVER KNAAGT",
+   "naam": "Bever knaagt",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -638,11 +1274,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/bever-4e06c17d.png",
+    "sha256": "4e06c17da9d7719a090f0c622a94baddd8713b100574c2c9a97810910b22e1e5",
+    "maat": 7758
+   }
   },
   {
    "id": "maanlander",
-   "naam": "MAANLANDER",
+   "naam": "Maanlander",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -662,11 +1303,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/maanlander-91e10dda.png",
+    "sha256": "91e10dda2f644c84cc451c1050fd9fb9144b265c2e9e922749cd170ee9e48852",
+    "maat": 3767
+   }
   },
   {
    "id": "omkeerder",
-   "naam": "OMKEERDER",
+   "naam": "Omkeerder",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -686,11 +1332,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/omkeerder-b6464fe9.png",
+    "sha256": "b6464fe9358a4c6c8378d669119e1d42e6cee0cf21156a89985093a114827da6",
+    "maat": 2699
+   }
   },
   {
    "id": "torenstapel",
-   "naam": "TORENSTAPEL",
+   "naam": "Torenstapel",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -710,11 +1361,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/torenstapel-430fb9d5.png",
+    "sha256": "430fb9d528d92815c41217ad42aeb52480d63815266634d2c6b4d7cd4e36d7a5",
+    "maat": 4797
+   }
   },
   {
    "id": "schildwacht",
-   "naam": "SCHILDWACHT",
+   "naam": "Schildwacht",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -734,11 +1390,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/schildwacht-272c27e2.png",
+    "sha256": "272c27e28dfbeb5c7d4942808c1469576c154b63cfc4d3a1e465483f7d8a62f1",
+    "maat": 5937
+   }
   },
   {
    "id": "vissen",
-   "naam": "STIL WATER",
+   "naam": "Stil water",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -758,11 +1419,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vissen-7a0d2835.png",
+    "sha256": "7a0d2835a571a09163be2b71ddbd3cf6769ec06802a4b4992ecf008e2d0f3ea2",
+    "maat": 7187
+   }
   },
   {
    "id": "boogschieten",
-   "naam": "BOOGSCHUTTER",
+   "naam": "Boogschutter",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -782,11 +1448,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/boogschieten-f143d9e9.png",
+    "sha256": "f143d9e9cd7340be9c5ae8873f2d6599c9c503ef74720eb517af684475be2ed2",
+    "maat": 9165
+   }
   },
   {
    "id": "minigolf",
-   "naam": "MINIGOLF",
+   "naam": "Minigolf",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -806,11 +1477,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/minigolf-06d55325.png",
+    "sha256": "06d55325aa145feffabe8a1e87af4e34642686dfeae79d3e760e995b20ec6e17",
+    "maat": 3278
+   }
   },
   {
    "id": "penalty",
-   "naam": "PENALTYKONING",
+   "naam": "Penaltykoning",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -830,11 +1506,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/penalty-f5100509.png",
+    "sha256": "f5100509c9eb697679b896066a50f87b9508c78dae0571149c00c25d8895f609",
+    "maat": 9344
+   }
   },
   {
    "id": "basketbal",
-   "naam": "KORFREGEN",
+   "naam": "Korfregen",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -854,11 +1535,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/basketbal-4ee59675.png",
+    "sha256": "4ee596751ef9d894310706d2502c5a61d78c13d6e0f42a747f8c38d616b5c604",
+    "maat": 3708
+   }
   },
   {
    "id": "bowlen",
-   "naam": "KEGELBAAN",
+   "naam": "Kegelbaan",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -878,11 +1564,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/bowlen-cf06fee5.png",
+    "sha256": "cf06fee5d28521ea75c71358405f9d1f388fdaf833b654482921cb2cfdd33cd9",
+    "maat": 5668
+   }
   },
   {
    "id": "tennis",
-   "naam": "PIXELTENNIS",
+   "naam": "Pixeltennis",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -902,11 +1593,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/tennis-06137cc4.png",
+    "sha256": "06137cc459e7e6e78e6cc38b59b3639332a5355915f46080b20cbafb8fe68fcc",
+    "maat": 3718
+   }
   },
   {
    "id": "skiberg",
-   "naam": "SKIBERG",
+   "naam": "Skiberg",
    "soort": "python",
    "versie": 1,
    "groep": "Sport",
@@ -926,11 +1622,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/skiberg-181b8056.png",
+    "sha256": "181b8056a9bf44498abf6dc169b8eaf839dc1bae589df18b8d58cb94d0dbf241",
+    "maat": 6537
+   }
   },
   {
    "id": "monsternacht",
-   "naam": "MONSTERNACHT",
+   "naam": "Monsternacht",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -950,11 +1651,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/monsternacht-ac1a846b.png",
+    "sha256": "ac1a846b7eec0c431a7529825582303d1b797096fdb0f464d6e1b0f3202616dc",
+    "maat": 7100
+   }
   },
   {
    "id": "torenwacht",
-   "naam": "TORENWACHT",
+   "naam": "Torenwacht",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -974,11 +1680,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/torenwacht-65319568.png",
+    "sha256": "6531956822f5749003c7ec6104f392f50a7f8f54802c04ee85bba00283bffd4f",
+    "maat": 4928
+   }
   },
   {
    "id": "kerker",
-   "naam": "KERKER VAN KROM",
+   "naam": "Kerker van Krom",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -998,11 +1709,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/kerker-bddbc16b.png",
+    "sha256": "bddbc16b4c147fef9cc0335cae6c0a7eaf29582e40a971f992846fec9ec2a082",
+    "maat": 3698
+   }
   },
   {
    "id": "lantaarn",
-   "naam": "LANTAARN",
+   "naam": "Lantaarn",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1022,11 +1738,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/lantaarn-cccc847b.png",
+    "sha256": "cccc847b20bb945fc1fba75ed764b740319f9277294e43f1d8ae9699f383c92f",
+    "maat": 3021
+   }
   },
   {
    "id": "gangen",
-   "naam": "GANGEN 3D",
+   "naam": "Gangen 3D",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -1046,11 +1767,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/gangen-d7ba243e.png",
+    "sha256": "d7ba243e61f2637ce63bc0ba48e9aa74278386be1526b0055c7264e715906061",
+    "maat": 4141
+   }
   },
   {
    "id": "jetpak",
-   "naam": "JETPAK JOOP",
+   "naam": "Jetpak Joop",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -1070,11 +1796,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/jetpak-d1c689af.png",
+    "sha256": "d1c689af5748f3fb17bcf60a5df934156ac0c7d4352e246a29393aae592b08a3",
+    "maat": 6750
+   }
   },
   {
    "id": "laserdans",
-   "naam": "LASERDANS",
+   "naam": "Laserdans",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -1094,11 +1825,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/laserdans-67d07e42.png",
+    "sha256": "67d07e421990dce54c1fede4787c31e6396c2a4f3c3a5bcbe05d3b2679317500",
+    "maat": 4859
+   }
   },
   {
    "id": "graver",
-   "naam": "GRAAFMACHIEN",
+   "naam": "Graafmachien",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -1118,11 +1854,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/graver-c233e159.png",
+    "sha256": "c233e159a8f2ecce5c4e009d81c15141c6bfc7b6c4410ae7f09fc3620b2796a3",
+    "maat": 6881
+   }
   },
   {
    "id": "kanonduel",
-   "naam": "KANONDUEL",
+   "naam": "Kanonduel",
    "soort": "python",
    "versie": 1,
    "groep": "Actie",
@@ -1142,11 +1883,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/kanonduel-c1b43f3d.png",
+    "sha256": "c1b43f3d95a48dbf41abac951aa431394d214f1a0f0ec1459c3b423567fa6db4",
+    "maat": 7385
+   }
   },
   {
    "id": "bijenveld",
-   "naam": "BIJENVELD",
+   "naam": "Bijenveld",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1166,11 +1912,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/bijenveld-1e3c225e.png",
+    "sha256": "1e3c225e4553a58147408f5d9c3fba44765d52d934426335512483a3ebe2dba9",
+    "maat": 3905
+   }
   },
   {
    "id": "pakhuis",
-   "naam": "PAKHUIS",
+   "naam": "Pakhuis",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1190,11 +1941,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/pakhuis-7f95efd4.png",
+    "sha256": "7f95efd4e702a5378cb119c308983b9a22b50e0dcd6747bec6e1c2ac9e8d7212",
+    "maat": 3444
+   }
   },
   {
    "id": "lampenplein",
-   "naam": "LAMPENPLEIN",
+   "naam": "Lampenplein",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1214,11 +1970,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/lampenplein-a0a02598.png",
+    "sha256": "a0a02598e4a9a2a892b35f76a60262deabaa534dc8e4b9dba1ee0c8b240b1f26",
+    "maat": 13377
+   }
   },
   {
    "id": "schuifbeeld",
-   "naam": "SCHUIFBEELD",
+   "naam": "Schuifbeeld",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1238,11 +1999,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/schuifbeeld-4b7acfe5.png",
+    "sha256": "4b7acfe5a56dfa0eb00618ac5373b20272f15721d1984c63e07989bb06aaabd6",
+    "maat": 5633
+   }
   },
   {
    "id": "sudoku",
-   "naam": "SUDOKU",
+   "naam": "Sudoku",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1262,11 +2028,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/sudoku-3ac066d5.png",
+    "sha256": "3ac066d548d4a653a255075a4e9048500384abe29ae33c11d3a2f9568e144592",
+    "maat": 15651
+   }
   },
   {
    "id": "tweelingen",
-   "naam": "TWEELINGEN",
+   "naam": "Tweelingen",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1286,11 +2057,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/tweelingen-d12d60ab.png",
+    "sha256": "d12d60abb4d2563aa67d34ab9c7c0f5ced84ca8b24960a727106874b07f86843",
+    "maat": 7151
+   }
   },
   {
    "id": "verfvlek",
-   "naam": "VERFVLEK",
+   "naam": "Verfvlek",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1310,11 +2086,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/verfvlek-7ff8dc2c.png",
+    "sha256": "7ff8dc2c4d9c2394cc0cc3a41d09b45fa0780f5c0038696d33df319d0af89961",
+    "maat": 2976
+   }
   },
   {
    "id": "steengoed",
-   "naam": "STEENGOED",
+   "naam": "Steengoed",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1334,11 +2115,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/steengoed-54e5e4d6.png",
+    "sha256": "54e5e4d6fd770957ee7563fb4b8a5e8bba51aaa36668855f25e942689ac0a4a9",
+    "maat": 17530
+   }
   },
   {
    "id": "waterleiding",
-   "naam": "WATERLEIDING",
+   "naam": "Waterleiding",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1358,11 +2144,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/waterleiding-e12f6d0e.png",
+    "sha256": "e12f6d0e61a998b8f656d8fcd18a3ca441c3c9ba728a99b30bb6a371fd144476",
+    "maat": 11597
+   }
   },
   {
    "id": "lettersmid",
-   "naam": "LETTERSMID",
+   "naam": "Lettersmid",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1382,11 +2173,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/lettersmid-2a4ccb43.png",
+    "sha256": "2a4ccb43ab58bdedfa6ebb464cefeb5a1118ef6a5c805135d439fb7ddc63cab8",
+    "maat": 4897
+   }
   },
   {
    "id": "robotraad",
-   "naam": "RAAD EN RED",
+   "naam": "Raad en red",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1406,11 +2202,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/robotraad-695c971d.png",
+    "sha256": "695c971dd663f42e6c2b2fd943f472278b4ccf4a19385e01eef1b36be1d81e2a",
+    "maat": 6849
+   }
   },
   {
    "id": "woordenbos",
-   "naam": "WOORDENBOS",
+   "naam": "Woordenbos",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1430,11 +2231,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/woordenbos-06fd9e57.png",
+    "sha256": "06fd9e572518be8e174866a8b487095377e694f859dd063da38b7470bedc9f14",
+    "maat": 23318
+   }
   },
   {
    "id": "kluiskraker",
-   "naam": "KLUISKRAKER",
+   "naam": "Kluiskraker",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1454,11 +2260,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/kluiskraker-cf9777f6.png",
+    "sha256": "cf9777f61c38e8edf8ff0615747a6b1475bc047dfd403ee20f4944490f1b74e1",
+    "maat": 7285
+   }
   },
   {
    "id": "schijventoren",
-   "naam": "SCHIJVENTOREN",
+   "naam": "Schijventoren",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1478,11 +2289,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/schijventoren-342df36e.png",
+    "sha256": "342df36e248718399961c144bd7a886e50ebc9602ac445ce09ef1f697421970b",
+    "maat": 2096
+   }
   },
   {
    "id": "paardentocht",
-   "naam": "PAARDENTOCHT",
+   "naam": "Paardentocht",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1502,11 +2318,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/paardentocht-0132593b.png",
+    "sha256": "0132593b9432b8c0c58157095e4211103365cb31ca5b459606e2369668289a52",
+    "maat": 6729
+   }
   },
   {
    "id": "hokjesplaat",
-   "naam": "HOKJESPLAAT",
+   "naam": "Hokjesplaat",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1526,11 +2347,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/hokjesplaat-41345bd1.png",
+    "sha256": "41345bd1a0eabaff0211e5b4c35a7665a77dda7a78497a2baa170eb87c35238b",
+    "maat": 6223
+   }
   },
   {
    "id": "ploppers",
-   "naam": "PLOPPERS",
+   "naam": "Ploppers",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1550,11 +2376,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/ploppers-e471967a.png",
+    "sha256": "e471967ac4629be82386c7ac49fd9a3fc708ff406bf5cc60b444fafd8b87bdc0",
+    "maat": 34159
+   }
   },
   {
    "id": "reageerbuis",
-   "naam": "REAGEERBUIS",
+   "naam": "Reageerbuis",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1574,13 +2405,18 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/reageerbuis-1d90047a.png",
+    "sha256": "1d90047a43406d421a1c68ed1b16b8f48cfdac2aef953fb936bb955de6bf88d7",
+    "maat": 2477
+   }
   },
   {
    "id": "spiegelpaleis",
-   "naam": "SPIEGELPALEIS",
+   "naam": "Spiegelpaleis",
    "soort": "python",
-   "versie": 1,
+   "versie": 2,
    "groep": "Puzzel",
    "licentie": "MIT",
    "maker": "ZAKBOY",
@@ -1589,8 +2425,8 @@
     {
      "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spiegelpaleis/main.py",
      "naam": "main.py",
-     "sha256": "407039b106de8390131af725e4b78abe19a85a498d0d855ae11e0d50b0f09f1e",
-     "maat": 3464
+     "sha256": "7dfc23dcd6ea79ad5e23ed54c651cd4b7acae2935d346f6f4a5723cbc73f2982",
+     "maat": 3641
     },
     {
      "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/spiegelpaleis/zak.py",
@@ -1598,11 +2434,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/spiegelpaleis-2230748d.png",
+    "sha256": "2230748de6d2d5b6b1a90213317d7455edd9af9122e7f69ae519cdc2dd888583",
+    "maat": 5453
+   }
   },
   {
    "id": "echo",
-   "naam": "ECHOKAMER",
+   "naam": "Echokamer",
    "soort": "python",
    "versie": 1,
    "groep": "Puzzel",
@@ -1622,11 +2463,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/echo-ebe9d851.png",
+    "sha256": "ebe9d851ad6895f895225df1efe12c2693b5e555b5c5de180d2f46f58e0ed5ea",
+    "maat": 9794
+   }
   },
   {
    "id": "vieropeenrij",
-   "naam": "VIER OP EEN RIJ",
+   "naam": "Vier op een rij",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1646,11 +2492,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vieropeenrij-1b6a3139.png",
+    "sha256": "1b6a313943b7651ce6e7fd6f3b6cbdc2599c41d01267b05d87d60aa2add50480",
+    "maat": 28325
+   }
   },
   {
    "id": "boterkaas",
-   "naam": "BOTER KAAS X",
+   "naam": "Boter kaas X",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1670,11 +2521,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/boterkaas-61d27444.png",
+    "sha256": "61d274444ba934897574090b9bdff08ebd22849e818ad815ae2f8edd455ff596",
+    "maat": 6073
+   }
   },
   {
    "id": "dammen",
-   "naam": "DAMMEN",
+   "naam": "Dammen",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1694,11 +2550,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/dammen-98a70384.png",
+    "sha256": "98a703841bbb92db2a94e1478eb10477c37cc43ac077d1ec7984dee46e31216a",
+    "maat": 13845
+   }
   },
   {
    "id": "schaken",
-   "naam": "SCHAKEN",
+   "naam": "Schaken",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1718,11 +2579,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/schaken-5e284949.png",
+    "sha256": "5e284949d4d95b0d48a188aceb27eaaa87549b6ac7509f312c9d66a8aae172e9",
+    "maat": 15240
+   }
   },
   {
    "id": "omkeerstenen",
-   "naam": "DAG EN NACHT",
+   "naam": "Dag en nacht",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1742,11 +2608,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/omkeerstenen-3edbc768.png",
+    "sha256": "3edbc7683e55a39acccac5b3cd172ca938cba082f27a0ba68334c0ed5fe7628d",
+    "maat": 10346
+   }
   },
   {
    "id": "patience",
-   "naam": "PATIENCE",
+   "naam": "Patience",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1766,11 +2637,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/patience-0e89b912.png",
+    "sha256": "0e89b9121acf7cdd77a58308830fea5ac76003e1b59e04ecf1d2f99f00c9a314",
+    "maat": 6827
+   }
   },
   {
    "id": "hogerlager",
-   "naam": "HOGER OF LAGER",
+   "naam": "Hoger of lager",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1790,11 +2666,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/hogerlager-047206c9.png",
+    "sha256": "047206c95a52010414eeef1fcfb494ca091fe6a0e454e20fb09575c532deabf2",
+    "maat": 5394
+   }
   },
   {
    "id": "dobbelvijf",
-   "naam": "DOBBELVIJF",
+   "naam": "Dobbelvijf",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1814,11 +2695,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/dobbelvijf-2701c7b5.png",
+    "sha256": "2701c7b520d7852d753580868ed75e5f82522d3e4289d36eb65c6602d8641709",
+    "maat": 9242
+   }
   },
   {
    "id": "zeeslag",
-   "naam": "ZEESLAG",
+   "naam": "Zeeslag",
    "soort": "python",
    "versie": 1,
    "groep": "Bord en kaart",
@@ -1838,11 +2724,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/zeeslag-5b87b5ae.png",
+    "sha256": "5b87b5aee79df85a45a219632d65f1c85f259ce9272d28f7b7e2d7a78e41c332",
+    "maat": 8443
+   }
   },
   {
    "id": "rekenrace",
-   "naam": "REKENRACE",
+   "naam": "Rekenrace",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -1862,11 +2753,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/rekenrace-8c3e799e.png",
+    "sha256": "8c3e799ef87566f0e02ed775e7e001e791ab51d5ece06c14f712d92ac6b098bc",
+    "maat": 5112
+   }
   },
   {
    "id": "tafeltjes",
-   "naam": "TAFELTIJGER",
+   "naam": "Tafeltijger",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -1886,11 +2782,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/tafeltjes-947a1a14.png",
+    "sha256": "947a1a14b1814ce7b7ed581b9f83acee64b36a1e94ef68961ccdc85a6e68d4a6",
+    "maat": 4287
+   }
   },
   {
    "id": "hoofdsteden",
-   "naam": "WERELDREIS",
+   "naam": "Wereldreis",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -1910,11 +2811,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/hoofdsteden-f893d34c.png",
+    "sha256": "f893d34cae36ae8f63acd25b5d87934668a2eda89345edfb309123cc48c2bb79",
+    "maat": 9383
+   }
   },
   {
    "id": "vlaggen",
-   "naam": "VLAGGENJAGER",
+   "naam": "Vlaggenjager",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -1934,11 +2840,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vlaggen-c7019302.png",
+    "sha256": "c701930236b2662c0db9443a79ead75ef052eab2bcfbad4093efcfa37c13dc04",
+    "maat": 5217
+   }
   },
   {
    "id": "waarofniet",
-   "naam": "ECHT OF NEP",
+   "naam": "Echt of nep",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -1958,11 +2869,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/waarofniet-e4a14368.png",
+    "sha256": "e4a14368eaa16c5b8ac399b441d9e7172a5111e0fe5a5d49bcb2431a8cd8d1a9",
+    "maat": 5787
+   }
   },
   {
    "id": "engels",
-   "naam": "ENGELS KAARTJES",
+   "naam": "Engels kaartjes",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -1982,11 +2898,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/engels-b7099c8f.png",
+    "sha256": "b7099c8f9642de845e45f2a1c48e8eefc304b5b276d9c2876b4bd13cb0be3d22",
+    "maat": 5911
+   }
   },
   {
    "id": "klokkijken",
-   "naam": "KLOKTOREN",
+   "naam": "Kloktoren",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -2006,11 +2927,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/klokkijken-27d0869b.png",
+    "sha256": "27d0869b46f37395ea0d1213f5e5de72880bc32c3ef4a0772e3f107f829856f3",
+    "maat": 11863
+   }
   },
   {
    "id": "morse",
-   "naam": "MORSEPOST",
+   "naam": "Morsepost",
    "soort": "python",
    "versie": 1,
    "groep": "Leren",
@@ -2030,11 +2956,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/morse-daa31e94.png",
+    "sha256": "daa31e9426534c29dd779eb64f2fbbff9dc555fd6af551663ee00efebd3cb441",
+    "maat": 4673
+   }
   },
   {
    "id": "rekenmachine",
-   "naam": "REKENMACHINE",
+   "naam": "Rekenmachine",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2054,11 +2985,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/rekenmachine-957b3b5e.png",
+    "sha256": "957b3b5eec9c0a81923cb6915297136a9f491eeff66d4487a548a52613f93a91",
+    "maat": 6941
+   }
   },
   {
    "id": "kookwekker",
-   "naam": "KOOKWEKKER",
+   "naam": "Kookwekker",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2078,11 +3014,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/kookwekker-d3fbce1e.png",
+    "sha256": "d3fbce1e0b78b4fcf82138064cab11b112ed8b323fa162070d50fe57192becb5",
+    "maat": 9467
+   }
   },
   {
    "id": "stopwatch",
-   "naam": "STOPWATCH",
+   "naam": "Stopwatch",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2102,11 +3043,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/stopwatch-442aebbd.png",
+    "sha256": "442aebbd9a81b8e62e6fd2bd6d39b8c937510ef823404433941a59f29ac0fb03",
+    "maat": 9082
+   }
   },
   {
    "id": "notities",
-   "naam": "NOTITIES",
+   "naam": "Notities",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2126,11 +3072,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/notities-8a361803.png",
+    "sha256": "8a361803d891a7dc64eaca4d5b3a8c90d0aa888f0c43f8a1c128fb30a3b3115a",
+    "maat": 13097
+   }
   },
   {
    "id": "takenlijst",
-   "naam": "TE DOEN",
+   "naam": "Te doen",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2150,11 +3101,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/takenlijst-e534bcf2.png",
+    "sha256": "e534bcf206b838efc09feb5ce27831d8b1e6b698ad02e22d06138c207eba6fa4",
+    "maat": 14350
+   }
   },
   {
    "id": "aftellen",
-   "naam": "NOG EVEN!",
+   "naam": "Nog even!",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2174,11 +3130,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/aftellen-a5f2f212.png",
+    "sha256": "a5f2f21241da862c3a01a55b87d8a091cf592f4fd7b6432a30021bfff06e4e1a",
+    "maat": 9173
+   }
   },
   {
    "id": "dobbelsteen",
-   "naam": "DOBBELSTENEN",
+   "naam": "Dobbelstenen",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2198,11 +3159,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/dobbelsteen-4747a5d7.png",
+    "sha256": "4747a5d75d4602783f39b40609c5feeb97d239ccb489da165f3ccebe2a6a52a8",
+    "maat": 20493
+   }
   },
   {
    "id": "kiesrad",
-   "naam": "KIESRAD",
+   "naam": "Kiesrad",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2222,11 +3188,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/kiesrad-bd05d055.png",
+    "sha256": "bd05d05581abd18e81232ac723e41b9e9080bec311b30cc30961b26287a40b85",
+    "maat": 9051
+   }
   },
   {
    "id": "eenheden",
-   "naam": "OMREKENEN",
+   "naam": "Omrekenen",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2246,11 +3217,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/eenheden-e9b06947.png",
+    "sha256": "e9b06947e0473b445fd37629001d63c4d03d6aecb5491f1e6519dc8ba015f0ba",
+    "maat": 12338
+   }
   },
   {
    "id": "wereldklok",
-   "naam": "WERELDKLOK",
+   "naam": "Wereldklok",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2270,11 +3246,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/wereldklok-0cbc4ad6.png",
+    "sha256": "0cbc4ad677898447ba80ebdae4254531e1a49e645c7210b9a07444114d48592f",
+    "maat": 11614
+   }
   },
   {
    "id": "zaklamp",
-   "naam": "LAMPJE",
+   "naam": "Lampje",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2294,11 +3275,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/zaklamp-90952155.png",
+    "sha256": "909521550cdcc5aabf70067da28fc3bf81dee41ce833681680a415bfc0603c31",
+    "maat": 8990
+   }
   },
   {
    "id": "scorebord",
-   "naam": "SCOREBORD",
+   "naam": "Scorebord",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2318,11 +3304,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/scorebord-83591701.png",
+    "sha256": "83591701472fc41321b9a332bf9c771822325b0e34dec01a71692039efcf8ad1",
+    "maat": 6338
+   }
   },
   {
    "id": "gewoontes",
-   "naam": "ELKE DAG",
+   "naam": "Elke dag",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2342,11 +3333,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/gewoontes-e05ac30c.png",
+    "sha256": "e05ac30cfb3fe85c63d3223f9eeace1a51abc246493c2f7d36b5043aeae60ecf",
+    "maat": 12376
+   }
   },
   {
    "id": "systeemmeter",
-   "naam": "METERKAST",
+   "naam": "Meterkast",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2366,11 +3362,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/systeemmeter-4a6f87c3.png",
+    "sha256": "4a6f87c3690a7e6efe235b8a97d7fd7263bb4d6e553ca44aad336a651f45eb43",
+    "maat": 6635
+   }
   },
   {
    "id": "ademrust",
-   "naam": "ADEMRUST",
+   "naam": "Ademrust",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2390,11 +3391,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/ademrust-250aa09a.png",
+    "sha256": "250aa09a10c8fa6cc4e27eb2771dc39a6e980afeac86af95f71dfd07c17e8921",
+    "maat": 5930
+   }
   },
   {
    "id": "spaarpot",
-   "naam": "SPAARPOT",
+   "naam": "Spaarpot",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2414,11 +3420,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/spaarpot-5c84ef8a.png",
+    "sha256": "5c84ef8a20fa8b0cce17014a3c51def2e874de3095ad5c49db1cfe04f6e4dfb2",
+    "maat": 8930
+   }
   },
   {
    "id": "geheimschrift",
-   "naam": "GEHEIMSCHRIFT",
+   "naam": "Geheimschrift",
    "soort": "python",
    "versie": 1,
    "groep": "Handig",
@@ -2438,11 +3449,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/geheimschrift-6c809f58.png",
+    "sha256": "6c809f58af6bdc69f4f4121872fb2be34cb42dac27e644b733f2ad90603ffad9",
+    "maat": 18504
+   }
   },
   {
    "id": "beatmaker",
-   "naam": "BEATBOX",
+   "naam": "Beatbox",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2462,11 +3478,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/beatmaker-a345d3e8.png",
+    "sha256": "a345d3e8464ea49d3aae957c1a5f9aa56f92a9ef55ec8e04f9a41fae6d30a960",
+    "maat": 4545
+   }
   },
   {
    "id": "piano",
-   "naam": "PIANOOTJE",
+   "naam": "Pianootje",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2486,11 +3507,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/piano-9e4300c3.png",
+    "sha256": "9e4300c3d50c488225d01de74f68bf5d914f8669c8a91dfb3acd6ab54f854a0b",
+    "maat": 5229
+   }
   },
   {
    "id": "flipboek",
-   "naam": "FLIPBOEK",
+   "naam": "Flipboek",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2510,11 +3536,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/flipboek-f7f6a972.png",
+    "sha256": "f7f6a97268713871273b7795ffcbc1d0c10a81563ea86e580a6fa803df05d929",
+    "maat": 2628
+   }
   },
   {
    "id": "vuurwerk",
-   "naam": "VUURWERK",
+   "naam": "Vuurwerk",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2534,11 +3565,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vuurwerk-c9bddf4f.png",
+    "sha256": "c9bddf4f0848f613c717078316fd5b67ab73765106a40add815f497abaa1403b",
+    "maat": 11219
+   }
   },
   {
    "id": "leven",
-   "naam": "SCHIMMELS",
+   "naam": "Schimmels",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2558,11 +3594,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/leven-93e6b218.png",
+    "sha256": "93e6b218a6d85f0db8f886413e8194709c86ce4423b2a69fd6ada861e49d865d",
+    "maat": 33824
+   }
   },
   {
    "id": "zandbak",
-   "naam": "ZANDBAK",
+   "naam": "Zandbak",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2582,11 +3623,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/zandbak-745fae7a.png",
+    "sha256": "745fae7a9a049d7b44021fe409c875a36cb16f22b50478e26c1e6d44e6a22d7f",
+    "maat": 4652
+   }
   },
   {
    "id": "spiraal",
-   "naam": "SPIRAALTEKENAAR",
+   "naam": "Spiraaltekenaar",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2606,11 +3652,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/spiraal-583b9b10.png",
+    "sha256": "583b9b1003a2d447b2c6c09bcfa7de1bcf6a25ba5b334c9ac7d014b5b826f81a",
+    "maat": 46638
+   }
   },
   {
    "id": "fractal",
-   "naam": "ONEINDIG",
+   "naam": "Oneindig",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2630,11 +3681,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/fractal-f69c4a45.png",
+    "sha256": "f69c4a45a59fd408ef88ddb0c3435927b554e26c6f08f2be1816db069d702143",
+    "maat": 40072
+   }
   },
   {
    "id": "huisdier",
-   "naam": "MOPPIE",
+   "naam": "Moppie",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2654,11 +3710,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/huisdier-988143e7.png",
+    "sha256": "988143e79d07a0fdc4b0c287bcdcdee1c4790bbea826d73c178f28361ed30564",
+    "maat": 5746
+   }
   },
   {
    "id": "reactie",
-   "naam": "BLIKSEMSNEL",
+   "naam": "Bliksemsnel",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2678,11 +3739,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/reactie-07c8bcc8.png",
+    "sha256": "07c8bcc8eb24e07a53b5bd2344c9b701611d35a15dd308ff119d39c8420d0941",
+    "maat": 6018
+   }
   },
   {
    "id": "aquarium",
-   "naam": "AQUARIUM",
+   "naam": "Aquarium",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2702,11 +3768,16 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/aquarium-79a342a0.png",
+    "sha256": "79a342a0ede7827e141f1d7bcc4e491d5fd4101dce9cfb6809af3dbda7a131ce",
+    "maat": 9849
+   }
   },
   {
    "id": "caleidoscoop",
-   "naam": "CALEIDOSCOOP",
+   "naam": "Caleidoscoop",
    "soort": "python",
    "versie": 1,
    "groep": "Maken",
@@ -2726,7 +3797,12 @@
      "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
      "maat": 14501
     }
-   ]
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/caleidoscoop-6a46f597.png",
+    "sha256": "6a46f5976528ccdc5f0f31e4cc908008789e56bb44596311aac78318da176146",
+    "maat": 43914
+   }
   }
  ]
 }

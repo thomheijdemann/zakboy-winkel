@@ -16,7 +16,9 @@ class App(Zak):
                 gez.add((x, y)); stap -= 1
                 if stap <= 0 and len(sp) < n: s = kies([0, 1]); sp[(x, y)] = s; r = (-r[1], -r[0]) if s == 0 else (r[1], r[0]); stap = random.randint(2, 4)
                 elif len(kr) < 1 + self.lev // 3 and len(sp) >= n * (len(kr) + 1) / (2 + self.lev // 3): kr.append((x, y))
-            if len(sp) == n and len(kr) == 1 + self.lev // 3: break
+            if len(sp) == n and len(kr) == 1 + self.lev // 3:
+                self.sp, self.kr = sp, kr; self.straal()
+                if set(kr) <= self.raak: break          # de straal kan een eerdere spiegel kruisen: dan klopt deze zaal niet
         self.kr = kr; vrij = [(a, b) for a in range(self.B) for b in range(self.H) if (a, b) not in gez]; random.shuffle(vrij); self.sp = {p: s for p, s in sp.items()}
         for p in vrij[:self.lev]: self.sp[p] = kies([0, 1])
         opl = dict(self.sp)
