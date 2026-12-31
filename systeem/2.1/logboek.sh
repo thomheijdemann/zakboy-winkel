@@ -7,11 +7,15 @@ B=/opt/zakboy/user-sessions.txt
 if [ -f $B ] && ! cmp -s $B "$S"; then
   install -m 644 $B "$S.nieuw" && sync && mv "$S.nieuw" "$S"
 fi
+# en de rest van sneller opstarten (2.1): zie snel.sh en voorlees.py
+sh /opt/zakboy/snel.sh; nice -n 19 python3 -I /opt/zakboy/voorlees.py onthoud
 L=/zakboy/logboek.txt
 mountpoint -q /zakboy || L=/boot/firmware/logboek.txt
 {
   echo "ZAKBOY OS logboek"; cat /etc/zakboy-versie; tr -d '\0' < /proc/device-tree/model; echo; uname -r; uptime
   echo "--- start"; systemd-analyze; systemd-analyze blame --no-pager | head -12
+  echo "--- tijden (seconden na de start van de kernel)"; journalctl -b --no-pager -o short-monotonic | grep -E "start: |menu klaar|intro:|Reached target (sysinit|basic|network)|Started (zakboy|user@1000|systemd-logind|NetworkManager)|Mounted (zakboy|boot)|Seat opened|EGL 1|Modesetting|draaien|Initialized vc4|Reloading fin" | cut -c1-120 | head -40
+  systemd-analyze critical-chain zakboy.service --no-pager | tail -n +3; head -c 40 /var/lib/zakboy/leeslijst | head -1; wc -l < /var/lib/zakboy/leeslijst
   echo "--- mislukt"; systemctl --failed --no-legend --plain
   echo "--- scherm"; for c in /sys/class/drm/card*-*; do echo "$c $(cat "$c/status") $(head -1 "$c/modes")"; done
   dmesg | grep -iE "vc4|dpi|drm|panel|fb0" | tail -30

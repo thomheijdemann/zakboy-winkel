@@ -31,7 +31,7 @@ from s_winkel import AppScherm, Apps, HaalAlles, Store, Zoek, koppel, plaatje_ap
 from s_groot import Groot, kwaliteit, na_spelen
 from ui import HOES, Ui, WIT, op      # noqa: F401
 
-VERSIE = "2.0"
+VERSIE = "2.1"
 SCHERMEN = {"spellen": Spellen, "groot": Groot, "winkel": Store, "apps": Apps, "youtube": YouTube, "muziek": Muziek, "zoeken": Zoek, "instellingen": Instel, "uit": Uit}
 
 
@@ -57,42 +57,70 @@ class Zakboy:
         # alles wat kan zonder scherm gebeurt hier: de intro (intro.py) is dan nog bezig
         self.winkel = winkel.Winkel(DATA, THUIS)
         koppel(self)
+        vooraf = False
         if not PROEF:
             self.zet_stand()
             try:
                 doos.lees_licht()
             except Exception as fout:
                 print("licht:", repr(fout), flush=True)
-            self.wacht_op_intro()
+            self.maak_retroarch()
+            # tijdens de intro een venster dat je niet ziet: daar tekenen we het eerste beeld vast in
+            try:
+                pygame.display.init()
+                self.beeld = pygame.display.set_mode((640, 480), pygame.HIDDEN)
+                vooraf = True
+            except pygame.error as fout:
+                print("vooraf tekenen:", fout, flush=True)
+                pygame.display.quit()
+                self.wacht_op_intro()
         pygame.display.init()
         pygame.font.init()
-        maat = tuple(int(x) for x in os.environ.get("ZAKBOY_MAAT", "640x480").split("x")) if PROEF else (0, 0)
-        self.beeld = pygame.display.set_mode(maat, 0 if PROEF else pygame.FULLSCREEN)
-        pygame.display.set_caption("ZAKBOY OS")
-        pygame.mouse.set_visible(False)
+        if not vooraf:
+            self.open_venster()
         self.u = Ui(self.beeld)
-        print("scherm", self.beeld.get_size(), flush=True)
         self.knoppen = Knoppen()
         self.app, self.app_naam, self.app_start = None, "", 0
         self.nummer, self.rij_muziek, self.pauze = None, [], False
         self.net, self.toets_vast, self.hz = "", set(), getattr(self, "hz", 60.0)
         self.meet_op, self.meet_cpu, self.traagst = 0, None, 0.0
-        self.meting("start", nieuw=True)
         self.spel, self.verder, self.pc_voor = None, None, None
         self.accu, self._plaatjes, self._vorig, self._nu = False, {}, None, 0.0
         self.beelden = 0                     # hoe vaak er echt getekend is (voor de proef en meting.txt)
         self.stroom = start_stroom(self) if PROEF else GeenStroom()
         self.kijk_verder()
         self.stapel = [Start(self)]
-        self.maak_retroarch()
-        if not PROEF:
-            threading.Thread(target=self._net_lus, daemon=True).start()
+        if PROEF:
+            self.maak_retroarch()
+        else:
             self.u.wacht_platen(0)
             self.stapel[0].teken(self.u)     # vraagt de plaatjes aan
             self.u.wacht_platen(2.5)         # zo is het eerste beeld meteen af; tot dan staat de intro er nog
+            self.stapel[0].teken(self.u)
+            self.tijd("eerste beeld klaar")
+            if vooraf:
+                self.wacht_op_intro()
+                self.tijd("intro voorbij")
+                self.open_venster()
+                self.u.nieuw_scherm(self.beeld)
             self.beeld_bij()
+            threading.Thread(target=self._net_lus, daemon=True).start()
         self.stop_intro()
+        self.meting("start", nieuw=True)
         self.thema()
+
+    def open_venster(self):
+        maat = tuple(int(x) for x in os.environ.get("ZAKBOY_MAAT", "640x480").split("x")) if PROEF else (0, 0)
+        self.beeld = pygame.display.set_mode(maat, 0 if PROEF else pygame.FULLSCREEN)
+        pygame.display.set_caption("ZAKBOY OS")
+        pygame.mouse.set_visible(False)
+        print("scherm", self.beeld.get_size(), flush=True)
+
+    @staticmethod
+    def tijd(wat):
+        """Voor logboek.txt: waar blijft de tijd bij het opstarten."""
+        if not PROEF:
+            print(f"start: {time.monotonic():5.1f} s {wat}", flush=True)
 
     # --- systeem -----------------------------------------------------------
     @property
@@ -149,6 +177,9 @@ class Zakboy:
             if not self.app:             # tijdens een spel niet storen
                 self.kijk_net()
                 self.accu = accu_laag()
+            if not self.net and time.monotonic() < 90:      # de wifi begint pas na het menu (na-menu.sh): even vaker kijken
+                time.sleep(3)
+                continue
             time.sleep(30)
             if not self.app:
                 stil_verversen(self)
@@ -196,10 +227,13 @@ class Zakboy:
 
     def maak_retroarch(self):
         try:
+            def zet(naam, tekst):        # alleen schrijven als het anders is: schrijven op de kaart is traag
+                if lees(os.path.join(THUIS, naam), "") != tekst.strip():
+                    schrijf_veilig(os.path.join(THUIS, naam), tekst)
             with open(os.path.join(HIER, "retroarch.cfg"), encoding="utf-8") as f:
-                schrijf_veilig(os.path.join(THUIS, "retroarch.cfg"), f.read().replace("@DATA@", DATA).replace("@HZ@", f"{self.hz:.4f}"))
+                zet("retroarch.cfg", f.read().replace("@DATA@", DATA).replace("@HZ@", f"{getattr(self, 'hz', 60.0):.4f}"))
             for s in SYSTEMEN:           # de lichte consoles zonder extra beeld-thread: minder vertraging
-                schrijf_veilig(os.path.join(THUIS, s + ".cfg"), f'video_threaded = "{"false" if s in ("gb", "gbc", "nes") else "true"}"\n')
+                zet(s + ".cfg", f'video_threaded = "{"false" if s in ("gb", "gbc", "nes") else "true"}"\n')
             for m in ("spellen", "muziek", "opgeslagen"):
                 os.makedirs(os.path.join(DATA, m), exist_ok=True)
         except OSError as fout:

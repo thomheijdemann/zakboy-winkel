@@ -60,8 +60,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/mijn-pc-19878d4f.png",
     "sha256": "19878d4f3358313f678380f4490f2b04e7cec720a1265b59e8698a028cd19ab5",
     "maat": 3076
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "doom",
@@ -553,8 +552,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/librequake-a36ae31a.png",
     "sha256": "a36ae31a171c5f244380cd522e4b83770209d74a097dcd16e228b78a0bb76882",
     "maat": 86153
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "openarena",
@@ -663,8 +661,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/openarena-77524138.png",
     "sha256": "77524138a3bf32cdc3a66aeb5b94e87890f7ca0b4253fea0c6c9c0dcc366f8ff",
     "maat": 67463
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "neverball",
@@ -755,8 +752,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/neverball-be1151da.png",
     "sha256": "be1151dada14242fcd6d0ec3693bb41f4cd866fcdaf971752d3a2134f3917dbd",
     "maat": 67744
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "ps1",
@@ -828,8 +824,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/ps1-3337f31e.png",
     "sha256": "3337f31e01f20dd5d227b455f9abfb46400f7520efcaa7d39bd267eec4b19520",
     "maat": 5968
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "md",
@@ -901,8 +896,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/md-79551686.png",
     "sha256": "7955168631f2ac3c61dddff6b5556a2a65491222e886b4b383250ec943c1c14f",
     "maat": 3621
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "sterrenstorm",
@@ -3803,6 +3797,366 @@
     "sha256": "6a46f5976528ccdc5f0f31e4cc908008789e56bb44596311aac78318da176146",
     "maat": 43914
    }
+  },
+  {
+   "id": "autobal",
+   "naam": "Autobal",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Sport",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Voetbal met raketauto's! Twee tegen twee, met een reuzenbal. Win van vijf ploegen en word kampioen. Na elke zege kies je een verbetering voor je auto. Pijltjes = rijden, A = turbo, B = remmen en scherp draaien, X = sprong tegen de bal.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/autobal/main.py",
+     "naam": "main.py",
+     "sha256": "ce516bc503b512437c005b8b3f3017375a814bfaf300905fae15d8f16f138ae7",
+     "maat": 14368
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/autobal/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/autobal/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/autobal-daa45c31.png",
+    "sha256": "daa45c3144b151f253a8a021468cc0147e204fef1304b96e4716c048b95cb3d3",
+    "maat": 8624
+   },
+   "nieuw": true
+  },
+  {
+   "id": "bellenblazer",
+   "naam": "Bellenblazer",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Puzzel",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Schiet gekleurde bellen omhoog en maak groepen van drie. Alles wat los hangt valt naar beneden. Dertig levels, en het plafond zakt steeds verder! Links/rechts = richten, A = schieten, B = bel wisselen, L/R = fijn richten.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bellenblazer/main.py",
+     "naam": "main.py",
+     "sha256": "fa5a60d90cb0028cdb7bd65a62676e7bd0e3550496128a6ed1cf9b0163ff486e",
+     "maat": 9358
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bellenblazer/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/bellenblazer/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/bellenblazer-aa3a60b6.png",
+    "sha256": "aa3a60b653ffad4a0e6b8c3d961e91f5447e9adfdad7370b28254196481f79cf",
+    "maat": 21285
+   },
+   "nieuw": true
+  },
+  {
+   "id": "boembaas",
+   "naam": "Boembaas",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Leg bommen, blaas kisten op en vang je tegenstanders. In de kisten zitten extra's: meer bommen, groter vuur, snellere schoenen. Tien velden, elk een beetje gekker. A = bom leggen, B = bom wegschoppen (als je de laars hebt).",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/boembaas/main.py",
+     "naam": "main.py",
+     "sha256": "59a4daf65febd1e1de33e50d2782052a8af0c74e7f678f7d579783ff8d439482",
+     "maat": 15932
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/boembaas/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/boembaas/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/boembaas-7a897298.png",
+    "sha256": "7a89729861383c0f9c33223473c61794a60a16fa3d162ff6c4b5177734d18f83",
+    "maat": 20847
+   },
+   "nieuw": true
+  },
+  {
+   "id": "driftkoning",
+   "naam": "Driftkoning 3D",
+   "soort": "python",
+   "versie": 1,
+   "groep": "3D-games",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Kart-race in 3D tegen zeven anderen. Vijf banen, elk drie of meer rondes, en punten voor de beker. Drift door de bocht voor een turbo en pak kisten met trucjes! A = gas, B = rem, X of R vasthouden = driften, Y = trucje, L = omkijken.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/driftkoning/main.py",
+     "naam": "main.py",
+     "sha256": "5656b6ef950d89b1c6e2c4cb321661fe4267fe01596e8a2fb5b71bc378d574a5",
+     "maat": 22773
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/driftkoning/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/driftkoning/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/driftkoning-8b2709f1.png",
+    "sha256": "8b2709f1d4a3120100bf8a63e228477aeb3588ced32bee4f41aebc3e4163d837",
+    "maat": 10090
+   },
+   "nieuw": true
+  },
+  {
+   "id": "maanzwaard",
+   "naam": "Het maanzwaard",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Een groot avontuur! De Schaduwheer heeft de maan gestolen. Zoek de boog en de hamer in de kerkers, versla drie bazen en breng het licht terug. Je spel wordt vanzelf bewaard. A = zwaard, praten en kisten openen, B = boog of hamer, X = wisselen, Y = rollen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/maanzwaard/main.py",
+     "naam": "main.py",
+     "sha256": "2953e2b89fe1bf66cb05c45859e47020800526d3b0faaa62e0ea336e56e15cba",
+     "maat": 41815
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/maanzwaard/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/maanzwaard/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/maanzwaard-6b034b3c.png",
+    "sha256": "6b034b3c2bd1d1041ea006226aa58532f536e64d2e01af8955a79588ff786a03",
+    "maat": 8721
+   },
+   "nieuw": true
+  },
+  {
+   "id": "slingeraap",
+   "naam": "Slingeraap",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Aap Bobo slingert door de jungle. Grijp een ring, zwaai, en laat op het goede moment los. Hoe verder je komt, hoe gekker het bos: tempels, vulkaan en ruimte! A vasthouden = grijpen en zwaaien, A loslaten = vliegen, B = duikstoot (1x per vlucht).",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/slingeraap/main.py",
+     "naam": "main.py",
+     "sha256": "c06abe6c9d776c8fed80b8f52802e92e265ad7b33462b1562c2294de7157b553",
+     "maat": 12503
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/slingeraap/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/slingeraap/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/slingeraap-da380f0d.png",
+    "sha256": "da380f0d62784cbfc3a3bb4adc7dc902491b2e04753e14eb23a5a66ed13955f0",
+    "maat": 9982
+   },
+   "nieuw": true
+  },
+  {
+   "id": "sterpiloot",
+   "naam": "Sterpiloot 3D",
+   "soort": "python",
+   "versie": 1,
+   "groep": "3D-games",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vlieg in 3D door vier missies: de rotsgordel, de vulkaanplaneet, de tunnel en het moederschip. Schiet vijanden neer, vlieg door ringen en versla de baas aan het eind. Pijltjes = vliegen, A = schieten, B = rollen (kogels ketsen af), X = bom.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/sterpiloot/main.py",
+     "naam": "main.py",
+     "sha256": "eeac5747f73d39f5ce59d1395dc310e11dc77192be92f8a57768af2c6274f9e8",
+     "maat": 17515
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/sterpiloot/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/sterpiloot/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/sterpiloot-3a18c6bf.png",
+    "sha256": "3a18c6bfb8c17a553abe182ebb3afb3126f80d16961e15251de37627e273e98c",
+    "maat": 11377
+   },
+   "nieuw": true
+  },
+  {
+   "id": "stokvechters",
+   "naam": "Stokvechters",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vecht je omhoog in de toren. Acht vechters staan klaar, elk met een eigen truc, en bovenin wacht Meester Kroon. Wie twee rondes wint, mag door. A = slaan (3x = combo), B = trappen, Y = blokken, X = eigen truc als je balk vol is, omhoog = springen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/stokvechters/main.py",
+     "naam": "main.py",
+     "sha256": "2d4c86b59eeb59d3fcb6b999006d33643a58afcd7e02c6db91fdb5af3ed221ae",
+     "maat": 15897
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/stokvechters/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/stokvechters/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/stokvechters-ef736402.png",
+    "sha256": "ef736402732c6751edbaabcdd7ac6a7cbc5bc0e7b9b4e72f42dfbfe21c7f45ac",
+    "maat": 10190
+   },
+   "nieuw": true
+  },
+  {
+   "id": "vluggevos",
+   "naam": "Vlugge vos",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Ren, spring en stuiter met Vlugge Vos door 16 levels in vier werelden. Zoek in elk level de drie sterren. Aan het eind van elke wereld wacht een baas! A = springen (nog een keer in de lucht = dubbel), X = sprint.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vluggevos/main.py",
+     "naam": "main.py",
+     "sha256": "838aae44cc4a4b53a8bd7fdd9152db11d7b400851bb3fdc064fa5f005517019e",
+     "maat": 23955
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vluggevos/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vluggevos/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vluggevos-47b3a22e.png",
+    "sha256": "47b3a22ede90cd3e8ef1e6ae420e432625752b2ef2bb4b3f4debd60af55dd599",
+    "maat": 6703
+   },
+   "nieuw": true
+  },
+  {
+   "id": "wurmwereld",
+   "naam": "Wurmwereld",
+   "soort": "python",
+   "versie": 1,
+   "groep": "Actie",
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Word de langste worm van de wereld! Eet lichtjes en laat anderen tegen jou aan botsen. Raak je zelf een ander, dan ontplof je in lekkers voor de rest. Pijltjes = sturen, A = sprint (kost lengte), X = andere kleur.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wurmwereld/main.py",
+     "naam": "main.py",
+     "sha256": "93655bb798bff1e2518e65d348c29cb4210785ae560ccf09be227cdb0174169f",
+     "maat": 10095
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wurmwereld/zak.py",
+     "naam": "zak.py",
+     "sha256": "b6991cc720b73d0ba409b0929c0835534bbdd910adb065940511743b3c20a63d",
+     "maat": 14501
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wurmwereld/zak2.py",
+     "naam": "zak2.py",
+     "sha256": "bc6b38134ac853c0954a80c4e3d92a6c4dae867a8f59f89b8cd9290f5aa22cc3",
+     "maat": 10341
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/wurmwereld-2153dfeb.png",
+    "sha256": "2153dfebd45f8ce0c393f0893b722aab876c5e4c99be5345848b6a626783a15f",
+    "maat": 16675
+   },
+   "nieuw": true
   }
  ]
 }

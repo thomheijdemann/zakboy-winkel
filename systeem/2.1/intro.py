@@ -55,6 +55,7 @@ def speel():
         pygame.mixer.music.play()
     except pygame.error as fout:
         print("intro zonder geluid:", fout, flush=True)
+    print(f"start: {time.monotonic():5.1f} s intro begint", flush=True)
     begin, vorig, getekend = time.monotonic(), -1, 0
     while True:
         i = min(len(namen) - 1, int((time.monotonic() - begin) * TEMPO))       # te traag? dan slaat hij beelden over en blijft gelijk met het geluid
