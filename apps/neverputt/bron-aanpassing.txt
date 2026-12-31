@@ -1,0 +1,43 @@
+"""Zet de ZAKBOY-aanpassing in de bron van Neverball (GPL-2.0+): de pijltjes van de case zijn voor SDL een "hat", en die kende het spel nog niet."""
+import sys
+p = sys.argv[1] + "/ball/main.c"
+s = open(p, encoding="utf-8").read()
+VOOR = "        case SDL_JOYDEVICEADDED:\n"
+HAT = r'''        case SDL_JOYHATMOTION:
+            /* ZAKBOY: de pijltjes van de case werken als het stickje: kantelen in het spel, kiezen in de menu's */
+            {
+                static int hx = 0, hy = 0;
+                const int v = e.jhat.value;
+                const int x = ((v & SDL_HAT_RIGHT) != 0) - ((v & SDL_HAT_LEFT) != 0);
+                const int y = ((v & SDL_HAT_DOWN) != 0) - ((v & SDL_HAT_UP) != 0);
+                if (x != hx) joy_axis(e.jhat.which, config_get_d(CONFIG_JOYSTICK_AXIS_X0), (float) x);
+                if (y != hy) joy_axis(e.jhat.which, config_get_d(CONFIG_JOYSTICK_AXIS_Y0), (float) y);
+                hx = x;
+                hy = y;
+            }
+            break;
+
+'''
+if "SDL_JOYHATMOTION" not in s:
+    assert s.count(VOOR) == 1
+    open(p, "w", encoding="utf-8", newline="\n").write(s.replace(VOOR, HAT + VOOR))
+# zonder internet-downloads (ENABLE_FETCH=0) bestaat FETCH_EVENT niet
+s = open(p, encoding="utf-8").read()
+OUD = """            if (e.type == FETCH_EVENT)
+            {
+                fetch_handle_event(e.user.data1);
+            }
+"""
+if "#if ENABLE_FETCH\n            if (e.type" not in s:
+    assert s.count(OUD) == 1
+    open(p, "w", encoding="utf-8", newline="\n").write(s.replace(OUD, "#if ENABLE_FETCH\n" + OUD + "#endif\n"))
+print("aangepast:", p)
+# het tweede spel (Neverputt, minigolf) leveren we niet mee: de knop ernaartoe linksonder in het beginscherm weg
+p = sys.argv[1] + "/ball/st_title.c"
+s = open(p, encoding="utf-8").read()
+OUD = '                kd = gui_image(jd, "gui/neverputt-modern-256.png", ww, hh);\n'
+if OUD in s:
+    a = s.rindex("\n        if (", 0, s.index(OUD)) + 1
+    s = s[:a] + "        if (0) /* ZAKBOY */\n" + s[s.index("\n", a) + 1:]
+    open(p, "w", encoding="utf-8", newline="\n").write(s)
+    print("aangepast:", p)

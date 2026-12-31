@@ -128,6 +128,186 @@
    }
   },
   {
+   "id": "nachtrace",
+   "groep": "3D-games",
+   "naam": "Nachtrace",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Racen in 3D op vijf banen: strand, neonstad, sneeuw, woestijn en vulkaan. Win geld en koop snellere auto's. A = gas, B = remmen en driften, X = turbo.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/nachtrace/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/nachtrace/main.py",
+     "naam": "main.py",
+     "sha256": "63b2ceb090f8a45afe231ce7433db729313a1fc4927ed5e10538096ec7f308a9",
+     "maat": 511
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/nachtrace/nachtrace",
+     "naam": "nachtrace",
+     "sha256": "af674afb052d362ef351fa949abe4216a5e1b2a08025a56b9aa322edc69b1cfc",
+     "maat": 134208
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/nachtrace-416abdbf.png",
+    "sha256": "416abdbf7684fcd9e810d8892bce0a4d33ee8ca42b52acc88d76f1898ac9ef44",
+    "maat": 47828
+   },
+   "nieuw": true
+  },
+  {
+   "id": "robomoer",
+   "groep": "3D-games",
+   "naam": "Robo Moer",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Spring met een klein robotje door zes 3D-werelden. Pak tandwielen en versla de grote robot Roestkop. A = springen (twee keer = hoger), B = draaislag, L en R = rondkijken.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/robomoer/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/robomoer/main.py",
+     "naam": "main.py",
+     "sha256": "d1b2b92d99d4d497d28389a2430ec7a8e9f3531af4efae090e09b09ff7b73acf",
+     "maat": 509
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/robomoer/robomoer",
+     "naam": "robomoer",
+     "sha256": "65cc82277ec9c7c2746d602dad0e7469a15ed6fec0dc19306201fbae8514c150",
+     "maat": 134192
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/robomoer-5c89c818.png",
+    "sha256": "5c89c818806bd38e828849fb5c32f12c4603f669faeac8b1629ae9b65a0f6828",
+    "maat": 45449
+   },
+   "nieuw": true
+  },
+  {
+   "id": "wolkenjager",
+   "groep": "3D-games",
+   "naam": "Wolkenjager",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vlieg een straaljager boven eilanden: ringen, luchtgevechten, schepen en een enorm luchtschip. A = schieten, B = raket, R = gas erop, L = remmen.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wolkenjager/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wolkenjager/main.py",
+     "naam": "main.py",
+     "sha256": "28758b1c4b18bdb7fbf81f993e8d5c363f8f072116e7d381aaffd3bdc86b47be",
+     "maat": 515
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/wolkenjager/wolkenjager",
+     "naam": "wolkenjager",
+     "sha256": "9116ce6e01ae415419b5c60db4bf133f83024b37e5a93e86af99bbad1cadf418",
+     "maat": 134216
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/wolkenjager-e434227a.png",
+    "sha256": "e434227a1123429fea8a4a360380526e51161fc993881b749b4c48397f5126fa",
+    "maat": 22927
+   },
+   "nieuw": true
+  },
+  {
+   "id": "schaduwhuis",
+   "groep": "3D-games",
+   "naam": "Schaduwhuis",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Griezelspel in 3D met vaste camera's. Zoek je kat in een oud landhuis vol schaduwen, sleutels en raadsels. R = felle zaklamp, A = kijken en pakken, X = kaart. Best eng!",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schaduwhuis/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schaduwhuis/main.py",
+     "naam": "main.py",
+     "sha256": "c6c232a2eee7fa5eb9e4ea409539774084b2dbaa5818aa64066d48729584161a",
+     "maat": 515
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/schaduwhuis/schaduwhuis",
+     "naam": "schaduwhuis",
+     "sha256": "e20ddebd0e26844eb28e9e8b9340c991140cf1de5b4ff89e8b64c12fbe1ad26d",
+     "maat": 199736
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/schaduwhuis-e8548ffa.png",
+    "sha256": "e8548ffab039a9678a5e35c25b7208c647939586c6665dcfe5be1c4521c7ae2a",
+    "maat": 48995
+   },
+   "nieuw": true
+  },
+  {
+   "id": "vuistkoning",
+   "groep": "3D-games",
+   "naam": "Vuistkoning",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "MIT",
+   "maker": "ZAKBOY",
+   "uitleg": "Vechtspel in 3D met zes vechters en zes arena's. Win het toernooi en versla Koning Nacht. A = stoot, B = trap, X = speciaal, L = blokken, R = super.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vuistkoning/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vuistkoning/main.py",
+     "naam": "main.py",
+     "sha256": "6da2f4400db589306c72f4f80b01cefe9c74815d44591ca6fc38810d623470bb",
+     "maat": 515
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/vuistkoning/vuistkoning",
+     "naam": "vuistkoning",
+     "sha256": "ae083cc3500cbf8e5c51a522937de15e3a0130a54d61001745c07c9f17d9090e",
+     "maat": 134184
+    }
+   ],
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vuistkoning-a4ba7f75.png",
+    "sha256": "a4ba7f7570559c1fa7b151ca0848ed2dbd0d6baf33acc7786b396ce2848b2d8e",
+    "maat": 48410
+   },
+   "nieuw": true
+  },
+  {
    "id": "happie",
    "groep": "Actie",
    "naam": "Happie",
@@ -753,6 +933,92 @@
     "sha256": "be1151dada14242fcd6d0ec3693bb41f4cd866fcdaf971752d3a2134f3917dbd",
     "maat": 67744
    }
+  },
+  {
+   "id": "neverputt",
+   "groep": "3D-games",
+   "naam": "Neverputt",
+   "soort": "python",
+   "versie": 1,
+   "licentie": "GPL-2.0",
+   "maker": "Neverball",
+   "bron": "https://github.com/Neverball/neverball",
+   "uitleg": "Minigolf in 3D op vijf rare parcoursen, met hellingen, bruggen en bewegende muren. Alleen, of met vrienden om de beurt.",
+   "bestanden": [
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/Lexend-Bold.ttf",
+     "naam": "Lexend-Bold.ttf",
+     "sha256": "7770405802303463dba20d8163b9117ade2a1f960fd9ce7a7ec5b480a449d449",
+     "maat": 78628
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/Lexend-OFL.txt",
+     "naam": "Lexend-OFL.txt",
+     "sha256": "7184789ad81c84357af81f8a2e3e38eae2221433e44e078bb653dd211b355da6",
+     "maat": 4436
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/Lexend-Regular.ttf",
+     "naam": "Lexend-Regular.ttf",
+     "sha256": "191122ccad2e252e17407d7ed5c19e0afd92bc47c7456a87730d904dff1bae25",
+     "maat": 78356
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/bron-aanpassing.txt",
+     "naam": "bron-aanpassing.txt",
+     "sha256": "c4a7eede68b9e01fa5c455453c07cf9681f3184d352c58000559fb9ef7381a98",
+     "maat": 2098
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/bron-bouwen.txt",
+     "naam": "bron-bouwen.txt",
+     "sha256": "57a3fa058fde98c2ae529a12705e5517f9146214532b58718a8793da10b8b766",
+     "maat": 1686
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/data1.tgz",
+     "naam": "data1.tgz",
+     "sha256": "00bdf4f0bbceba35e347fccf6fdd4368f82bcc94034032cf92b14b60dca7a182",
+     "maat": 19946235
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/main.py",
+     "naam": "main.py",
+     "sha256": "00db3561f864186755a4b9e5071a2efeb63fb75e811035facb2f47207a47e7ae",
+     "maat": 3299
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/motor.tgz",
+     "naam": "motor.tgz",
+     "sha256": "0ab10978bb67b04331d7e16385469e1e9b5cd2dd845a9e26ac664ee878af244a",
+     "maat": 295142
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/plaat.png",
+     "naam": "plaat.png",
+     "sha256": "da642395b1212a8d268265f2828d85e7ff0f999366c97adf23f882a5a894b7a9",
+     "maat": 134605
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/vlak.py",
+     "naam": "vlak.py",
+     "sha256": "9a9c13d70a8d420acefeb762d83879394614f4e26d53f09b4808ec7c9d4f0378",
+     "maat": 13418
+    },
+    {
+     "url": "https://thomheijdemann.github.io/zakboy-winkel/apps/neverputt/wacht.py",
+     "naam": "wacht.py",
+     "sha256": "184e32459f02f4a4ac50579aa525e3d90d18ce905fe8bf755620b8ae228b21b8",
+     "maat": 2012
+    }
+   ],
+   "zwaar": 20439523,
+   "plaat": {
+    "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/neverputt-b315aece.png",
+    "sha256": "b315aeceaebb0bc40971153a4783aa4a813b171ac957a9b8cba4ea9a344d21cb",
+    "maat": 27250
+   },
+   "nieuw": true
   },
   {
    "id": "ps1",
@@ -3831,8 +4097,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/autobal-daa45c31.png",
     "sha256": "daa45c3144b151f253a8a021468cc0147e204fef1304b96e4716c048b95cb3d3",
     "maat": 8624
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "bellenblazer",
@@ -3867,8 +4132,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/bellenblazer-aa3a60b6.png",
     "sha256": "aa3a60b653ffad4a0e6b8c3d961e91f5447e9adfdad7370b28254196481f79cf",
     "maat": 21285
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "boembaas",
@@ -3903,8 +4167,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/boembaas-7a897298.png",
     "sha256": "7a89729861383c0f9c33223473c61794a60a16fa3d162ff6c4b5177734d18f83",
     "maat": 20847
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "driftkoning",
@@ -3939,8 +4202,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/driftkoning-8b2709f1.png",
     "sha256": "8b2709f1d4a3120100bf8a63e228477aeb3588ced32bee4f41aebc3e4163d837",
     "maat": 10090
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "maanzwaard",
@@ -3975,8 +4237,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/maanzwaard-6b034b3c.png",
     "sha256": "6b034b3c2bd1d1041ea006226aa58532f536e64d2e01af8955a79588ff786a03",
     "maat": 8721
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "slingeraap",
@@ -4011,8 +4272,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/slingeraap-da380f0d.png",
     "sha256": "da380f0d62784cbfc3a3bb4adc7dc902491b2e04753e14eb23a5a66ed13955f0",
     "maat": 9982
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "sterpiloot",
@@ -4047,8 +4307,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/sterpiloot-3a18c6bf.png",
     "sha256": "3a18c6bfb8c17a553abe182ebb3afb3126f80d16961e15251de37627e273e98c",
     "maat": 11377
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "stokvechters",
@@ -4083,8 +4342,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/stokvechters-ef736402.png",
     "sha256": "ef736402732c6751edbaabcdd7ac6a7cbc5bc0e7b9b4e72f42dfbfe21c7f45ac",
     "maat": 10190
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "vluggevos",
@@ -4119,8 +4377,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/vluggevos-47b3a22e.png",
     "sha256": "47b3a22ede90cd3e8ef1e6ae420e432625752b2ef2bb4b3f4debd60af55dd599",
     "maat": 6703
-   },
-   "nieuw": true
+   }
   },
   {
    "id": "wurmwereld",
@@ -4155,8 +4412,7 @@
     "url": "https://thomheijdemann.github.io/zakboy-winkel/platen/wurmwereld-2153dfeb.png",
     "sha256": "2153dfebd45f8ce0c393f0893b722aab876c5e4c99be5345848b6a626783a15f",
     "maat": 16675
-   },
-   "nieuw": true
+   }
   }
  ]
 }
